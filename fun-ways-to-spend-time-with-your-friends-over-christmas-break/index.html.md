@@ -3,7 +3,7 @@ title: "7 Fun Ways to Spend Time with Your Friends over Christmas Break ..."
 description: "Ice-Skating; Holiday Movie Marathon; Take a Picture with Santa; Host a New Year’s Eve Party; Have a Snowman Contest"
 url: "https://teen.allwomenstalk.com/fun-ways-to-spend-time-with-your-friends-over-christmas-break/"
 category: "teen"
-last_updated: "2026-11-09"
+last_updated: "2026-12-15"
 ---
 
 # 7 Fun Ways to Spend Time with Your Friends over Christmas Break ...
@@ -42,14 +42,14 @@ What are your plans with your friends over Christmas break? Will you try any of 
 
 ## Related Posts
 
-- [aunt niece date ideas](https://parenting.allwomenstalk.com/fun-activities-for-aunty-and-toddler/)
-- [colmar new year eve](https://travel.allwomenstalk.com/new-years-eve-traditions-from-around-the-world/)
+- [house parties ideas](https://movies.allwomenstalk.com/unforgettable-house-party-ideas-for-oscar-night/)
 - [things to do with mushrooms](https://food.allwomenstalk.com/new-and-exciting-things-to-do-with-mushrooms/)
+- [christmas fun game](https://lifestyle.allwomenstalk.com/fun-christmas-games-to-spice-up-your-party/)
 - [adult game cards](https://lifestyle.allwomenstalk.com/adult-only-card-and-board-games/)
 - [best group game](https://lifestyle.allwomenstalk.com/house-party-games-for-a-wild-night-with-friends/)
+- [colmar new year eve](https://travel.allwomenstalk.com/new-years-eve-traditions-from-around-the-world/)
 - [quick sketch](https://diy.allwomenstalk.com/drawing-websites-to-visit-when-youre-bored/)
-- [christmas fun game](https://lifestyle.allwomenstalk.com/fun-christmas-games-to-spice-up-your-party/)
-- [house parties ideas](https://movies.allwomenstalk.com/unforgettable-house-party-ideas-for-oscar-night/)
+- [aunt niece date ideas](https://parenting.allwomenstalk.com/fun-activities-for-aunty-and-toddler/)
 - [how to celebrate new years without alcohol](https://lifestyle.allwomenstalk.com/ways-to-celebrate-new-years-eve-without-drinking/)
 - [fun teenage games](https://teen.allwomenstalk.com/fun-new-years-party-games-for-teens/)
 - [7 Fun Vacation Ideas ...](https://travel.allwomenstalk.com/fun-vacation-ideas/)

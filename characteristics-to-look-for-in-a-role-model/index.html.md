@@ -3,7 +3,7 @@ title: "9 Attributes to Look for in a Role Model ..."
 description: "Ambition; Confidence; Humility; Joy; Determination"
 url: "https://teen.allwomenstalk.com/characteristics-to-look-for-in-a-role-model/"
 category: "teen"
-last_updated: "2026-11-09"
+last_updated: "2026-12-15"
 ---
 
 # 9 Attributes to Look for in a Role Model ...
@@ -52,14 +52,14 @@ We all need role models in our lives, people who are shining examples of who we 
 
 - [the final stage of grief is typically remorse](https://lifestyle.allwomenstalk.com/typical-stages-of-grieving-for-you-to-know-about/)
 - [happy things to think about](https://inspiration.allwomenstalk.com/things-you-think-will-make-you-happy-but-wont/)
-- [things that you can't control](https://lifestyle.allwomenstalk.com/things-that-control-our-lives-on-a-daily-basis/)
-- [how do you know if you have a true friend](https://teen.allwomenstalk.com/situations-that-reveal-who-your-true-friends-are/)
-- [healthy addiction](https://health.allwomenstalk.com/healthy-addictions-its-okay-to-have/)
-- [what to do when embarrassed at school](https://teen.allwomenstalk.com/things-we-all-do-in-class-that-you-shouldnt-feel-embarrassed-about/)
 - [punctual people](https://lifestyle.allwomenstalk.com/most-common-habits-of-punctual-people/)
+- [healthy addiction](https://health.allwomenstalk.com/healthy-addictions-its-okay-to-have/)
+- [things that you can't control](https://lifestyle.allwomenstalk.com/things-that-control-our-lives-on-a-daily-basis/)
+- [what to do when embarrassed at school](https://teen.allwomenstalk.com/things-we-all-do-in-class-that-you-shouldnt-feel-embarrassed-about/)
+- [how do you know if you have a true friend](https://teen.allwomenstalk.com/situations-that-reveal-who-your-true-friends-are/)
 - [did winston churchill draw](https://inspiration.allwomenstalk.com/lessons-from-winston-churchill-to-take-to-heart/)
-- [things to do on a hot day in sydney](https://parenting.allwomenstalk.com/best-things-about-being-the-oldest/)
 - [the youngest of the family](https://parenting.allwomenstalk.com/best-things-about-being-the-youngest/)
+- [things to do on a hot day in sydney](https://parenting.allwomenstalk.com/best-things-about-being-the-oldest/)
 - [9 Essential Ways to Be a Good Parent ...](https://parenting.allwomenstalk.com/essential-ways-to-be-a-good-parent/)
 - [10 Factors to Consider when Looking for a Pet ...](https://allwomenstalk.com/10-factors-to-consider-when-looking-for-a-pet/)
 
