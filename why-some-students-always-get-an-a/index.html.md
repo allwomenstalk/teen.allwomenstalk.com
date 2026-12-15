@@ -1,12 +1,12 @@
 ---
-title: "Why 🤔 Some Students Always Get an a ..."
+title: "Why Some Students Always Get an a ..."
 description: "For some students, getting straight As is as easy as following off a log. For the rest of us, top marks are often tantalisingly close but still out of reach…"
 url: "https://teen.allwomenstalk.com/why-some-students-always-get-an-a/"
 category: "teen"
 last_updated: "2026-12-15"
 ---
 
-# Why 🤔 Some Students Always Get an a ...
+# Why Some Students Always Get an a ...
 
 For some students, getting straight As is as easy as following off a log. For the rest of us, top marks are often tantalisingly close but still out of reach.
 

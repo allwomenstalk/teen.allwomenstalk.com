@@ -1,12 +1,12 @@
 ---
-title: "5 Things You Shouldn't do when Cramming 🤓 for Finals ..."
+title: "5 Things You Shouldn't do when Cramming for Finals ..."
 description: "Too Last Minute; Stressing out; Underestimating; Poor Time Management; Keeping Distractions around"
 url: "https://teen.allwomenstalk.com/things-you-shouldnt-do-when-cramming-for-finals/"
 category: "teen"
 last_updated: "2026-12-15"
 ---
 
-# 5 Things You Shouldn't do when Cramming 🤓 for Finals ...
+# 5 Things You Shouldn't do when Cramming for Finals ...
 
 There are many **things you shouldn't do when cramming for finals**. It would be fair to say that finals week is probably the most stressful period that any student goes through in their academic career. When you have left revisions a little bit too late and your first exams are just around the corner, it can start to feel like the world is closing in on you, but try not to worry, there are definitely things that you can do in order to come out of this period unscathed! This isn’t an article, however, about all of the tips for what you should be doing to prepare for exams. Instead, here are five **things you shouldn't do when cramming for finals**.
 

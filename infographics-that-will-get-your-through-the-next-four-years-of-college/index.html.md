@@ -1,12 +1,12 @@
 ---
-title: "Survive Your Next 4 Years in College like a Rockstar 🤘with These 4️⃣2️⃣ Infographics ..."
+title: "Survive Your Next 4 Years in College like a Rockstar with These Infographics ..."
 description: "Dorm Room Hacks; Top Tricks for College; Study Tips to Guarantee Success; College Textbook Advice; It's Finals Time"
 url: "https://teen.allwomenstalk.com/infographics-that-will-get-your-through-the-next-four-years-of-college/"
 category: "teen"
 last_updated: "2026-12-15"
 ---
 
-# Survive Your Next 4 Years in College like a Rockstar 🤘with These 4️⃣2️⃣ Infographics ...
+# Survive Your Next 4 Years in College like a Rockstar with These Infographics ...
 
 College is a whole new world and if you're about to embark on this adventure, it's nice to have all the help you can get. From navigating financial aid to eating healthy to getting your homework done, there are a lot of challenges you will face while living on campus. Having these handy infographics at your fingertips can help you overcome any hurdle that comes your way. Here's to a college experience you will never forget because it's so awesome!
 

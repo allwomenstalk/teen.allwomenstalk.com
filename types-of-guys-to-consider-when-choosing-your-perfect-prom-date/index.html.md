@@ -1,12 +1,12 @@
 ---
-title: "8 Types of Guys to Consider when Choosing 🤔 Your Perfect Prom Date ..."
+title: "8 Types of Guys to Consider when Choosing Your Perfect Prom Date ..."
 description: "The One Who's Forever in the Friend Zone; The One You've Been Crushing on for AGES; The One You Reserved as a Backup; The One Who's Only There for the Crown"
 url: "https://teen.allwomenstalk.com/types-of-guys-to-consider-when-choosing-your-perfect-prom-date/"
 category: "teen"
 last_updated: "2026-12-15"
 ---
 
-# 8 Types of Guys to Consider when Choosing 🤔 Your Perfect Prom Date ...
+# 8 Types of Guys to Consider when Choosing Your Perfect Prom Date ...
 
 Prom season is upon us, and whether you want to admit it or not, you're excited! Prom is something you'll remember forever so it's important to pick the right date. From Bustle.com, here are 8 types of people to consider when you're searching for the perfect date to make your magical night one you'll want to remember, as opposed to picking the wrong guy and having it a night you'll remember for all the wrong reasons.
 

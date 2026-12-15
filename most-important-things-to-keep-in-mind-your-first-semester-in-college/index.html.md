@@ -1,12 +1,12 @@
 ---
-title: "What You Need to Consider 🤔 Your First Semester in College ..."
+title: "What You Need to Consider Your First Semester in College ..."
 description: "You Have 4 Years; No One is an Expert; It’s the Best Time to Make Friends; Help is There, You Just Need to Ask; You’re Not a Full Adult Yet"
 url: "https://teen.allwomenstalk.com/most-important-things-to-keep-in-mind-your-first-semester-in-college/"
 category: "teen"
 last_updated: "2026-12-15"
 ---
 
-# What You Need to Consider 🤔 Your First Semester in College ...
+# What You Need to Consider Your First Semester in College ...
 
 Starting any new chapter in your life can be daunting, but first semester of college takes it to a whole new level. If you’re anything like me, as an incoming freshman you probably have at least a million questions and concerns! As you tackle the many tasks ahead of you, keep these pearls of wisdom in mind.
 

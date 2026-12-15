@@ -1,12 +1,12 @@
 ---
-title: "17 Fun 🤗 Challenges to do with Friends when You're All Bored ..."
+title: "17 Fun Challenges to do with Friends when You're All Bored ..."
 description: "Oreo Challenge; Guess the Song Challenge; Try Not to Laugh Challenge; Cracker Challenge; Chubby Bunny Challenge"
 url: "https://teen.allwomenstalk.com/challenges-to-do-with-friends/"
 category: "teen"
 last_updated: "2026-12-15"
 ---
 
-# 17 Fun 🤗 Challenges to do with Friends when You're All Bored ...
+# 17 Fun Challenges to do with Friends when You're All Bored ...
 
 **Stuck in a Rut? Tired of the Same Old Hangouts? Discover These Fun Challenges to Do with Friends!**
 

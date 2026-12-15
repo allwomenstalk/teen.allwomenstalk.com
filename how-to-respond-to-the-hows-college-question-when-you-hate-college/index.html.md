@@ -1,12 +1,12 @@
 ---
-title: "Responses to the 'How's College' Question ⁉️ when You Hate College ..."
+title: "Responses to the 'How's College' Question when You Hate College ..."
 description: "Parents; Family Friends; Best Friends; Other Friends"
 url: "https://teen.allwomenstalk.com/how-to-respond-to-the-hows-college-question-when-you-hate-college/"
 category: "teen"
 last_updated: "2026-12-15"
 ---
 
-# Responses to the 'How's College' Question ⁉️ when You Hate College ...
+# Responses to the 'How's College' Question when You Hate College ...
 
 Want to know **how to respond to the "how's college" question when you hate college**? In an ideal world, the years that you spend in college, your first real years of independent freedom, are some of the best years of your life, but as many TV shows and movies will tell you, this isn’t always the case! Not everybody has a great experience at college, but that doesn’t stop family and friends asking them how it is going at every social even and visit home! Having to face that question over and over again when all you want to do is scream that you hate it can be tough, but here's **how to respond to the "how's college" question when you hate college**.
 

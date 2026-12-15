@@ -1,5 +1,5 @@
 ---
-title: "7 Types of Guys You'll Meet in School (and How to Deal with Them) 🤔 ..."
+title: "7 Types of Guys You'll Meet in School (and How to Deal with Them) ..."
 description: "The Fabulous Bestie; The Know It All and Tell It All; The Druggie; The Heartthrob; The Misogynist"
 url: "https://teen.allwomenstalk.com/types-of-guys-youll-meet-in-high-school-and-how-to-deal-with-them/"
 category: "teen"
