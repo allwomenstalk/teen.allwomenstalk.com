@@ -3,7 +3,7 @@ title: "9 Things I Wish I Had Known when I Was Pledging a Sorority ..."
 description: "Inner Beauty is What’s Most Important, but...; You Are on the Radar 24/7, Even after You Get a Bid; Research the Sororities"
 url: "https://teen.allwomenstalk.com/things-i-wish-i-knew-when-i-was-pledging-a-sorority/"
 category: "teen"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 9 Things I Wish I Had Known when I Was Pledging a Sorority ...
@@ -51,15 +51,15 @@ Sorority recruitment was such a fun experience for me. And after being on the ot
 ## Related Posts
 
 - [best way to organize school work](https://teen.allwomenstalk.com/ways-to-organize-college-work/)
-- [should i go away for college](https://teen.allwomenstalk.com/reasons-to-move-away-for-college/)
-- [safety tips for teenage girl](https://teen.allwomenstalk.com/tips-for-staying-safe-in-high-school/)
 - [2nd semester in college](https://lifestyle.allwomenstalk.com/of-the-worst-things-about-being-a-2nd-semester-senior-in-college/)
-- [things to look forward to in college](https://teen.allwomenstalk.com/thrilling-things-to-look-forward-to-in-college/)
-- [feel at home special school](https://teen.allwomenstalk.com/very-useful-tips-on-how-to-feel-at-home-at-a-new-school/)
-- [how to ace this class](https://teen.allwomenstalk.com/ways-to-ace-a-difficult-class/)
-- [when was pi phi founded](https://teen.allwomenstalk.com/national-sororities-to-consider-rushing/)
+- [safety tips for teenage girl](https://teen.allwomenstalk.com/tips-for-staying-safe-in-high-school/)
 - [how to stand out in your college application](https://teen.allwomenstalk.com/ways-to-make-your-college-application-stand-out/)
+- [when was pi phi founded](https://teen.allwomenstalk.com/national-sororities-to-consider-rushing/)
+- [how to ace this class](https://teen.allwomenstalk.com/ways-to-ace-a-difficult-class/)
+- [should i go away for college](https://teen.allwomenstalk.com/reasons-to-move-away-for-college/)
+- [feel at home special school](https://teen.allwomenstalk.com/very-useful-tips-on-how-to-feel-at-home-at-a-new-school/)
 - [teachers essay writing](https://teen.allwomenstalk.com/ways-to-write-an-essay-your-english-teacher-will-love-reading/)
+- [things to look forward to in college](https://teen.allwomenstalk.com/thrilling-things-to-look-forward-to-in-college/)
 - [8 Things I've Learned from Gossip Girl ...](https://movies.allwomenstalk.com/things-ive-learned-from-gossip-girl/)
 - [9 Bridesmaid Duties You Should Know about ...](https://lifestyle.allwomenstalk.com/bridesmaid-duties-you-should-know-about/)
 

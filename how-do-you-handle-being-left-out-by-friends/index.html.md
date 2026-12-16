@@ -3,7 +3,7 @@ title: "What to do when Your Friends Sometimes Suck ..."
 description: "Take a Closer Look at the Situation; Give It Some Thought; Mention the Plans You Were Left out of; Talk to Your Friends about Your Feelings"
 url: "https://teen.allwomenstalk.com/how-do-you-handle-being-left-out-by-friends/"
 category: "teen"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # What to do when Your Friends Sometimes Suck ...
@@ -42,16 +42,16 @@ These are some steps to take if you’re feeling left out by your friends. Have 
 
 ## Related Posts
 
-- [how do i toughen up](https://inspiration.allwomenstalk.com/too-sensitive-ways-to-toughen-up/)
-- [positive attribute](https://inspiration.allwomenstalk.com/how-to-turn-your-jealousy-into-a-positive-thing/)
-- [peace offering ideas](https://love.allwomenstalk.com/how-to-apologize-without-actually-saying-youre-sorry/)
-- [friend lie](https://lifestyle.allwomenstalk.com/how-to-deal-with-your-friend-lying-to-you/)
-- [friends sabotaging relationships](https://lifestyle.allwomenstalk.com/ways-youre-sabotaging-your-friendships/)
-- [it's not you it's me truth](https://love.allwomenstalk.com/when-its-not-you-its-me-is-the-truth/)
-- [taking advantage meaning](https://love.allwomenstalk.com/what-should-you-do-if-your-partner-takes-advantage-of-you/)
 - [how to stay away from drama](https://lifestyle.allwomenstalk.com/ways-to-avoid-drama-on-your-social-media-accounts/)
 - [non-confrontational meaning](https://love.allwomenstalk.com/tips-for-talking-to-your-non-confrontational-partner/)
+- [positive attribute](https://inspiration.allwomenstalk.com/how-to-turn-your-jealousy-into-a-positive-thing/)
+- [it's not you it's me truth](https://love.allwomenstalk.com/when-its-not-you-its-me-is-the-truth/)
 - [how to get over the awkward stage in a relationshi...](https://love.allwomenstalk.com/ways-to-avoid-the-awkward-tension-after-an-argument/)
+- [taking advantage meaning](https://love.allwomenstalk.com/what-should-you-do-if-your-partner-takes-advantage-of-you/)
+- [friend lie](https://lifestyle.allwomenstalk.com/how-to-deal-with-your-friend-lying-to-you/)
+- [how do i toughen up](https://inspiration.allwomenstalk.com/too-sensitive-ways-to-toughen-up/)
+- [friends sabotaging relationships](https://lifestyle.allwomenstalk.com/ways-youre-sabotaging-your-friendships/)
+- [peace offering ideas](https://love.allwomenstalk.com/how-to-apologize-without-actually-saying-youre-sorry/)
 - [The Loser's Friend ...](https://allwomenstalk.com/the-losers-friend/)
 - [7 Reasons to Not Forget Your Friends when in a Rel...](https://love.allwomenstalk.com/reasons-to-not-forget-your-own-friends-when-in-a-relationship/)
 
