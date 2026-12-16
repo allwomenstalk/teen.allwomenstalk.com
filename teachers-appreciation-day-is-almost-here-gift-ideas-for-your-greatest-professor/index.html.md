@@ -42,14 +42,14 @@ These’re 7 gift ideas for your professor. Which of these ideas offer you inspi
 
 ## Related Posts
 
-- [practical person](https://lifestyle.allwomenstalk.com/stop-buying-gifts-nobodys-going-to-use-gifts-for-the-practical-person-in-your-life/)
-- [portraits of the mind: visualizing the brain from ...](https://lifestyle.allwomenstalk.com/gifts-to-satisfy-any-curious-mind/)
 - [adventure seeker gifts for him](https://lifestyle.allwomenstalk.com/these-awesome-gifts-are-worthy-of-any-adventure-seeker/)
+- [modern gifts](https://lifestyle.allwomenstalk.com/modern-gifts-ideas-for-any-type-of-event-and-yourself/)
+- [portraits of the mind: visualizing the brain from ...](https://lifestyle.allwomenstalk.com/gifts-to-satisfy-any-curious-mind/)
+- [typical graduation gifts](https://teen.allwomenstalk.com/the-best-graduation-gifts-that-arent-at-all-cliche/)
 - [gifts for ocd men](https://lifestyle.allwomenstalk.com/best-gifts-for-friends-with-obsessive-compulsive-disorder-and-minimalists/)
 - [couple scrap book](https://love.allwomenstalk.com/unique-items-you-should-save-for-a-couples-scrapbook/)
+- [practical person](https://lifestyle.allwomenstalk.com/stop-buying-gifts-nobodys-going-to-use-gifts-for-the-practical-person-in-your-life/)
 - [gifts for beauty lovers](https://beauty.allwomenstalk.com/the-best-gifts-for-beauty-lovers/)
-- [modern gifts](https://lifestyle.allwomenstalk.com/modern-gifts-ideas-for-any-type-of-event-and-yourself/)
-- [typical graduation gifts](https://teen.allwomenstalk.com/the-best-graduation-gifts-that-arent-at-all-cliche/)
 - [turtle wine pourer](https://lifestyle.allwomenstalk.com/these-are-gifts-worthy-of-any-art-lover/)
 - [gifts for athletes](https://lifestyle.allwomenstalk.com/gifts-to-get-your-athletes-adrenaline-pumping/)
 - [7 Best Gifts for Teachers ...](https://lifestyle.allwomenstalk.com/best-gifts-for-teachers/)

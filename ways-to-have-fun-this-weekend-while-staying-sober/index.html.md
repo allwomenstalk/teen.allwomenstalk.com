@@ -42,15 +42,15 @@ Well, there you have it! Who knew there were so many cool ways to have fun witho
 
 ## Related Posts
 
-- [fundraisers that make alot of money](https://money.allwomenstalk.com/fundraiser-ideas-to-raise-money-quickly/)
-- [types of couple dancing](https://fitness.allwomenstalk.com/types-of-partner-dancing-to-try-out/)
-- [which charity should i fundraise for](https://money.allwomenstalk.com/charity-fundraisers-you-should-try/)
-- [oceans promise](https://lifestyle.allwomenstalk.com/ways-to-celebrate-world-oceans-day-june-6th/)
 - [how to welcome someone from another country](https://travel.allwomenstalk.com/great-ways-to-make-new-friends-in-a-new-country/)
-- [what to do at the weekend](https://lifestyle.allwomenstalk.com/useful-activities-for-a-weekend-at-home/)
-- [minor things in thailand](https://travel.allwomenstalk.com/amazing-little-things-to-try-in-thailand/)
+- [oceans promise](https://lifestyle.allwomenstalk.com/ways-to-celebrate-world-oceans-day-june-6th/)
 - [grocery line](https://lifestyle.allwomenstalk.com/things-to-do-while-waiting-in-the-supermarket-checkout-line/)
+- [which charity should i fundraise for](https://money.allwomenstalk.com/charity-fundraisers-you-should-try/)
 - [unisex birthday party themes](https://parenting.allwomenstalk.com/first-birthday-party-themes-for-your-little-cutie/)
+- [minor things in thailand](https://travel.allwomenstalk.com/amazing-little-things-to-try-in-thailand/)
+- [what to do at the weekend](https://lifestyle.allwomenstalk.com/useful-activities-for-a-weekend-at-home/)
+- [types of couple dancing](https://fitness.allwomenstalk.com/types-of-partner-dancing-to-try-out/)
+- [fundraisers that make alot of money](https://money.allwomenstalk.com/fundraiser-ideas-to-raise-money-quickly/)
 - [fun website when bored](https://funny.allwomenstalk.com/fun-interactive-websites-for-when-youre-bored/)
 - [7 Ways to Have Fun during a Power Outage ...](https://allwomenstalk.com/7-ways-to-have-fun-during-a-power-outage/)
 - [7 Ways to Enjoy Life More ...](https://allwomenstalk.com/7-ways-to-enjoy-life-more/)

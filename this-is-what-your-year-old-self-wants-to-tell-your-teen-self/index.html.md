@@ -60,16 +60,16 @@ If you take nothing else away, remember this- there is absolutely, positively NO
 
 ## Related Posts
 
-- [37aa shoe size in us](https://inspiration.allwomenstalk.com/making-the-most-of-being-different/)
-- [always yourself](https://inspiration.allwomenstalk.com/the-real-reasons-why-you-should-always-be-yourself/)
-- [how to read people](https://lifestyle.allwomenstalk.com/how-to-read-people/)
-- [short stories about happiness](https://love.allwomenstalk.com/short-story-the-key-to-happiness/)
-- [post grad life](https://lifestyle.allwomenstalk.com/the-downside-to-life-as-a-post-grad/)
-- [dreaming of running effortlessly](https://lifestyle.allwomenstalk.com/what-these-dreams-are-trying-to-tell-you/)
-- [gut instincts you should never ignore in a relatio...](https://lifestyle.allwomenstalk.com/gut-feelings-you-should-never-ignore/)
-- [reasons why you are amazing](https://love.allwomenstalk.com/reasons-youre-more-desirable-than-you-think/)
 - [do all geniuses talk to themselves](https://lifestyle.allwomenstalk.com/people-who-talk-to-themselves-arent-crazy-theyre-geniuses/)
 - [types of friends in a group of 5](https://lifestyle.allwomenstalk.com/types-of-friends-we-all-have-or-have-had/)
+- [short stories about happiness](https://love.allwomenstalk.com/short-story-the-key-to-happiness/)
+- [always yourself](https://inspiration.allwomenstalk.com/the-real-reasons-why-you-should-always-be-yourself/)
+- [how to read people](https://lifestyle.allwomenstalk.com/how-to-read-people/)
+- [reasons why you are amazing](https://love.allwomenstalk.com/reasons-youre-more-desirable-than-you-think/)
+- [37aa shoe size in us](https://inspiration.allwomenstalk.com/making-the-most-of-being-different/)
+- [gut instincts you should never ignore in a relatio...](https://lifestyle.allwomenstalk.com/gut-feelings-you-should-never-ignore/)
+- [post grad life](https://lifestyle.allwomenstalk.com/the-downside-to-life-as-a-post-grad/)
+- [dreaming of running effortlessly](https://lifestyle.allwomenstalk.com/what-these-dreams-are-trying-to-tell-you/)
 - [8 Vital Things Every Teenager Needs to Know ...](https://parenting.allwomenstalk.com/8-vital-things-every-teenager-needs-to-know/)
 - [Love Tips: 8 Things You Wish You Knew when You Wer...](https://love.allwomenstalk.com/love-tips-things-you-wish-you-knew-when-you-were-a-teenager/)
 

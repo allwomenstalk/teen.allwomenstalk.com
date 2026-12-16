@@ -43,15 +43,15 @@ These are 7 mottos that can help make your school year the best ever. Which of t
 ## Related Posts
 
 - [7.2 trillion degrees fahrenheit](https://lifestyle.allwomenstalk.com/these-hot-facts-about-temperature-are-so-cool-to-know/)
-- [7 cardinal rules of life](https://inspiration.allwomenstalk.com/the-cardinal-rules-of-life-every-woman-should-follow/)
-- [finger stretches for typing](https://fitness.allwomenstalk.com/dont-let-typing-ruin-your-wrists-hand-exercises/)
-- [funny mascara memes](https://beauty.allwomenstalk.com/get-ready-to-giggle-at-these-funny-beauty-memes/)
-- [tips for living alone for the first time](https://teen.allwomenstalk.com/how-to-survive-your-first-year-living-alone/)
-- [7 girls friends](https://lifestyle.allwomenstalk.com/the-friends-you-need-to-get-rid-of-asap/)
 - [how to slow dance with a boy](https://love.allwomenstalk.com/a-girls-guide-to-slow-dancing/)
-- [slimming styles](https://fashion.allwomenstalk.com/slimming-style-rules-to-live-by/)
-- [how to hide a camel toe](https://fashion.allwomenstalk.com/how-to-prevent-camel-toe/)
+- [7 cardinal rules of life](https://inspiration.allwomenstalk.com/the-cardinal-rules-of-life-every-woman-should-follow/)
 - [cute password ideas for girls](https://lifestyle.allwomenstalk.com/are-your-passwords-safe/)
+- [finger stretches for typing](https://fitness.allwomenstalk.com/dont-let-typing-ruin-your-wrists-hand-exercises/)
+- [tips for living alone for the first time](https://teen.allwomenstalk.com/how-to-survive-your-first-year-living-alone/)
+- [how to hide a camel toe](https://fashion.allwomenstalk.com/how-to-prevent-camel-toe/)
+- [slimming styles](https://fashion.allwomenstalk.com/slimming-style-rules-to-live-by/)
+- [7 girls friends](https://lifestyle.allwomenstalk.com/the-friends-you-need-to-get-rid-of-asap/)
+- [funny mascara memes](https://beauty.allwomenstalk.com/get-ready-to-giggle-at-these-funny-beauty-memes/)
 - [Memorable Survival Tips for Girls Heading into the...](https://lifestyle.allwomenstalk.com/almost-time-to-graduate-heres-how-to-survive-in-the-real-world/)
 - [Powerful Tipsfor Girls Who Want to Stand out from ...](https://inspiration.allwomenstalk.com/amazing-ways-to-stand-out-from-the-crowd/)
 
