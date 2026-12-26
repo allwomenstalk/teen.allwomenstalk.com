@@ -1,12 +1,12 @@
 ---
-title: "7 Questions to Ask Yourself when Your Two Dream Colleges Accept You ..."
-description: "How Important is Rank?; Do They Have Your Major?; What’s the Culture like?; How is the Financial Aid Package?; Will You Be Able to Come Home?"
+title: "7 Questions to Ask Yourself when Your Two Dream Colleges Accept You"
+description: "One of the best problems a teenager can face is getting accepted into both of her dream schools!"
 url: "https://teen.allwomenstalk.com/questions-to-ask-yourself-when-your-two-dream-colleges-accept-you/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Questions to Ask Yourself when Your Two Dream Colleges Accept You ...
+# 7 Questions to Ask Yourself when Your Two Dream Colleges Accept You
 
 One of the best problems a teenager can face is getting accepted into both of her dream schools! First of all, congratulations, second of all, good luck making this nearly impossible decision! To help make the process a little easier, here area few key questions to ask yourself when both of your dream schools accept you.
 
@@ -42,18 +42,18 @@ No matter which college you attend, you'll be taking a major step forward in you
 
 ## Related Posts
 
-- [while analyzing sonia's features, you noticed that...](https://teen.allwomenstalk.com/never-fail-a-class-again-tips-for-getting-your-teacher-to-like-you/)
-- [shhh secrets reviews](https://teen.allwomenstalk.com/shhh-no-one-ever-tells-you-these-secrets-about-college/)
-- [Avoid the Freshman 15 - Here's How to Stay Healthy...](https://health.allwomenstalk.com/avoid-the-freshman-heres-how-to-stay-healthy-as-a-college-kid/)
-- [This is How You Can Afford College All on Your Own...](https://money.allwomenstalk.com/this-is-how-you-can-afford-college-all-on-your-own/)
-- [School's Almost out! Don't Make These Post-Grad Mo...](https://money.allwomenstalk.com/schools-almost-out-dont-make-these-post-grad-money-mistakes/)
-- [Money Lessons You Learn when in College ...](https://money.allwomenstalk.com/money-lessons-you-learn-when-in-college/)
-- [Heading to College ? Here's How to Make the Most o...](https://teen.allwomenstalk.com/heres-how-to-make-the-most-of-your-last-summer-before-college/)
-- [7 Life Lessons That College Won't Teach You ...](https://inspiration.allwomenstalk.com/life-lessons-that-college-wont-teach-you/)
-- [How to Have Fun in College without Spending a Dime...](https://money.allwomenstalk.com/how-to-have-fun-in-college-without-spending-a-dime/)
+- [7 Life Lessons That College Won't Teach You](https://inspiration.allwomenstalk.com/life-lessons-that-college-wont-teach-you/)
+- [This is How You Can Afford College All on Your Own](https://money.allwomenstalk.com/this-is-how-you-can-afford-college-all-on-your-own/)
+- [while analyzing sonia's features, you noticed that she has a double chin. how can you use makeup to reduce the appearance of her double chin?](https://teen.allwomenstalk.com/never-fail-a-class-again-tips-for-getting-your-teacher-to-like-you/)
+- [Avoid the Freshman 15 - Here's How to Stay Healthy as a College Kid](https://health.allwomenstalk.com/avoid-the-freshman-heres-how-to-stay-healthy-as-a-college-kid/)
+- [Money Lessons You Learn when in College](https://money.allwomenstalk.com/money-lessons-you-learn-when-in-college/)
+- [How to Have Fun in College without Spending a Dime](https://money.allwomenstalk.com/how-to-have-fun-in-college-without-spending-a-dime/)
 - [sufficient skills](https://teen.allwomenstalk.com/self-sufficient-skills-thatll-help-you-when-you-reach-college/)
-- [7 Ways to Prep for College ...](https://lifestyle.allwomenstalk.com/7-ways-to-prep-for-college/)
-- [7 Questions to Ask Yourself before Your First Time...](https://love.allwomenstalk.com/7-questions-to-ask-yourself-before-your-first-time/)
+- [School's Almost out! Don't Make These Post-Grad Money Mistakes](https://money.allwomenstalk.com/schools-almost-out-dont-make-these-post-grad-money-mistakes/)
+- [shhh secrets reviews](https://teen.allwomenstalk.com/shhh-no-one-ever-tells-you-these-secrets-about-college/)
+- [Heading to College ? Here's How to Make the Most of the Summer before](https://teen.allwomenstalk.com/heres-how-to-make-the-most-of-your-last-summer-before-college/)
+- [7 Ways to Prep for College](https://lifestyle.allwomenstalk.com/7-ways-to-prep-for-college/)
+- [7 Questions to Ask Yourself before Your First Time](https://love.allwomenstalk.com/7-questions-to-ask-yourself-before-your-first-time/)
 
 ## Site Information
 

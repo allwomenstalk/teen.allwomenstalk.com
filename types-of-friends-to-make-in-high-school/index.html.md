@@ -1,12 +1,12 @@
 ---
-title: "7 Types of Friends to Make in High School ..."
-description: "The over Achiever; The Wild One; The Moral Compass; The Good Listener; The BookWorm"
+title: "7 Types of Friends to Make in High School"
+description: "You’ll make tons of friends during high school, but some types of friends will have a greater impact on your life."
 url: "https://teen.allwomenstalk.com/types-of-friends-to-make-in-high-school/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Types of Friends to Make in High School ...
+# 7 Types of Friends to Make in High School
 
 You’ll make tons of friends during high school, but some types of friends will have a greater impact on your life. Some friends will last a lifetime, and others will simply shape your personality now before you go your separate ways. But there are certain types of friends you should definitely make in high school, to ensure that you have the best high school experience possible!
 
@@ -56,18 +56,18 @@ One of the most important components of high school is the friends you’ll make
 
 ## Related Posts
 
+- [clubs to join in high school](https://teen.allwomenstalk.com/clubs-to-join-at-your-high-school/)
+- [7 effective study habits](https://teen.allwomenstalk.com/tips-on-how-to-create-good-study-habits-that-will-help-you-pass-all-the-exams/)
+- [good health habits for students](https://teen.allwomenstalk.com/healthy-habits-to-start-in-high-school/)
 - [pros and cons of a community college](https://teen.allwomenstalk.com/pros-and-cons-of-community-college/)
 - [what has my school taught me essay](https://teen.allwomenstalk.com/important-lessons-high-school-taught-me/)
-- [good health habits for students](https://teen.allwomenstalk.com/healthy-habits-to-start-in-high-school/)
-- [7 effective study habits](https://teen.allwomenstalk.com/tips-on-how-to-create-good-study-habits-that-will-help-you-pass-all-the-exams/)
 - [9 things in the world](https://teen.allwomenstalk.com/things-i-wish-i-knew-about-the-real-world-in-university/)
-- [safety tips for teenage girl](https://teen.allwomenstalk.com/tips-for-staying-safe-in-high-school/)
-- [clubs to join in high school](https://teen.allwomenstalk.com/clubs-to-join-at-your-high-school/)
-- [things to look forward to in college](https://teen.allwomenstalk.com/thrilling-things-to-look-forward-to-in-college/)
-- [best way to organize school work](https://teen.allwomenstalk.com/ways-to-organize-college-work/)
 - [how to pledge a sorority](https://teen.allwomenstalk.com/things-i-wish-i-knew-when-i-was-pledging-a-sorority/)
-- [7 Outrageously Excellent Ways to Find New Friends ...](https://lifestyle.allwomenstalk.com/outrageously-excellent-ways-to-find-new-friends/)
-- [7 Ways to Be a Great Friend ...](https://allwomenstalk.com/7-ways-to-be-a-great-friend/)
+- [best way to organize school work](https://teen.allwomenstalk.com/ways-to-organize-college-work/)
+- [safety tips for teenage girl](https://teen.allwomenstalk.com/tips-for-staying-safe-in-high-school/)
+- [things to look forward to in college](https://teen.allwomenstalk.com/thrilling-things-to-look-forward-to-in-college/)
+- [7 Outrageously Excellent Ways to Find New Friends](https://lifestyle.allwomenstalk.com/outrageously-excellent-ways-to-find-new-friends/)
+- [7 Ways to Be a Great Friend](https://allwomenstalk.com/7-ways-to-be-a-great-friend/)
 
 ## Site Information
 

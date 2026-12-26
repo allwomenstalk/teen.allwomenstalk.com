@@ -1,12 +1,12 @@
 ---
-title: "9 Quick Ways to Become Friends with Your New Dormmates ..."
-description: "Be Respectful of Each Other's Space; Find Common Ground; Accept Differences; Set Ground Rules; Attend a Campus Event Together"
+title: "9 Quick Ways to Become Friends with Your New Dormmates"
+description: "You've moved into a dorm for the first time and now you're faced with trying to find ways to become friends with new dormmates."
 url: "https://teen.allwomenstalk.com/quick-ways-to-become-friends-with-your-new-dormmates/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 9 Quick Ways to Become Friends with Your New Dormmates ...
+# 9 Quick Ways to Become Friends with Your New Dormmates
 
 You've moved into a dorm for the first time and now you're faced with trying to find ways to become friends with new dormmates. It's honestly not as hard as it sounds. While you may not be friends with everyone around, you can make friends with quite a few people. Once you learn the ways to become friends with new dormmates, you'll likely find you have brand new friends for life.
 
@@ -50,18 +50,18 @@ No matter what else you do, just be yourself and respect your dormmates. These t
 
 ## Related Posts
 
-- [moving into his house](https://love.allwomenstalk.com/tips-for-moving-into-your-partners-home/)
-- [what to ask when apartment shopping](https://money.allwomenstalk.com/questions-you-need-to-ask-when-shopping-for-your-first-apartment/)
-- [moving in with boyfriend quotes](https://love.allwomenstalk.com/great-reasons-to-wait-before-moving-in-with-your-boyfriend/)
-- [learn how to survive alone](https://lifestyle.allwomenstalk.com/important-lessons-you-learn-when-you-live-alone/)
-- [holiday accommodation](https://travel.allwomenstalk.com/holiday-accommodation-issues-and-how-to-deal-with-them/)
+- [how to buy a mattress pad](https://lifestyle.allwomenstalk.com/things-to-consider-when-buying-a-mattress-pad/)
 - [things to consider when emigrating](https://travel.allwomenstalk.com/things-to-consider-when-emigrating/)
-- [declaring noisy neighbours when selling](https://lifestyle.allwomenstalk.com/tips-for-living-next-to-noisy-neighbors/)
+- [holiday accommodation](https://travel.allwomenstalk.com/holiday-accommodation-issues-and-how-to-deal-with-them/)
+- [moving in with boyfriend quotes](https://love.allwomenstalk.com/great-reasons-to-wait-before-moving-in-with-your-boyfriend/)
+- [moving into his house](https://love.allwomenstalk.com/tips-for-moving-into-your-partners-home/)
+- [learn how to survive alone](https://lifestyle.allwomenstalk.com/important-lessons-you-learn-when-you-live-alone/)
+- [what to ask when apartment shopping](https://money.allwomenstalk.com/questions-you-need-to-ask-when-shopping-for-your-first-apartment/)
 - [living in small apartment](https://lifestyle.allwomenstalk.com/ways-to-make-living-in-a-small-apartment-work/)
 - [roommate houses for rent](https://money.allwomenstalk.com/practical-ways-to-save-on-rent-without-getting-a-roommate/)
-- [how to buy a mattress pad](https://lifestyle.allwomenstalk.com/things-to-consider-when-buying-a-mattress-pad/)
-- [10 Tips to Break the Ice with Someone New ...](https://allwomenstalk.com/10-tips-to-break-the-ice-with-someone-new/)
-- [8 Ways to Make New Friends ...](https://allwomenstalk.com/8-ways-to-make-new-friends/)
+- [declaring noisy neighbours when selling](https://lifestyle.allwomenstalk.com/tips-for-living-next-to-noisy-neighbors/)
+- [10 Tips to Break the Ice with Someone New](https://allwomenstalk.com/10-tips-to-break-the-ice-with-someone-new/)
+- [8 Ways to Make New Friends](https://allwomenstalk.com/8-ways-to-make-new-friends/)
 
 ## Site Information
 

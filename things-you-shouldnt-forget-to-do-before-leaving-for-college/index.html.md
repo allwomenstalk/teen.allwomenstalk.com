@@ -1,12 +1,12 @@
 ---
-title: "7 MajorPre-College Must Dos All Girls Need to Put on Their List ..."
-description: "Have Some Fun with Your High School Friends; Figure out That Thing Called Laundry; Downsize Your Belongings before You Start Packing"
+title: "7 MajorPre-College Must Dos All Girls Need to Put on Their List"
+description: "So you’re off to college? Congratulations!"
 url: "https://teen.allwomenstalk.com/things-you-shouldnt-forget-to-do-before-leaving-for-college/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2023-08-27"
 ---
 
-# 7 MajorPre\-College Must Dos All Girls Need to Put on Their List ...
+# 7 MajorPre\-College Must Dos All Girls Need to Put on Their List
 
 So you’re off to college? Congratulations! You are about to start a wonderful new chapter in your life that you’ll always remember with lots of love. College is a time to make new friends, have fun and get ready to launch your career. Before you move into your new dorm, there are some things you should be sure to do. That way, you’ll be totally ready for your new life on campus. Add these to your to-do list before you hit the road.
 
@@ -42,18 +42,18 @@ What college are you going to? Will this list help you be prepared for your awes
 
 ## Related Posts
 
-- [Life-Changing Self Love Tips for Girls Who Want to...](https://inspiration.allwomenstalk.com/you-will-love-yourself-more-by-the-minute-with-these-self-love-tips/)
-- [7 Inspirational Tips for Girls Who Want to Be Emot...](https://inspiration.allwomenstalk.com/behaviors-of-emotionally-wealthy-people-that-will-inspire-you/)
-- [7 Dangerous Dont's for Girls Who Gonna Be under th...](https://health.allwomenstalk.com/mistakes-you-dont-want-to-make-under-the-sun/)
-- [Life-Changing Tips for Girls Who Want to Nail Thei...](https://weightloss.allwomenstalk.com/ways-to-overcome-the-obstacles-of-weight-loss/)
-- [Smart and Savvy Girls Guide to Fighting Brain Fog ...](https://health.allwomenstalk.com/are-you-being-held-back-by-brain-fog-fight-it-for-a-clearer-view-of-life/)
-- [7 Classic Mistakes All Girl Who Use the Scale Make...](https://weightloss.allwomenstalk.com/are-you-making-these-mistakes-when-you-weigh-yourself/)
 - [characteristics of popular people](https://inspiration.allwomenstalk.com/habits-that-all-popular-people-have/)
-- [Brilliant Tips for Selling Your Stuff Online for G...](https://money.allwomenstalk.com/heres-how-to-make-unlimited-money-by-selling-your-stuff-online/)
-- [7 Genius Hacksfor Girls Who Need Undeniable Confid...](https://love.allwomenstalk.com/little-tricks-thatll-give-you-first-date-confidence/)
-- [7 Questions to Answer 🤓 for Girls Who Are Feeling...](https://inspiration.allwomenstalk.com/are-you-alive-or-just-existing/)
-- [10 General Tips for High School Girls ...](https://allwomenstalk.com/10-general-tips-for-high-school-girls/)
-- [7 Tips a Highschool Student Should Have ...](https://allwomenstalk.com/7-tips-a-highschool-student-should-have/)
+- [7 Questions to Answer 🤓 for Girls Who Are Feeling Lost in Life 🤔](https://inspiration.allwomenstalk.com/are-you-alive-or-just-existing/)
+- [7 Inspirational Tips for Girls Who Want to Be Emotionally Wealthy](https://inspiration.allwomenstalk.com/behaviors-of-emotionally-wealthy-people-that-will-inspire-you/)
+- [Life-Changing Self Love Tips for Girls Who Want to Be Happier](https://inspiration.allwomenstalk.com/you-will-love-yourself-more-by-the-minute-with-these-self-love-tips/)
+- [Smart and Savvy Girls Guide to Fighting Brain Fog](https://health.allwomenstalk.com/are-you-being-held-back-by-brain-fog-fight-it-for-a-clearer-view-of-life/)
+- [7 Genius Hacksfor Girls Who Need Undeniable Confidence on a First Date](https://love.allwomenstalk.com/little-tricks-thatll-give-you-first-date-confidence/)
+- [Brilliant Tips for Selling Your Stuff Online for Girls Who Need Extra Cash Fast](https://money.allwomenstalk.com/heres-how-to-make-unlimited-money-by-selling-your-stuff-online/)
+- [Life-Changing Tips for Girls Who Want to Nail Their Weight Loss Goals](https://weightloss.allwomenstalk.com/ways-to-overcome-the-obstacles-of-weight-loss/)
+- [7 Classic Mistakes All Girl Who Use the Scale Make](https://weightloss.allwomenstalk.com/are-you-making-these-mistakes-when-you-weigh-yourself/)
+- [7 Dangerous Dont's for Girls Who Gonna Be under the Sun All Day](https://health.allwomenstalk.com/mistakes-you-dont-want-to-make-under-the-sun/)
+- [10 General Tips for High School Girls](https://allwomenstalk.com/10-general-tips-for-high-school-girls/)
+- [7 Tips a Highschool Student Should Have](https://allwomenstalk.com/7-tips-a-highschool-student-should-have/)
 
 ## Site Information
 

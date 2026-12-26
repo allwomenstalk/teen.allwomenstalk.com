@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Avoid Doing in High School under All Circumstances ..."
-description: "Talk Trash about Your Friends; Get in with the Wrong Crowd; Try to Become ‘popular’; Badmouthing Teachers on Social Media; Pull an All-nighter"
+title: "7 Things to Avoid Doing in High School under All Circumstances"
+description: "Everyone’s high school experience is very different, but there are some things to avoid doing in high school that everyone agrees on."
 url: "https://teen.allwomenstalk.com/things-to-avoid-doing-in-high-school-under-all-circumstances/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2020-12-15"
 ---
 
-# 7 Things to Avoid Doing in High School under All Circumstances ...
+# 7 Things to Avoid Doing in High School under All Circumstances
 
 Everyone’s high school experience is very different, but there are some things to avoid doing in high school that everyone agrees on. While it is up to you what friends you will make and what type of person you will become, there are a few rules that you should follow during those four years. That way you can make sure that your social life and education don’t suffer and you get the most out of your experience. Here are top 7 things to avoid doing in high school under all circumstances.
 
@@ -42,18 +42,18 @@ High school can seem like a big and unfamiliar place when you first get to exper
 
 ## Related Posts
 
-- [happiness is not something far away and unattainab...](https://inspiration.allwomenstalk.com/common-beliefs-of-unhappy-people-that-you-should-stay-far-away-from/)
+- [happiness is not something far away and unattainable](https://inspiration.allwomenstalk.com/common-beliefs-of-unhappy-people-that-you-should-stay-far-away-from/)
 - [movies about flirting](https://love.allwomenstalk.com/worst-flirting-moves-that-just-dont-work-in-real-life/)
+- [shortcuts in life](https://inspiration.allwomenstalk.com/shortcuts-you-will-regret-taking-in-life/)
 - [things to not do while on your period](https://funny.allwomenstalk.com/things-you-should-never-do-while-on-your-period/)
 - [things never to say to someone who just came out](https://lifestyle.allwomenstalk.com/things-you-should-never-say-about-yourself/)
-- [shortcuts in life](https://inspiration.allwomenstalk.com/shortcuts-you-will-regret-taking-in-life/)
-- [things to talk about with a new friend](https://lifestyle.allwomenstalk.com/things-to-avoid-saying-to-a-new-friend/)
-- [shmerms_](https://health.allwomenstalk.com/personal-items-you-shouldnt-share-to-avoid-germ-transference/)
 - [job description cliches](https://lifestyle.allwomenstalk.com/worst-cliches-to-avoid-during-a-job-interview/)
 - [10 things a man can only do](https://love.allwomenstalk.com/things-a-woman-should-never-do-for-a-man/)
 - [questions you should never ask a girl](https://lifestyle.allwomenstalk.com/questions-you-should-never-ask/)
-- [7 Things You Should Never Tell Your Kids ...](https://allwomenstalk.com/7-things-you-should-never-tell-your-kids/)
-- [8 Things to Never Tell Your Parents ...](https://allwomenstalk.com/8-things-to-never-tell-your-parents/)
+- [things to talk about with a new friend](https://lifestyle.allwomenstalk.com/things-to-avoid-saying-to-a-new-friend/)
+- [shmerms_](https://health.allwomenstalk.com/personal-items-you-shouldnt-share-to-avoid-germ-transference/)
+- [7 Things You Should Never Tell Your Kids](https://allwomenstalk.com/7-things-you-should-never-tell-your-kids/)
+- [8 Things to Never Tell Your Parents](https://allwomenstalk.com/8-things-to-never-tell-your-parents/)
 
 ## Site Information
 

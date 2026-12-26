@@ -1,12 +1,12 @@
 ---
-title: "7 Hilarious Ideas for Memorable Senior Year Pranks ..."
-description: "Chicken in the Halls; Post-its Everywhere; Cups Filled with Water; Alarm Clocks; Color the Pool"
+title: "7 Hilarious Ideas for Memorable Senior Year Pranks"
+description: "For the seniors of 2014, there is less than five months of school left, which means it is almost time to come up with some of the most memorable senior…"
 url: "https://teen.allwomenstalk.com/hilarious-ideas-for-memorable-senior-year-pranks/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2024-08-02"
 ---
 
-# 7 Hilarious Ideas for Memorable Senior Year Pranks ...
+# 7 Hilarious Ideas for Memorable Senior Year Pranks
 
 For the seniors of 2014, there is less than five months of school left, which means it is almost time to come up with some of the most memorable senior year pranks. Saying goodbye to high school comes with the responsibility of leaving legacy behind so that your graduating class can be remembered forever. However it is always important to know your limits and avoid getting out of control. So here are several harmless and memorable senior year pranks for your inspiration!
 
@@ -44,16 +44,16 @@ Senior pranks are very hard to pull off without getting everyone into serious tr
 
 - [how to celebrate your birthday](https://lifestyle.allwomenstalk.com/ways-to-celebrate-your-birthday/)
 - [weird online tests](https://lifestyle.allwomenstalk.com/fun-online-quizzes-to-take-when-youre-bored-out-of-your-mind/)
-- [two player card games for kids](https://lifestyle.allwomenstalk.com/great-and-fun-card-games-for-kids/)
 - [fun two person card games](https://lifestyle.allwomenstalk.com/ways-to-entertain-yourself-with-a-deck-of-cards/)
-- [what to do when snowed in](https://lifestyle.allwomenstalk.com/fun-things-to-do-if-youre-snowed-in/)
+- [two player card games for kids](https://lifestyle.allwomenstalk.com/great-and-fun-card-games-for-kids/)
+- [what types of parties are there](https://lifestyle.allwomenstalk.com/different-parties-to-host-for-friends-and-family-this-year/)
 - [games with friends](https://lifestyle.allwomenstalk.com/interesting-party-games-to-play-with-your-friends/)
 - [movies for slumber party](https://lifestyle.allwomenstalk.com/creative-slumber-party-ideas-that-will-put-girly-movies-to-shame/)
-- [teenager job ideas](https://teen.allwomenstalk.com/great-job-ideas-for-teenagers-that-are-worth-taking-up/)
 - [fun things to do with mom and daughter near me](https://parenting.allwomenstalk.com/fun-activities-to-do-with-your-daughter/)
-- [what types of parties are there](https://lifestyle.allwomenstalk.com/different-parties-to-host-for-friends-and-family-this-year/)
-- [7 Ways to Celebrate a Teen's Birthday ...](https://parenting.allwomenstalk.com/7-ways-to-celebrate-a-teens-birthday/)
-- [7 Funny Jokes to Help You Smile ...](https://allwomenstalk.com/7-funny-jokes-to-help-you-smile/)
+- [teenager job ideas](https://teen.allwomenstalk.com/great-job-ideas-for-teenagers-that-are-worth-taking-up/)
+- [what to do when snowed in](https://lifestyle.allwomenstalk.com/fun-things-to-do-if-youre-snowed-in/)
+- [7 Ways to Celebrate a Teen's Birthday](https://parenting.allwomenstalk.com/7-ways-to-celebrate-a-teens-birthday/)
+- [7 Funny Jokes to Help You Smile](https://allwomenstalk.com/7-funny-jokes-to-help-you-smile/)
 
 ## Site Information
 

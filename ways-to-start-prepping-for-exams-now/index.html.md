@@ -1,12 +1,12 @@
 ---
-title: "Awesome Ways to Start Prepping for Exams Now ..."
-description: "Collect Your Notes; Understand Concepts; Study Group; Practise Tests; Tidy Study Space"
+title: "Awesome Ways to Start Prepping for Exams Now"
+description: "It might not seem like it right now, but exams are coming round the corner quicker than you might like to admit!"
 url: "https://teen.allwomenstalk.com/ways-to-start-prepping-for-exams-now/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# Awesome Ways to Start Prepping for Exams Now ...
+# Awesome Ways to Start Prepping for Exams Now
 
 It might not seem like it right now, but exams are coming round the corner quicker than you might like to admit! That's why you need some easy **ways to start prepping for exams now**. The most astute and academic of students will probably have already been revising for their exams for a long time now, but if you are more of a standard, average student, then it is the case that you haven’t really started to think about them yet! There is no use burying your head in the sand when it comes to exam prep. The better prepared you are to take on the timed tests, the better chance you have of gaining some great marks. Time to be proactive and get the ball rolling. Here are some ideal **ways to start prepping for exams now**.
 
@@ -32,18 +32,18 @@ A clean working environment promotes a clean and clear mind, and this is the per
 
 ## Related Posts
 
-- [bad studying habits](https://lifestyle.allwomenstalk.com/the-bad-habits-that-can-wreck-your-studies/)
-- [Awesome Tips for How to Avoid Getting a College Re...](https://teen.allwomenstalk.com/awesome-tips-for-how-to-avoid-getting-a-college-rejection/)
-- [The Best Tips Ever to Ace Exams ...](https://teen.allwomenstalk.com/best-tips-to-ace-exams/)
+- [Awesome Tips for How to Avoid Getting a College Rejection](https://teen.allwomenstalk.com/awesome-tips-for-how-to-avoid-getting-a-college-rejection/)
+- [Pro Tips for Managing Anxiety at College](https://health.allwomenstalk.com/tips-for-managing-anxiety-at-college/)
+- [How to Manage Multiple College Deadlines](https://teen.allwomenstalk.com/how-to-manage-multiple-college-deadlines/)
+- [The Best Tips Ever to Ace Exams](https://teen.allwomenstalk.com/best-tips-to-ace-exams/)
 - [how to make money in grad school](https://money.allwomenstalk.com/ways-to-earn-money-in-grad-school/)
-- [5 Exceptional Ways to Alleviate Stress during Coll...](https://teen.allwomenstalk.com/exceptional-ways-to-alleviate-stress-during-college-application-season/)
-- [how do college dorms stay safe urban safety soluti...](https://lifestyle.allwomenstalk.com/smart-tips-on-how-to-stay-safe-on-campus/)
-- [Pro Tips for Managing Anxiety at College ...](https://health.allwomenstalk.com/tips-for-managing-anxiety-at-college/)
-- [Awesome Ways to Make Your Money Last ⏳ in College ...](https://money.allwomenstalk.com/awesome-ways-to-make-your-money-last-in-college/)
-- [Why 🤔 Some Students Always Get an a ...](https://teen.allwomenstalk.com/why-some-students-always-get-an-a/)
-- [How to Manage Multiple College Deadlines ...](https://teen.allwomenstalk.com/how-to-manage-multiple-college-deadlines/)
-- [7 Ways to Prep for College ...](https://lifestyle.allwomenstalk.com/7-ways-to-prep-for-college/)
-- [10 Top Tips on Getting Ready for Exams ...](https://allwomenstalk.com/10-top-tips-on-getting-ready-for-exams/)
+- [5 Exceptional Ways to Alleviate Stress during College Application Season](https://teen.allwomenstalk.com/exceptional-ways-to-alleviate-stress-during-college-application-season/)
+- [how do college dorms stay safe urban safety solutions](https://lifestyle.allwomenstalk.com/smart-tips-on-how-to-stay-safe-on-campus/)
+- [Awesome Ways to Make Your Money Last ⏳ in College](https://money.allwomenstalk.com/awesome-ways-to-make-your-money-last-in-college/)
+- [bad studying habits](https://lifestyle.allwomenstalk.com/the-bad-habits-that-can-wreck-your-studies/)
+- [Why 🤔 Some Students Always Get an a](https://teen.allwomenstalk.com/why-some-students-always-get-an-a/)
+- [7 Ways to Prep for College](https://lifestyle.allwomenstalk.com/7-ways-to-prep-for-college/)
+- [10 Top Tips on Getting Ready for Exams](https://allwomenstalk.com/10-top-tips-on-getting-ready-for-exams/)
 
 ## Site Information
 

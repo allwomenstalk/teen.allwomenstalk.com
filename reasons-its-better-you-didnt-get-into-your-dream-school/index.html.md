@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons It's Better You Didn't Get into Your Dream School ..."
-description: "It Wasn’t Meant to Be; Something Better Will Happen; You Were Meant to Follow Another Path; The Lowest of Lows Come before the Highest of Highs"
+title: "7 Reasons It's Better You Didn't Get into Your Dream School"
+description: "It’s that awful time of year where every high school senior is worrying that maybe you didn’t get into your dream school."
 url: "https://teen.allwomenstalk.com/reasons-its-better-you-didnt-get-into-your-dream-school/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Reasons It's Better You Didn't Get into Your Dream School ...
+# 7 Reasons It's Better You Didn't Get into Your Dream School
 
 It’s that awful time of year where every high school senior is worrying that maybe you didn’t get into your dream school. Maybe you don’t know yet, or maybe you’ve already been rejected. If you’re one of the latter, don’t worry. You will find out where you’re supposed to be, and you’ll figure out why it happened. However, these realizations happen with time. Eventually, you will be at peace with the fact that you didn’t get into your dream school, but until then, maybe this reasoning will help you out a little bit.
 
@@ -42,18 +42,18 @@ Were you rejected by your dream school? What advice would you give to girls goin
 
 ## Related Posts
 
-- [7 Reasons It May Be Better to Lose than to Win at ...](https://funny.allwomenstalk.com/reasons-it-may-be-better-to-lose-than-to-win-at-the-oscars/)
-- [7 Reasons to Let Go of a Grudge You Have Been Clin...](https://inspiration.allwomenstalk.com/reasons-to-let-go-of-a-grudge-you-have-been-clinging-to/)
+- [7 Reasons to Let Go of a Grudge You Have Been Clinging to](https://inspiration.allwomenstalk.com/reasons-to-let-go-of-a-grudge-you-have-been-clinging-to/)
+- [7 Reasons Why You May Not Identify with the TV Show Girls](https://movies.allwomenstalk.com/reasons-why-you-may-not-identify-with-the-tv-show-girls/)
+- [Reasons It's Okay to Say No from Time to Time for Your Own Wellbeing](https://inspiration.allwomenstalk.com/reasons-its-okay-to-say-no-from-time-to-time/)
 - [valid reason for leave](https://money.allwomenstalk.com/valid-reasons-to-leave-your-job/)
-- [7 Reasons Why You May Not Identify with the TV Sho...](https://movies.allwomenstalk.com/reasons-why-you-may-not-identify-with-the-tv-show-girls/)
 - [loreal paris riche le stylo bronzed](https://lifestyle.allwomenstalk.com/reasons-why-its-fine-not-to-be-sociable/)
-- [7 Reasons Why You Shouldn't Get Married with Debt ...](https://money.allwomenstalk.com/reasons-why-you-shouldnt-get-married-with-debt/)
+- [7 Reasons It May Be Better to Lose than to Win at the Oscars](https://funny.allwomenstalk.com/reasons-it-may-be-better-to-lose-than-to-win-at-the-oscars/)
 - [why do i not want to get married](https://love.allwomenstalk.com/reasons-why-its-okay-to-not-want-to-get-married/)
-- [Reasons It's Okay to Say No from Time to Time for ...](https://inspiration.allwomenstalk.com/reasons-its-okay-to-say-no-from-time-to-time/)
-- [don't turn your hobby into a job](https://money.allwomenstalk.com/reasons-why-you-shouldnt-turn-your-hobby-into-a-side-business/)
 - [he hasn't text me](https://love.allwomenstalk.com/possible-reasons-he-hasnt-texted-you/)
-- [7 Reasons Children do Not Want to Go to School ...](https://parenting.allwomenstalk.com/7-reasons-children-do-not-want-to-go-to-school/)
-- [7 Reasons Not to Drop out of School ...](https://allwomenstalk.com/7-reasons-not-to-drop-out-of-school/)
+- [don't turn your hobby into a job](https://money.allwomenstalk.com/reasons-why-you-shouldnt-turn-your-hobby-into-a-side-business/)
+- [7 Reasons Why You Shouldn't Get Married with Debt](https://money.allwomenstalk.com/reasons-why-you-shouldnt-get-married-with-debt/)
+- [7 Reasons Children do Not Want to Go to School](https://parenting.allwomenstalk.com/7-reasons-children-do-not-want-to-go-to-school/)
+- [7 Reasons Not to Drop out of School](https://allwomenstalk.com/7-reasons-not-to-drop-out-of-school/)
 
 ## Site Information
 

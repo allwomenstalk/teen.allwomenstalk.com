@@ -1,12 +1,12 @@
 ---
-title: "Survival Tips for Those Whose Friends Are Away at College ..."
-description: "Make Sure Your Friends Know They’re Important to You; Focus on Your Own Likes and Dislikes; Make the Most of Your Current Life"
+title: "Survival Tips for Those Whose Friends Are Away at College"
+description: "One of the hardest transitions of my life was when my friends went away to college."
 url: "https://teen.allwomenstalk.com/how-to-survive-when-all-of-your-friends-are-away-at-college/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2023-09-27"
 ---
 
-# Survival Tips for Those Whose Friends Are Away at College ...
+# Survival Tips for Those Whose Friends Are Away at College
 
 One of the hardest transitions of my life was when my friends went away to college. We were the same age, but I had decided to stay in my hometown for college while most of them moved away. I’ve been reminded just what a difficult transition it was this year, when my brother moved across the country and away from his friends to go to college. No matter where you are in life, leaving your friends to start a new chapter of your life is difficult. Whether you’re still in high school and all of your friends left for college, or you decided to stay in your hometown while your friends left, surviving this transition is not an easy task, and it’s a change that takes some getting used to!
 
@@ -42,18 +42,18 @@ How have you dealt with your friends leaving for college? Let me know in the com
 
 ## Related Posts
 
-- [bs essay](https://teen.allwomenstalk.com/how-to-bs-an-essay-and-still-get-an-a/)
-- [get schooled online free](https://lifestyle.allwomenstalk.com/ways-to-get-schooled-online/)
-- [what to follow on twitter](https://apps.allwomenstalk.com/most-fun-and-useful-twitter-accounts-for-students-to-follow/)
 - [life hacks for college students](https://lifestyle.allwomenstalk.com/lifesaving-life-hacks-for-college-students/)
-- [how to make the week go by fast](https://teen.allwomenstalk.com/how-to-make-the-school-week-go-by-faster/)
-- [partying in college](https://lifestyle.allwomenstalk.com/alternatives-to-partying-in-college/)
 - [college surveys for money](https://money.allwomenstalk.com/online-surveys-thatll-help-struggling-college-students-make-money/)
-- [select the correct answer. identify the place show...](https://apps.allwomenstalk.com/apps-thatll-make-college-a-total-breeze/)
-- [why are college students broke](https://money.allwomenstalk.com/every-broke-college-student-needs-to-hear-this-news/)
 - [dating mistakes to avoid](https://love.allwomenstalk.com/dating-mistakes-to-avoid-making-in-college/)
-- [9 Useful Tips for the College Student ...](https://allwomenstalk.com/9-useful-tips-for-the-college-student/)
-- [7 Tips to Survive Your First Summer as a College G...](https://lifestyle.allwomenstalk.com/tips-to-survive-your-first-summer-as-a-college-graduate/)
+- [get schooled online free](https://lifestyle.allwomenstalk.com/ways-to-get-schooled-online/)
+- [bs essay](https://teen.allwomenstalk.com/how-to-bs-an-essay-and-still-get-an-a/)
+- [select the correct answer. identify the place shown in the picture. a. machu picchu b. copán c. teotihuacán d. la sagrada familia](https://apps.allwomenstalk.com/apps-thatll-make-college-a-total-breeze/)
+- [how to make the week go by fast](https://teen.allwomenstalk.com/how-to-make-the-school-week-go-by-faster/)
+- [what to follow on twitter](https://apps.allwomenstalk.com/most-fun-and-useful-twitter-accounts-for-students-to-follow/)
+- [partying in college](https://lifestyle.allwomenstalk.com/alternatives-to-partying-in-college/)
+- [why are college students broke](https://money.allwomenstalk.com/every-broke-college-student-needs-to-hear-this-news/)
+- [9 Useful Tips for the College Student](https://allwomenstalk.com/9-useful-tips-for-the-college-student/)
+- [7 Tips to Survive Your First Summer as a College Graduate](https://lifestyle.allwomenstalk.com/tips-to-survive-your-first-summer-as-a-college-graduate/)
 
 ## Site Information
 

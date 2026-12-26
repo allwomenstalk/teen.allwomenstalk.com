@@ -1,12 +1,12 @@
 ---
-title: "7 Quotes for Teens Battling Depression ..."
-description: "J.K. Rowling; Henry Wadsworth Longfellow; Dodie Smith; John Keats; Shayamalan"
+title: "7 Quotes for Teens Battling Depression"
+description: "There are numerous quotes for teens battling depression, as depression in youths is an utter tragedy."
 url: "https://teen.allwomenstalk.com/quotes-for-teens-battling-depression/"
 category: "mindfulness"
-last_updated: "2026-12-20"
+last_updated: "2023-10-08"
 ---
 
-# 7 Quotes for Teens Battling Depression ...
+# 7 Quotes for Teens Battling Depression
 
 There are numerous quotes for teens battling depression, as depression in youths is an utter tragedy. People tell you that these are "the best years of your life," but some days, you can't even be motivated enough to get out of bed and face the world. When you discover how truly strange the world is during adolescence, it's easy to slip into a depression. Hopefully these quotes for teens battling depression will help you pick yourself up.
 
@@ -56,18 +56,18 @@ Depression is a terribly scary feeling of hopelessness and loss. However, it's n
 
 ## Related Posts
 
-- [lifehack quotes](https://celebs.allwomenstalk.com/fabulous-quotes-from-lauren-bacall/)
-- [robin williams.quotes](https://inspiration.allwomenstalk.com/epic-robin-williams-quotes-to-remember-him-by/)
-- [celebrity quotes short](https://beauty.allwomenstalk.com/inspiring-celebrity-quotes-about-beauty/)
 - [deepak chopra quotes on self love](https://inspiration.allwomenstalk.com/deepak-chopra-quotes-to-make-you-feel-more-centered/)
+- [a little help goes a long way](https://books.allwomenstalk.com/magnificent-quotes-from-charles-dickens/)
+- [stand firm quotes](https://inspiration.allwomenstalk.com/leadership-quotes-from-abraham-lincoln/)
+- [robin williams.quotes](https://inspiration.allwomenstalk.com/epic-robin-williams-quotes-to-remember-him-by/)
+- [quotes about family and death](https://inspiration.allwomenstalk.com/calming-quotes-to-help-you-deal-with-the-death-of-a-loved-one/)
+- [maya angelou women quote](https://inspiration.allwomenstalk.com/uplifting-quotes-by-maya-angelou-for-women/)
+- [lifehack quotes](https://celebs.allwomenstalk.com/fabulous-quotes-from-lauren-bacall/)
 - [complacent relationship quotes](https://inspiration.allwomenstalk.com/best-quotes-to-help-you-cope-with-rejection/)
 - [change is for the better quotes](https://inspiration.allwomenstalk.com/best-quotes-about-change/)
-- [maya angelou women quote](https://inspiration.allwomenstalk.com/uplifting-quotes-by-maya-angelou-for-women/)
-- [a little help goes a long way](https://books.allwomenstalk.com/magnificent-quotes-from-charles-dickens/)
-- [quotes about family and death](https://inspiration.allwomenstalk.com/calming-quotes-to-help-you-deal-with-the-death-of-a-loved-one/)
-- [stand firm quotes](https://inspiration.allwomenstalk.com/leadership-quotes-from-abraham-lincoln/)
-- [10 Ways to Prevent Depression ...](https://allwomenstalk.com/10-ways-to-prevent-depression/)
-- [10 Ways to Fight Depression ...](https://allwomenstalk.com/10-ways-to-fight-depression/)
+- [celebrity quotes short](https://beauty.allwomenstalk.com/inspiring-celebrity-quotes-about-beauty/)
+- [10 Ways to Prevent Depression](https://allwomenstalk.com/10-ways-to-prevent-depression/)
+- [10 Ways to Fight Depression](https://allwomenstalk.com/10-ways-to-fight-depression/)
 
 ## Site Information
 

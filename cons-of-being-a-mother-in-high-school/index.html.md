@@ -1,12 +1,12 @@
 ---
-title: "7 Cons of Being a Mother in High School ..."
-description: "Your Dreams Have to Change; Financial Responsibility; Dependence; Social Life Sacrifices; Around the Clock Care"
+title: "7 Cons of Being a Mother in High School"
+description: "The cons of being a mother in high school, almost far too many name, are perhaps some things that young women might not consider when they think about…"
 url: "https://teen.allwomenstalk.com/cons-of-being-a-mother-in-high-school/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2013-12-24"
 ---
 
-# 7 Cons of Being a Mother in High School ...
+# 7 Cons of Being a Mother in High School
 
 The cons of being a mother in high school, almost far too many name, are perhaps some things that young women might not consider when they think about having a baby in their teens. Not having any experience with motherhood myself, I can tell you that my entire life, I’ve admired single women who raise children, hold down jobs, and work to provide a life for themselves and their children. Yet, I never desired to be one of them, being well aware of the many cons of being a mother in high school, or as a young woman out of high school for that matter. My mother was an extremely wonderful mom, so giving and selfless. In my opinion, every mother should be like that, and yet, young girls who are still in high school can’t only not provide for their children, but they also can’t even yet provide for themselves. If you’re a young teenager and considering having a baby, or even just out of high school and considering having a baby, please think about these cons of being a young mother first.
 
@@ -44,16 +44,16 @@ The ultimate con of being a mother in high school, is that your youth is gone. Y
 
 - [benefits mum](https://parenting.allwomenstalk.com/benefits-of-being-a-working-mom/)
 - [things to do while pregnant](https://parenting.allwomenstalk.com/fun-things-to-do-when-you-are-pregnant-to-celebrate-the-pregnancy/)
-- [what to wear to wedding when pregnant](https://wedding.allwomenstalk.com/tips-for-choosing-a-wedding-dress-when-youre-pregnant/)
 - [telling friends you are pregnant](https://parenting.allwomenstalk.com/totally-fun-ways-to-announce-your-pregnancy/)
-- [when does extrusion reflex go away](https://parenting.allwomenstalk.com/sure-fire-signs-your-baby-is-ready-for-solid-foods/)
-- [essential nutrients for pregnancy](https://health.allwomenstalk.com/essential-nutrients-to-take-while-pregnant-interesting-facts-about-them/)
-- [preparing toddler for new baby](https://parenting.allwomenstalk.com/ways-to-prepare-your-toddler-for-a-new-baby/)
+- [johnson baby items](https://parenting.allwomenstalk.com/must-have-baby-products-from-johnson-johnson/)
 - [traps names](https://parenting.allwomenstalk.com/traps-to-watch-for-when-choosing-a-baby-name/)
 - [pros and cons of being a stay at home mom](https://parenting.allwomenstalk.com/misconceptions-about-being-a-stay-at-home-mom/)
-- [johnson baby items](https://parenting.allwomenstalk.com/must-have-baby-products-from-johnson-johnson/)
-- [7 Reasons Children do Not Want to Go to School ...](https://parenting.allwomenstalk.com/7-reasons-children-do-not-want-to-go-to-school/)
-- [9 Tips for Real Teen Moms ...](https://parenting.allwomenstalk.com/9-tips-for-real-teen-moms/)
+- [essential nutrients for pregnancy](https://health.allwomenstalk.com/essential-nutrients-to-take-while-pregnant-interesting-facts-about-them/)
+- [when does extrusion reflex go away](https://parenting.allwomenstalk.com/sure-fire-signs-your-baby-is-ready-for-solid-foods/)
+- [preparing toddler for new baby](https://parenting.allwomenstalk.com/ways-to-prepare-your-toddler-for-a-new-baby/)
+- [what to wear to wedding when pregnant](https://wedding.allwomenstalk.com/tips-for-choosing-a-wedding-dress-when-youre-pregnant/)
+- [7 Reasons Children do Not Want to Go to School](https://parenting.allwomenstalk.com/7-reasons-children-do-not-want-to-go-to-school/)
+- [9 Tips for Real Teen Moms](https://parenting.allwomenstalk.com/9-tips-for-real-teen-moms/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Trips to Embark on with Your Friends ..."
-description: "California; Cancun; London; Paris; Maui"
+title: "7 Trips to Embark on with Your Friends"
+description: "If this is your last year of high school and you have been saving up on trips to take with friends during the span of four years, it is time to narrow…"
 url: "https://teen.allwomenstalk.com/trips-to-embark-on-with-your-friends/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2023-12-02"
 ---
 
-# 7 Trips to Embark on with Your Friends ...
+# 7 Trips to Embark on with Your Friends
 
 If this is your last year of high school and you have been saving up on trips to take with friends during the span of four years, it is time to narrow down your list. Personally, I think that everyone should take a small trip with friends before everyone heads off to college. It is a great way to say your final goodbyes and do something memorable. After all, soon your life will change completely! So here are some ideas for trips to take with friends the summer before college.
 
@@ -56,18 +56,18 @@ So if you are ready to take the trip of your lifetime, it is time to get plannin
 
 ## Related Posts
 
-- [interesting vacation ideas](https://travel.allwomenstalk.com/unique-vacation-ideas-to-consider-this-year/)
-- [deer lake, minnesota](https://travel.allwomenstalk.com/lakes-to-visit-in-the-land-of-10000/)
-- [unique trips in the us](https://travel.allwomenstalk.com/unique-trips-in-the-usa-to-consider-for/)
-- [virginia vacation ideas](https://travel.allwomenstalk.com/interesting-spots-in-virginia-to-visit-on-your-next-vacation/)
-- [latin word for seas](https://travel.allwomenstalk.com/seas-to-see-on-your-travels/)
 - [minecraft fishing village ideas](https://travel.allwomenstalk.com/gorgeous-fishing-villages-in-the-us/)
+- [9 Brilliant Travel Experiences to Have in Sikkim](https://travel.allwomenstalk.com/brilliant-travel-experiences-to-have-in-sikkim/)
+- [latin word for seas](https://travel.allwomenstalk.com/seas-to-see-on-your-travels/)
+- [unique trips in the us](https://travel.allwomenstalk.com/unique-trips-in-the-usa-to-consider-for/)
 - [best family holidays abroad 2014](https://travel.allwomenstalk.com/best-family-vacation-destinations-for/)
-- [9 Brilliant Travel Experiences to Have in Sikkim ....](https://travel.allwomenstalk.com/brilliant-travel-experiences-to-have-in-sikkim/)
+- [deer lake, minnesota](https://travel.allwomenstalk.com/lakes-to-visit-in-the-land-of-10000/)
+- [virginia vacation ideas](https://travel.allwomenstalk.com/interesting-spots-in-virginia-to-visit-on-your-next-vacation/)
 - [holiday punta cana](https://travel.allwomenstalk.com/reasons-to-visit-punta-cana-on-your-next-holiday/)
 - [best holidays for teenage families](https://travel.allwomenstalk.com/best-holiday-destinations-for-teens/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [7 Adventure Holiday Ideas ...](https://travel.allwomenstalk.com/7-adventure-holiday-ideas/)
+- [interesting vacation ideas](https://travel.allwomenstalk.com/unique-vacation-ideas-to-consider-this-year/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [7 Adventure Holiday Ideas](https://travel.allwomenstalk.com/7-adventure-holiday-ideas/)
 
 ## Site Information
 

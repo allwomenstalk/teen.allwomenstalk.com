@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Lower Anxiety during the School Day ..."
-description: "Preparing Lowers Pressure; Talk to the Teacher; Ignore Others; Plant Pictures; Forget the Future"
+title: "7 Ways to Lower Anxiety during the School Day"
+description: "School is a stressful place."
 url: "https://teen.allwomenstalk.com/ways-to-lower-anxiety-during-the-school-day/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Lower Anxiety during the School Day ...
+# 7 Ways to Lower Anxiety during the School Day
 
 School is a stressful place. You have to deal with the judgement of your classmates, the questions from your teachers, and the overwhelming amount of assignments you're given. Even though it's rough to get through the week, it's something that you have to do. In order to make the semester feel less torturous, here are a few ways to lower your anxiety during the school day:
 
@@ -42,18 +42,18 @@ Anxiety is never fun to deal with, but you're strong enough to handle it. There 
 
 ## Related Posts
 
-- [7 Distractions We Consider Bad That Can Actually B...](https://lifestyle.allwomenstalk.com/distractions-we-consider-bad-that-can-actually-be-healthy/)
-- [7 Easy Ways to Manage Your Seemingly Unmanageable ...](https://health.allwomenstalk.com/easy-ways-to-manage-your-seemingly-unmanageable-stress/)
-- [7 Ways You're Being Too Hard on Yourself and How t...](https://inspiration.allwomenstalk.com/ways-youre-being-too-hard-on-yourself-and-how-to-stop/)
-- [7 Things You Need to do to De-stress at the Airpor...](https://travel.allwomenstalk.com/things-you-need-to-do-to-de-stress-at-the-airport/)
-- [Here Are the 7 Must Haves for when You're Feeling ...](https://health.allwomenstalk.com/here-are-the-must-haves-for-when-youre-feeling-depressed/)
+- [7 Ways You're Being Too Hard on Yourself and How to Stop](https://inspiration.allwomenstalk.com/ways-youre-being-too-hard-on-yourself-and-how-to-stop/)
+- [7 Ways to Keep Your Concentration While Studying](https://teen.allwomenstalk.com/ways-to-keep-your-concentration-while-studying/)
+- [7 Things You Need to do to De-stress at the Airport](https://travel.allwomenstalk.com/things-you-need-to-do-to-de-stress-at-the-airport/)
+- [7 Easy Ways to Manage Your Seemingly Unmanageable Stress](https://health.allwomenstalk.com/easy-ways-to-manage-your-seemingly-unmanageable-stress/)
 - [boxing for stress relief](https://fitness.allwomenstalk.com/boxing-can-reduce-stress-heres-what-you-need-to-start-boxing/)
-- [What Can You do for Emotional Healing?](https://mindfulness.allwomenstalk.com/what-can-you-do-for-emotional-healing/)
-- [Feeling Stressed? These Exercises Will Make Your A...](https://fitness.allwomenstalk.com/feeling-stressed-these-exercises-will-make-your-anxiety-disappear/)
-- [7 Ways to Keep Your Concentration While Studying ....](https://teen.allwomenstalk.com/ways-to-keep-your-concentration-while-studying/)
+- [Here Are the 7 Must Haves for when You're Feeling Depressed](https://health.allwomenstalk.com/here-are-the-must-haves-for-when-youre-feeling-depressed/)
+- [7 Distractions We Consider Bad That Can Actually Be Healthy](https://lifestyle.allwomenstalk.com/distractions-we-consider-bad-that-can-actually-be-healthy/)
 - [How Can You Cultivate Mental Toughness?](https://inspiration.allwomenstalk.com/how-can-you-cultivate-mental-toughness/)
-- [7 Ways to Beat the 'First Day of School' Blues ...](https://parenting.allwomenstalk.com/7-ways-to-beat-the-first-day-of-school-blues/)
-- [8 Ways of Dealing with Stress at School ...](https://lifestyle.allwomenstalk.com/ways-of-dealing-with-stress-at-school/)
+- [What Can You do for Emotional Healing?](https://mindfulness.allwomenstalk.com/what-can-you-do-for-emotional-healing/)
+- [Feeling Stressed? These Exercises Will Make Your Anxiety Disappear](https://fitness.allwomenstalk.com/feeling-stressed-these-exercises-will-make-your-anxiety-disappear/)
+- [7 Ways to Beat the 'First Day of School' Blues](https://parenting.allwomenstalk.com/7-ways-to-beat-the-first-day-of-school-blues/)
+- [8 Ways of Dealing with Stress at School](https://lifestyle.allwomenstalk.com/ways-of-dealing-with-stress-at-school/)
 
 ## Site Information
 

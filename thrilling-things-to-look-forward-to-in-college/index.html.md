@@ -1,12 +1,12 @@
 ---
-title: "7 Thrilling Things to Look Forward to in College ..."
-description: "Dorming; Easier Class Schedule; Social Life; Greek Life; Independence"
+title: "7 Thrilling Things to Look Forward to in College"
+description: "For some people high school days are almost over, which means we can finally realistically think about things to look forward to in college."
 url: "https://teen.allwomenstalk.com/thrilling-things-to-look-forward-to-in-college/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2024-03-28"
 ---
 
-# 7 Thrilling Things to Look Forward to in College ...
+# 7 Thrilling Things to Look Forward to in College
 
 For some people high school days are almost over, which means we can finally realistically think about things to look forward to in college. The idea of leaving your family and the school that you have been attending for four years now might still seem like something you just talk about. It might not have yet hit you that in a couple of months from now, you will be thrown into an unfamiliar environment with no friends or family in sight. However, that day is approaching fast and it can be scary, but we might as well look at it from a positive perspective and list things to look forward to in college!
 
@@ -42,18 +42,18 @@ Thinking about college can be quite frightening. You don’t really know what to
 
 ## Related Posts
 
-- [college change](https://inspiration.allwomenstalk.com/ways-you-can-change-the-world-as-a-college-student/)
-- [feel at home special school](https://teen.allwomenstalk.com/very-useful-tips-on-how-to-feel-at-home-at-a-new-school/)
-- [should i go away for college](https://teen.allwomenstalk.com/reasons-to-move-away-for-college/)
 - [how to ace this class](https://teen.allwomenstalk.com/ways-to-ace-a-difficult-class/)
-- [majors for indecisive students](https://teen.allwomenstalk.com/reliable-majors-to-pursue-when-youre-unsure-of-what-you-want-to-do-after-college/)
 - [when was pi phi founded](https://teen.allwomenstalk.com/national-sororities-to-consider-rushing/)
 - [how to stand out in your college application](https://teen.allwomenstalk.com/ways-to-make-your-college-application-stand-out/)
-- [finding the right university](https://teen.allwomenstalk.com/ways-to-decide-which-university-is-right-for-you/)
 - [teachers essay writing](https://teen.allwomenstalk.com/ways-to-write-an-essay-your-english-teacher-will-love-reading/)
+- [should i go away for college](https://teen.allwomenstalk.com/reasons-to-move-away-for-college/)
 - [2nd semester in college](https://lifestyle.allwomenstalk.com/of-the-worst-things-about-being-a-2nd-semester-senior-in-college/)
-- [7 Electives to Take in College ...](https://allwomenstalk.com/7-electives-to-take-in-college/)
-- [7 Great College Classes to Try out ...](https://lifestyle.allwomenstalk.com/great-college-classes-to-try-out/)
+- [feel at home special school](https://teen.allwomenstalk.com/very-useful-tips-on-how-to-feel-at-home-at-a-new-school/)
+- [finding the right university](https://teen.allwomenstalk.com/ways-to-decide-which-university-is-right-for-you/)
+- [college change](https://inspiration.allwomenstalk.com/ways-you-can-change-the-world-as-a-college-student/)
+- [majors for indecisive students](https://teen.allwomenstalk.com/reliable-majors-to-pursue-when-youre-unsure-of-what-you-want-to-do-after-college/)
+- [7 Electives to Take in College](https://allwomenstalk.com/7-electives-to-take-in-college/)
+- [7 Great College Classes to Try out](https://lifestyle.allwomenstalk.com/great-college-classes-to-try-out/)
 
 ## Site Information
 

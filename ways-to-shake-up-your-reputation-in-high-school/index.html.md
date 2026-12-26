@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Shake up Your Reputation in High School ..."
-description: "Figure out Who You Are; Change Your Hair; Mix up Your Style; Make New Friends; Join a New Sport or Club"
+title: "7 Ways to Shake up Your Reputation in High School"
+description: "Your reputation in high school can be established the first day of Freshman year and stick with you until the last day of Senior year."
 url: "https://teen.allwomenstalk.com/ways-to-shake-up-your-reputation-in-high-school/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2014-04-12"
 ---
 
-# 7 Ways to Shake up Your Reputation in High School ...
+# 7 Ways to Shake up Your Reputation in High School
 
 Your reputation in high school can be established the first day of Freshman year and stick with you until the last day of Senior year. But it doesn’t have to! There are tons of ways to shake up your reputation in high school when you get bored with it, or sense changes inside of you that no one else seems to notice. Here are a few simple, safe ways to shake up your reputation!
 
@@ -42,18 +42,18 @@ At some point in our lives, most of us have wanted to start over and rebuild our
 
 ## Related Posts
 
-- [balancing school and work](https://teen.allwomenstalk.com/tips-for-balancing-work-and-school/)
 - [kirkcaldy college](https://teen.allwomenstalk.com/crazy-college-traditions-that-will-make-you-go-hmmm/)
-- [i went to university](https://teen.allwomenstalk.com/reasons-why-im-glad-i-went-to-university/)
 - [questions to ask during sorority recruitment](https://teen.allwomenstalk.com/commonly-asked-questions-during-sorority-recruitment/)
-- [how to move on from high school friends](https://teen.allwomenstalk.com/ways-to-avoid-drifting-away-from-your-friends-after-high-school/)
-- [games for students in college](https://lifestyle.allwomenstalk.com/great-board-games-for-college-students/)
+- [what to do as a senior in high school](https://teen.allwomenstalk.com/useful-tips-for-when-you-are-a-senior-in-high-school/)
+- [balancing school and work](https://teen.allwomenstalk.com/tips-for-balancing-work-and-school/)
 - [morton high school teachers](https://teen.allwomenstalk.com/types-of-teachers-you-will-have-in-high-school-and-how-to-deal-with-them/)
 - [second semester high school](https://teen.allwomenstalk.com/things-only-second-semester-senior-can-understand/)
-- [what to do as a senior in high school](https://teen.allwomenstalk.com/useful-tips-for-when-you-are-a-senior-in-high-school/)
 - [fun things to do with besties](https://teen.allwomenstalk.com/things-to-do-with-your-best-friend-the-day-before-you-leave-for-college/)
-- [7 Ways to Achieve Fame ...](https://celebs.allwomenstalk.com/7-ways-to-achieve-fame/)
-- [9 Ways to Deal with Bullying at School ...](https://lifestyle.allwomenstalk.com/ways-to-deal-with-bullying-at-school/)
+- [games for students in college](https://lifestyle.allwomenstalk.com/great-board-games-for-college-students/)
+- [i went to university](https://teen.allwomenstalk.com/reasons-why-im-glad-i-went-to-university/)
+- [how to move on from high school friends](https://teen.allwomenstalk.com/ways-to-avoid-drifting-away-from-your-friends-after-high-school/)
+- [7 Ways to Achieve Fame](https://celebs.allwomenstalk.com/7-ways-to-achieve-fame/)
+- [9 Ways to Deal with Bullying at School](https://lifestyle.allwomenstalk.com/ways-to-deal-with-bullying-at-school/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Things to do with Your Best Friend the Day before You Leave for College ..."
-description: "Play \"what Are the Odds\"; Bury a Time Capsule; Take a Hundred Photos; Burn CDs for One Another; Create a Scrapbook"
+title: "9 Things to do with Your Best Friend the Day before You Leave for College"
+description: "Graduation is sneaking up on you quicker than expected, which means it's time to try all of the things to do with your best friend before you part ways…"
 url: "https://teen.allwomenstalk.com/things-to-do-with-your-best-friend-the-day-before-you-leave-for-college/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2014-05-21"
 ---
 
-# 9 Things to do with Your Best Friend the Day before You Leave for College ...
+# 9 Things to do with Your Best Friend the Day before You Leave for College
 
 Graduation is sneaking up on you quicker than expected, which means it's time to try all of the things to do with your best friend before you part ways for college. Your best friend is probably the person who made high school bearable, who knows all of your secrets and loves you like a sister. Letting go will be tough, but doing things to do with your best friend the day before you take off for college will forge memories that will sustain you for a lifetime!
 
@@ -50,18 +50,18 @@ There’s a reason why Shakespeare said “parting is such sweet sorrow”. It i
 
 ## Related Posts
 
-- [how to move on from high school friends](https://teen.allwomenstalk.com/ways-to-avoid-drifting-away-from-your-friends-after-high-school/)
-- [reasons why not to go to college](https://inspiration.allwomenstalk.com/wrong-reasons-for-going-to-college-that-you-should-consider/)
-- [what is self expression?](https://teen.allwomenstalk.com/forms-of-self-expression-to-try-in-high-school/)
-- [i went to university](https://teen.allwomenstalk.com/reasons-why-im-glad-i-went-to-university/)
-- [how to prepare for university mentally](https://teen.allwomenstalk.com/things-to-mentally-prepare-yourself-for-before-you-start-college/)
 - [games for students in college](https://lifestyle.allwomenstalk.com/great-board-games-for-college-students/)
+- [i went to university](https://teen.allwomenstalk.com/reasons-why-im-glad-i-went-to-university/)
+- [how to move on from high school friends](https://teen.allwomenstalk.com/ways-to-avoid-drifting-away-from-your-friends-after-high-school/)
 - [staying focused in school](https://teen.allwomenstalk.com/tips-for-staying-focused-in-class/)
+- [what are you most excited for when thinking about attending college?](https://teen.allwomenstalk.com/reasons-to-be-excited-for-college/)
 - [advice for high school graduates](https://teen.allwomenstalk.com/pieces-of-advice-for-high-school-graduates/)
+- [reasons why not to go to college](https://inspiration.allwomenstalk.com/wrong-reasons-for-going-to-college-that-you-should-consider/)
+- [how to prepare for university mentally](https://teen.allwomenstalk.com/things-to-mentally-prepare-yourself-for-before-you-start-college/)
 - [how to have a good senior year](https://teen.allwomenstalk.com/ways-to-make-senior-year-the-best-year/)
-- [what are you most excited for when thinking about ...](https://teen.allwomenstalk.com/reasons-to-be-excited-for-college/)
-- [7 Relationship Tips for Your BFF'S ...](https://lifestyle.allwomenstalk.com/7-relationship-tips-for-your-bffs/)
-- [10 Tips when Going from Bestfriend to Boyfriend .....](https://allwomenstalk.com/10-tips-when-going-from-friend-to-boyfriend/)
+- [what is self expression?](https://teen.allwomenstalk.com/forms-of-self-expression-to-try-in-high-school/)
+- [7 Relationship Tips for Your BFF'S](https://lifestyle.allwomenstalk.com/7-relationship-tips-for-your-bffs/)
+- [10 Tips when Going from Bestfriend to Boyfriend](https://allwomenstalk.com/10-tips-when-going-from-friend-to-boyfriend/)
 
 ## Site Information
 

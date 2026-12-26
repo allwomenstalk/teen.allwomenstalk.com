@@ -1,12 +1,12 @@
 ---
-title: "7 Tips on How to Get on Your Professor's Good Side ..."
-description: "Show up to Class; Always Look Interested; Go above Expectations; Volunteer First; Stay Informed with Current Events"
+title: "7 Tips on How to Get on Your Professor's Good Side"
+description: "If you're wondering how to get on your professor's good side, then this article will share with you some easy tricks."
 url: "https://teen.allwomenstalk.com/tips-on-how-to-get-on-your-professors-good-side/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2014-10-26"
 ---
 
-# 7 Tips on How to Get on Your Professor's Good Side ...
+# 7 Tips on How to Get on Your Professor's Good Side
 
 If you're wondering how to get on your professor's good side, then this article will share with you some easy tricks. From personal experience, it's always good to build a positive relationship with your instructor-even if you'll only be their student for just a semester. Being well acquainted with your professor could get you major "brownie points." It may even benefit you in desperate times, like when you miss a class assignment or exam. This article is not meant to teach you how to manipulate your instructor, but at the same time you want to know how to get on your professor's good side so he or she will not only know you as a student, but as an associate.
 
@@ -42,18 +42,18 @@ When you've given your professor a name and face to remember, trust me, they'll 
 
 ## Related Posts
 
-- [bad fights](https://love.allwomenstalk.com/worst-ways-to-handle-a-fight-with-your-partner/)
-- [can't forgive someone](https://lifestyle.allwomenstalk.com/steps-to-take-when-you-cant-forgive-a-friend/)
-- [how to deal with controlling parents as a teenager](https://lifestyle.allwomenstalk.com/helpful-tips-on-dealing-with-a-controlling-parent/)
-- [harassed in public](https://lifestyle.allwomenstalk.com/ways-to-deal-with-public-harassment/)
-- [how to tell if someone is a liar](https://lifestyle.allwomenstalk.com/ways-to-tell-if-someone-is-lying/)
-- [arguing in the alternative](https://love.allwomenstalk.com/alternatives-to-arguing-with-your-boyfriend/)
-- [how to not hold a grudge](https://lifestyle.allwomenstalk.com/ways-to-stop-holding-grudges/)
-- [why do my parents treat my siblings better than me](https://parenting.allwomenstalk.com/tips-if-your-parents-treat-you-and-your-brother-differently/)
-- [when someone lectures you](https://inspiration.allwomenstalk.com/ways-to-handle-unwanted-advice/)
 - [how to stand up to peer pressure](https://teen.allwomenstalk.com/tips-on-how-to-stand-up-to-peer-pressure/)
-- [7 Tips on How to Deal with Your Boss like a Pro .....](https://lifestyle.allwomenstalk.com/tips-on-how-to-deal-with-your-boss-like-a-pro/)
-- [8 Ways to Make People like You ...](https://allwomenstalk.com/8-ways-to-make-people-like-you/)
+- [when someone lectures you](https://inspiration.allwomenstalk.com/ways-to-handle-unwanted-advice/)
+- [how to tell if someone is a liar](https://lifestyle.allwomenstalk.com/ways-to-tell-if-someone-is-lying/)
+- [how to deal with controlling parents as a teenager](https://lifestyle.allwomenstalk.com/helpful-tips-on-dealing-with-a-controlling-parent/)
+- [how to not hold a grudge](https://lifestyle.allwomenstalk.com/ways-to-stop-holding-grudges/)
+- [arguing in the alternative](https://love.allwomenstalk.com/alternatives-to-arguing-with-your-boyfriend/)
+- [can't forgive someone](https://lifestyle.allwomenstalk.com/steps-to-take-when-you-cant-forgive-a-friend/)
+- [harassed in public](https://lifestyle.allwomenstalk.com/ways-to-deal-with-public-harassment/)
+- [bad fights](https://love.allwomenstalk.com/worst-ways-to-handle-a-fight-with-your-partner/)
+- [why do my parents treat my siblings better than me](https://parenting.allwomenstalk.com/tips-if-your-parents-treat-you-and-your-brother-differently/)
+- [7 Tips on How to Deal with Your Boss like a Pro](https://lifestyle.allwomenstalk.com/tips-on-how-to-deal-with-your-boss-like-a-pro/)
+- [8 Ways to Make People like You](https://allwomenstalk.com/8-ways-to-make-people-like-you/)
 
 ## Site Information
 

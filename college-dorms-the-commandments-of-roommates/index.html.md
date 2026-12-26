@@ -1,12 +1,12 @@
 ---
-title: "The Commandments of Dorm Roommates All College Girls Need to Know ..."
-description: "Thou Shall Not Borrow Clothes without Asking; Thou Shall Respect Each Other’s Space; Thou Shall Clean Your Side of the Room"
+title: "The Commandments of Dorm Roommates All College Girls Need to Know"
+description: "If you are about to start your first year at college, you probably already signed away your housing contract, which most likely included a roommate."
 url: "https://teen.allwomenstalk.com/college-dorms-the-commandments-of-roommates/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# The Commandments of Dorm Roommates All College Girls Need to Know ...
+# The Commandments of Dorm Roommates All College Girls Need to Know
 
 If you are about to start your first year at college, you probably already signed away your housing contract, which most likely included a roommate. And while having one friend right off the bat is definitely comforting, it’s a lot more difficult to maintain a good friendship with someone who is your roommate. In fact, there are plenty of friendships that have been destroyed by housing arrangements! So minimize the risk of roommate clashes by following these roommate commandments!
 
@@ -42,18 +42,18 @@ As you follow these commandments, hopefully your roommate does the same and you�
 
 ## Related Posts
 
-- [9 Habits of Women Who Are Happy with Their Lives ....](https://lifestyle.allwomenstalk.com/habits-of-women-who-are-happy-with-their-lives/)
+- [7️⃣ Struggles Only Sensitive Skinned Girls Will Understand](https://skincare.allwomenstalk.com/real-struggles-only-ladies-with-sensitive-skin-will-understand/)
 - [fashion tips for women in their 20s](https://lifestyle.allwomenstalk.com/what-every-woman-should-do-in-her-20s/)
-- [7️⃣ Struggles Only Sensitive Skinned Girls Will Un...](https://skincare.allwomenstalk.com/real-struggles-only-ladies-with-sensitive-skin-will-understand/)
-- [7 Basic Tips for Girls Who Want to Stay Safeon Cam...](https://lifestyle.allwomenstalk.com/basic-tips-on-how-to-keep-yourself-safe-on-campus/)
-- [7 Diet Tricks Harper's Bazaar Wants Every Woman to...](https://weightloss.allwomenstalk.com/diet-tricks-harpers-bazaar-wants-every-woman-to-know/)
-- [Undeniable Ways for Busy Girls to Take a Month off...](https://travel.allwomenstalk.com/how-can-a-busy-woman-take-a-month-off-to-travel/)
-- [Secrets to Remember from Women Who Never Get Sick ...](https://health.allwomenstalk.com/secrets-from-women-who-never-get-sick/)
 - [best daily habits to adopt](https://health.allwomenstalk.com/healthy-habits-every-single-woman-should-adopt/)
-- [7 Wonderful Things 🤗 Single Ladies Should Be Comp...](https://love.allwomenstalk.com/single-ladies-should-be-proud-of-these-things/)
-- [7 Exercises to Help Calm Your Anxiety for Girls Wh...](https://health.allwomenstalk.com/exercises-to-help-calm-your-anxiety/)
-- [10 Tips and Tricks Every Modern Girl Should Master...](https://lifestyle.allwomenstalk.com/tips-and-tricks-every-modern-girl-should-master/)
-- [8 Style Tips Every Girl Should Know ...](https://allwomenstalk.com/8-style-tips-every-girl-should-know/)
+- [7 Basic Tips for Girls Who Want to Stay Safeon Campus](https://lifestyle.allwomenstalk.com/basic-tips-on-how-to-keep-yourself-safe-on-campus/)
+- [Undeniable Ways for Busy Girls to Take a Month off for Traveling](https://travel.allwomenstalk.com/how-can-a-busy-woman-take-a-month-off-to-travel/)
+- [7 Exercises to Help Calm Your Anxiety for Girls Who Are Struggling Hardcore](https://health.allwomenstalk.com/exercises-to-help-calm-your-anxiety/)
+- [7 Wonderful Things 🤗 Single Ladies Should Be Completely Proud of Themselves about](https://love.allwomenstalk.com/single-ladies-should-be-proud-of-these-things/)
+- [Secrets to Remember from Women Who Never Get Sick 🤒](https://health.allwomenstalk.com/secrets-from-women-who-never-get-sick/)
+- [9 Habits of Women Who Are Happy with Their Lives](https://lifestyle.allwomenstalk.com/habits-of-women-who-are-happy-with-their-lives/)
+- [7 Diet Tricks Harper's Bazaar Wants Every Woman to Know](https://weightloss.allwomenstalk.com/diet-tricks-harpers-bazaar-wants-every-woman-to-know/)
+- [10 Tips and Tricks Every Modern Girl Should Master](https://lifestyle.allwomenstalk.com/tips-and-tricks-every-modern-girl-should-master/)
+- [8 Style Tips Every Girl Should Know](https://allwomenstalk.com/8-style-tips-every-girl-should-know/)
 
 ## Site Information
 

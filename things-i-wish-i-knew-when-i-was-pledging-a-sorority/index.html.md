@@ -1,12 +1,12 @@
 ---
-title: "9 Things I Wish I Had Known when I Was Pledging a Sorority ..."
-description: "Inner Beauty is What’s Most Important, but...; You Are on the Radar 24/7, Even after You Get a Bid; Research the Sororities"
+title: "9 Things I Wish I Had Known when I Was Pledging a Sorority"
+description: "Are you deciding on whether or not you'll be pledging a sorority? A lot of girls decide to rush during their college years, and eventually pledge a house."
 url: "https://teen.allwomenstalk.com/things-i-wish-i-knew-when-i-was-pledging-a-sorority/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2023-05-22"
 ---
 
-# 9 Things I Wish I Had Known when I Was Pledging a Sorority ...
+# 9 Things I Wish I Had Known when I Was Pledging a Sorority
 
 Are you deciding on whether or not you'll be pledging a sorority? A lot of girls decide to rush during their college years, and eventually pledge a house. This is incredibly fun, but it’s actually a lot more stressful than I expected. Maybe you know people who have done it before and will give you words of wisdom, but here are 9 things that I wish I had known when I was rushing and pledging a sorority.
 
@@ -50,18 +50,18 @@ Sorority recruitment was such a fun experience for me. And after being on the ot
 
 ## Related Posts
 
-- [should i go away for college](https://teen.allwomenstalk.com/reasons-to-move-away-for-college/)
+- [best way to organize school work](https://teen.allwomenstalk.com/ways-to-organize-college-work/)
 - [safety tips for teenage girl](https://teen.allwomenstalk.com/tips-for-staying-safe-in-high-school/)
 - [things to look forward to in college](https://teen.allwomenstalk.com/thrilling-things-to-look-forward-to-in-college/)
 - [how to ace this class](https://teen.allwomenstalk.com/ways-to-ace-a-difficult-class/)
-- [best way to organize school work](https://teen.allwomenstalk.com/ways-to-organize-college-work/)
 - [when was pi phi founded](https://teen.allwomenstalk.com/national-sororities-to-consider-rushing/)
+- [how to stand out in your college application](https://teen.allwomenstalk.com/ways-to-make-your-college-application-stand-out/)
+- [teachers essay writing](https://teen.allwomenstalk.com/ways-to-write-an-essay-your-english-teacher-will-love-reading/)
+- [should i go away for college](https://teen.allwomenstalk.com/reasons-to-move-away-for-college/)
 - [2nd semester in college](https://lifestyle.allwomenstalk.com/of-the-worst-things-about-being-a-2nd-semester-senior-in-college/)
 - [feel at home special school](https://teen.allwomenstalk.com/very-useful-tips-on-how-to-feel-at-home-at-a-new-school/)
-- [teachers essay writing](https://teen.allwomenstalk.com/ways-to-write-an-essay-your-english-teacher-will-love-reading/)
-- [how to stand out in your college application](https://teen.allwomenstalk.com/ways-to-make-your-college-application-stand-out/)
-- [8 Things I've Learned from Gossip Girl ...](https://movies.allwomenstalk.com/things-ive-learned-from-gossip-girl/)
-- [9 Bridesmaid Duties You Should Know about ...](https://lifestyle.allwomenstalk.com/bridesmaid-duties-you-should-know-about/)
+- [8 Things I've Learned from Gossip Girl](https://movies.allwomenstalk.com/things-ive-learned-from-gossip-girl/)
+- [9 Bridesmaid Duties You Should Know about](https://lifestyle.allwomenstalk.com/bridesmaid-duties-you-should-know-about/)
 
 ## Site Information
 

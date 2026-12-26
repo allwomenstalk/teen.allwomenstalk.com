@@ -1,12 +1,12 @@
 ---
-title: "How to Comfort a Friend Who Received a College Rejection Letter ..."
-description: "It Feels like the End of the World, but It’s Not; What is Meant to Be Will Be; Don’t Take It Personally; No Regrets; No One’s Business but Yours"
+title: "How to Comfort a Friend Who Received a College Rejection Letter"
+description: "Wondering how to comfort a friend who has received a college rejection letter ?"
 url: "https://teen.allwomenstalk.com/how-to-comfort-a-friend-who-has-received-a-college-rejection-letter/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2024-03-28"
 ---
 
-# How to Comfort a Friend Who Received a College Rejection Letter ...
+# How to Comfort a Friend Who Received a College Rejection Letter
 
 Wondering **how to comfort a friend who has received a college rejection letter**? Applying to college is a really stressful and emotional time, and those emotions are heightened even more when the worst happens and you get rejected from your first choice school. This application season, you might be faced with the challenge of trying to console a friend who has received bad news, and that can be really tricky, especially if you have been accepted to your own choice of college in the meantime. It’s all about knowing what to say, when to say it, and how to say it. Having tact and being sympathetic at times like this is essential! Here is **how to comfort a friend who has received a college rejection letter**.
 
@@ -34,16 +34,16 @@ People can feel a lot of shame about being rejected from their dream college, an
 
 - [fight fare](https://inspiration.allwomenstalk.com/how-to-fight-fair-and-win/)
 - [cut negativity](https://inspiration.allwomenstalk.com/how-to-cut-negative-people-from-your-life/)
-- [name to call husband](https://love.allwomenstalk.com/what-to-do-when-your-husband-calls-you-names/)
-- [10 Ways to Deal with a Jealous Boyfriend](https://allwomenstalk.com/10-ways-to-deal-with-a-jealous-boyfriend/)
-- [how to stop being reserved](https://inspiration.allwomenstalk.com/how-to-stop-being-shy-and-learn-to-communicate-with-confidence/)
-- [time to call off the engagement](https://love.allwomenstalk.com/how-to-call-off-an-engagement-with-class/)
 - [what is a bad kisser](https://love.allwomenstalk.com/how-to-deal-with-a-bad-kisser/)
 - [how do you know a fake person](https://inspiration.allwomenstalk.com/ways-to-know-if-a-nice-person-is-fake/)
-- [what to say when someone is missing a loved one](https://allwomenstalk.com/how-to-make-someone-feel-better/)
+- [time to call off the engagement](https://love.allwomenstalk.com/how-to-call-off-an-engagement-with-class/)
 - [turtle syndrome](https://inspiration.allwomenstalk.com/how-to-handle-turtling-syndrome/)
-- [How to Help a Family Member Suffering from Depress...](https://health.allwomenstalk.com/tips-on-how-to-deal-with-a-depressed-family-member/)
-- [Let These Quotes Help You Cope with Rejection ...](https://inspiration.allwomenstalk.com/best-quotes-to-help-you-cope-with-rejection/)
+- [how to stop being reserved](https://inspiration.allwomenstalk.com/how-to-stop-being-shy-and-learn-to-communicate-with-confidence/)
+- [name to call husband](https://love.allwomenstalk.com/what-to-do-when-your-husband-calls-you-names/)
+- [what to say when someone is missing a loved one](https://allwomenstalk.com/how-to-make-someone-feel-better/)
+- [10 Ways to Deal with a Jealous Boyfriend](https://allwomenstalk.com/10-ways-to-deal-with-a-jealous-boyfriend/)
+- [How to Help a Family Member Suffering from Depression](https://health.allwomenstalk.com/tips-on-how-to-deal-with-a-depressed-family-member/)
+- [Let These Quotes Help You Cope with Rejection](https://inspiration.allwomenstalk.com/best-quotes-to-help-you-cope-with-rejection/)
 
 ## Site Information
 

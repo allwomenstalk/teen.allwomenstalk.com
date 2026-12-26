@@ -1,9 +1,9 @@
 ---
 title: "7 Empowering Books Every Young Woman Should Read as a Teenager"
-description: "Sisterhood of the Traveling Pants Series by Ann Brashares; The Princess Diaries Series by Meg Cabot; The Daughters Series by Joanna Philbin"
+description: "I’ve always believed that the stories we dive into as kids stay with us forever, and there are so many books that every young woman should experience…"
 url: "https://teen.allwomenstalk.com/books-all-girls-should-read-as-teenagers/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2026-05-25"
 ---
 
 # 7 Empowering Books Every Young Woman Should Read as a Teenager
@@ -56,18 +56,18 @@ What were some of your favorite books to get lost in as a teenager? What stories
 
 ## Related Posts
 
-- [tuesdays with maurie](https://books.allwomenstalk.com/phenomenal-and-uplifting-authors-to-boost-your-mood/)
+- [memoirs about schizophrenia](https://books.allwomenstalk.com/memoirs-about-mental-illness-that-youve-got-to-read/)
 - [best books on southeast asia history](https://books.allwomenstalk.com/fantastic-books-about-southeast-asia/)
 - [reading to your child every night](https://books.allwomenstalk.com/great-books-to-read-to-your-child-before-tucking-them-in-at-night/)
-- [literary festivals](https://books.allwomenstalk.com/literary-festivals-for-book-lovers-everywhere/)
-- [tressie dolls](https://books.allwomenstalk.com/of-my-favorite-enid-blyton-stories-and-series/)
-- [best place for audiobooks free](https://books.allwomenstalk.com/websites-for-free-audio-books/)
-- [kate spade great gatsby](https://fashion.allwomenstalk.com/accessories-inspired-by-books/)
-- [memoirs about schizophrenia](https://books.allwomenstalk.com/memoirs-about-mental-illness-that-youve-got-to-read/)
 - [books of vampires](https://books.allwomenstalk.com/awesome-books-to-read-if-you-love-vampires/)
+- [kate spade great gatsby](https://fashion.allwomenstalk.com/accessories-inspired-by-books/)
+- [best place for audiobooks free](https://books.allwomenstalk.com/websites-for-free-audio-books/)
+- [literary festivals](https://books.allwomenstalk.com/literary-festivals-for-book-lovers-everywhere/)
 - [anthony trollope novel](https://books.allwomenstalk.com/novels-written-by-anthony-trollope-that-will-take-you-back-in-time/)
-- [7 Fairytales That Your Daughter Should Know ...](https://parenting.allwomenstalk.com/7-fairytales-that-your-daughter-should-know/)
-- [8 Things Teenager Girls Enjoy Doing ...](https://parenting.allwomenstalk.com/8-things-teenager-girls-enjoy-doing/)
+- [tuesdays with maurie](https://books.allwomenstalk.com/phenomenal-and-uplifting-authors-to-boost-your-mood/)
+- [tressie dolls](https://books.allwomenstalk.com/of-my-favorite-enid-blyton-stories-and-series/)
+- [7 Fairytales That Your Daughter Should Know](https://parenting.allwomenstalk.com/7-fairytales-that-your-daughter-should-know/)
+- [8 Things Teenager Girls Enjoy Doing](https://parenting.allwomenstalk.com/8-things-teenager-girls-enjoy-doing/)
 
 ## Site Information
 

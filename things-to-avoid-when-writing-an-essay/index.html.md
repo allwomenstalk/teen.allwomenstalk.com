@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Avoid when Writing an Essay ..."
-description: "Contractions; Slang; \"I\"; Logical Fallacies; Going off on a Tangent"
+title: "7 Things to Avoid when Writing an Essay"
+description: "English teachers grow tired of seeing these things to avoid in an essay time and time again."
 url: "https://teen.allwomenstalk.com/things-to-avoid-when-writing-an-essay/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2014-03-31"
 ---
 
-# 7 Things to Avoid when Writing an Essay ...
+# 7 Things to Avoid when Writing an Essay
 
 English teachers grow tired of seeing these things to avoid in an essay time and time again. In order to save your teachers unnecessary pain, and help your own grade, you should keep in mind these things to avoid when writing an essay. If you remember them at the time of your next essay, you're bound to impress your teacher and sound like a much more mature essayist!
 
@@ -58,18 +58,18 @@ Which of these are you often guilty of? Do you have any other tips for budding e
 
 ## Related Posts
 
-- [put a foot in it](https://inspiration.allwomenstalk.com/things-to-do-when-you-put-your-foot-in-your-mouth/)
-- [what are you glad your parents don't know about yo...](https://parenting.allwomenstalk.com/things-your-parents-dont-need-to-know-about-you/)
-- [7 things you should never wear on a plane](https://fashion.allwomenstalk.com/things-not-to-wear-on-a-plane/)
-- [average price for tattoos](https://lifestyle.allwomenstalk.com/types-of-tattoos-to-avoid/)
-- [what things should friends never do?](https://teen.allwomenstalk.com/things-you-should-never-do-as-a-friend/)
-- [worst text messages to receive](https://funny.allwomenstalk.com/worst-text-messages-you-never-want-to-receive/)
-- [7 Situations That Annoy Journalists ...](https://lifestyle.allwomenstalk.com/situations-that-annoy-journalists/)
-- [what to say to a cop](https://funny.allwomenstalk.com/hilariously-ridiculous-things-you-should-never-say-to-a-police-officer/)
-- [am i unattractive](https://inspiration.allwomenstalk.com/unattractive-personality-traits-you-should-consider-losing/)
 - [ruin a day](https://lifestyle.allwomenstalk.com/common-little-things-that-can-ruin-your-day/)
-- [7 Things to Not Include in a Resume ...](https://money.allwomenstalk.com/things-to-not-include-in-a-resume/)
-- [5 Mistakes to Avoid...](https://allwomenstalk.com/5-mistakes-to-avoid/)
+- [worst text messages to receive](https://funny.allwomenstalk.com/worst-text-messages-you-never-want-to-receive/)
+- [what things should friends never do?](https://teen.allwomenstalk.com/things-you-should-never-do-as-a-friend/)
+- [7 things you should never wear on a plane](https://fashion.allwomenstalk.com/things-not-to-wear-on-a-plane/)
+- [what are you glad your parents don't know about you answers](https://parenting.allwomenstalk.com/things-your-parents-dont-need-to-know-about-you/)
+- [put a foot in it](https://inspiration.allwomenstalk.com/things-to-do-when-you-put-your-foot-in-your-mouth/)
+- [am i unattractive](https://inspiration.allwomenstalk.com/unattractive-personality-traits-you-should-consider-losing/)
+- [7 Situations That Annoy Journalists](https://lifestyle.allwomenstalk.com/situations-that-annoy-journalists/)
+- [what to say to a cop](https://funny.allwomenstalk.com/hilariously-ridiculous-things-you-should-never-say-to-a-police-officer/)
+- [average price for tattoos](https://lifestyle.allwomenstalk.com/types-of-tattoos-to-avoid/)
+- [7 Things to Not Include in a Resume](https://money.allwomenstalk.com/things-to-not-include-in-a-resume/)
+- [5 Mistakes to Avoid](https://allwomenstalk.com/5-mistakes-to-avoid/)
 
 ## Site Information
 

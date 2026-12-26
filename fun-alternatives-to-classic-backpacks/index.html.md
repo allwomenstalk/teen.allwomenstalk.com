@@ -1,12 +1,12 @@
 ---
-title: "9 Fun Alternatives to Classic Backpacks ..."
-description: "Longchamp Le Pliage Large Shoulder Tote; Marc by Marc Jacobs Packrat Nylon Backpack; Lacoste Backcroc Medium Backpack; Custom Satin Stitch Tote Bag"
+title: "9 Fun Alternatives to Classic Backpacks"
+description: "When I started looking for alternatives to backpacks for college this semester, I was surprised by how many different options there were to the classic…"
 url: "https://teen.allwomenstalk.com/fun-alternatives-to-classic-backpacks/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2022-08-03"
 ---
 
-# 9 Fun Alternatives to Classic Backpacks ...
+# 9 Fun Alternatives to Classic Backpacks
 
 When I started looking for alternatives to backpacks for college this semester, I was surprised by how many different options there were to the classic black Jansport backpack! Here are some of my favorite alternatives to backpacks... let's go!
 
@@ -84,18 +84,18 @@ If you are looking for something different for class, look no further! I think t
 
 ## Related Posts
 
-- [reed krakoff net worth](https://fashion.allwomenstalk.com/these-photos-of-designer-hobo-bags-will-make-you-want-to-splurge/)
-- [lunchbox sewing pattern](https://parenting.allwomenstalk.com/lunch-bags-that-you-and-your-kids-will-love-this-year/)
-- [hermes fun fact](https://bags.allwomenstalk.com/fun-facts-about-the-worlds-most-famous-bags/)
 - [backpacks of love](https://bags.allwomenstalk.com/reasons-to-love-backpacks-over-shoulder-bags/)
-- [fall clutches](https://bags.allwomenstalk.com/fall-trend-alert-the-hottest-oversized-clutches/)
-- [what's a bag](https://bags.allwomenstalk.com/reasons-we-lovewhats-in-my-bag-articles-blogs-and-videos/)
 - [women's guess bags](https://bags.allwomenstalk.com/ridiculously-beautiful-handbags-from-guess/)
-- [famous purse designers](https://bags.allwomenstalk.com/top-british-handbag-designers-you-should-get-to-know/)
-- [handbag colors that go with everything](https://bags.allwomenstalk.com/steps-to-picking-out-a-purse-for-all-seasons/)
 - [pretty backpacks](https://bags.allwomenstalk.com/cute-backpacks-youll-want-to-take-everywhere/)
-- [8 Fashionable and Affordable Backpacks ...](https://bags.allwomenstalk.com/8-fashionable-and-affordable-backpacks/)
-- [9 Really Cool Overnight Bags ...](https://bags.allwomenstalk.com/overnight-bags/)
+- [lunchbox sewing pattern](https://parenting.allwomenstalk.com/lunch-bags-that-you-and-your-kids-will-love-this-year/)
+- [famous purse designers](https://bags.allwomenstalk.com/top-british-handbag-designers-you-should-get-to-know/)
+- [fall clutches](https://bags.allwomenstalk.com/fall-trend-alert-the-hottest-oversized-clutches/)
+- [reed krakoff net worth](https://fashion.allwomenstalk.com/these-photos-of-designer-hobo-bags-will-make-you-want-to-splurge/)
+- [what's a bag](https://bags.allwomenstalk.com/reasons-we-lovewhats-in-my-bag-articles-blogs-and-videos/)
+- [handbag colors that go with everything](https://bags.allwomenstalk.com/steps-to-picking-out-a-purse-for-all-seasons/)
+- [hermes fun fact](https://bags.allwomenstalk.com/fun-facts-about-the-worlds-most-famous-bags/)
+- [8 Fashionable and Affordable Backpacks](https://bags.allwomenstalk.com/8-fashionable-and-affordable-backpacks/)
+- [9 Really Cool Overnight Bags](https://bags.allwomenstalk.com/overnight-bags/)
 
 ## Site Information
 

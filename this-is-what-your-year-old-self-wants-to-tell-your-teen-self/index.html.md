@@ -1,12 +1,12 @@
 ---
-title: "THESE Are the Things Your 20-Something Self Wants to Tell Your Teen Self ..."
-description: "Live Life at Your Own Pace; Hold out until You're Ready; Take the Boring Classes; Take a Class Just for Fun"
+title: "THESE Are the Things Your 20-Something Self Wants to Tell Your Teen Self"
+description: "I don't really have a good opening for this, but I got the idea from reading some articles in the feminist magazine “Shameless.”"
 url: "https://teen.allwomenstalk.com/this-is-what-your-year-old-self-wants-to-tell-your-teen-self/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2023-02-16"
 ---
 
-# THESE Are the Things Your 20\-Something Self Wants to Tell Your Teen Self ...
+# THESE Are the Things Your 20\-Something Self Wants to Tell Your Teen Self
 
 I don't really have a good opening for this, but I got the idea from reading some articles in the feminist magazine “Shameless.” They're basically messages from the presumably-adult authors to their teenage selves (“Dear Teen Erin,” etc). Even if you're still a teen yourself, I'm sure we can all relate to the idea of hindsight being 20/20. I don't know about anyone else, but there are a lot of things I've learned in the years since high school that I would've liked to have known back then. Some things you can only learn from experience, but hearing them from someone who's “been there” can at least help a little bit. To that end, here are a few of the things I know now that I wish I'd known when I was younger.
 
@@ -61,17 +61,17 @@ If you take nothing else away, remember this- there is absolutely, positively NO
 ## Related Posts
 
 - [37aa shoe size in us](https://inspiration.allwomenstalk.com/making-the-most-of-being-different/)
-- [dreaming of running effortlessly](https://lifestyle.allwomenstalk.com/what-these-dreams-are-trying-to-tell-you/)
-- [always yourself](https://inspiration.allwomenstalk.com/the-real-reasons-why-you-should-always-be-yourself/)
-- [gut instincts you should never ignore in a relatio...](https://lifestyle.allwomenstalk.com/gut-feelings-you-should-never-ignore/)
-- [types of friends in a group of 5](https://lifestyle.allwomenstalk.com/types-of-friends-we-all-have-or-have-had/)
-- [do all geniuses talk to themselves](https://lifestyle.allwomenstalk.com/people-who-talk-to-themselves-arent-crazy-theyre-geniuses/)
-- [short stories about happiness](https://love.allwomenstalk.com/short-story-the-key-to-happiness/)
-- [reasons why you are amazing](https://love.allwomenstalk.com/reasons-youre-more-desirable-than-you-think/)
 - [how to read people](https://lifestyle.allwomenstalk.com/how-to-read-people/)
 - [post grad life](https://lifestyle.allwomenstalk.com/the-downside-to-life-as-a-post-grad/)
-- [8 Vital Things Every Teenager Needs to Know ...](https://parenting.allwomenstalk.com/8-vital-things-every-teenager-needs-to-know/)
-- [Love Tips: 8 Things You Wish You Knew when You Wer...](https://love.allwomenstalk.com/love-tips-things-you-wish-you-knew-when-you-were-a-teenager/)
+- [reasons why you are amazing](https://love.allwomenstalk.com/reasons-youre-more-desirable-than-you-think/)
+- [always yourself](https://inspiration.allwomenstalk.com/the-real-reasons-why-you-should-always-be-yourself/)
+- [dreaming of running effortlessly](https://lifestyle.allwomenstalk.com/what-these-dreams-are-trying-to-tell-you/)
+- [short stories about happiness](https://love.allwomenstalk.com/short-story-the-key-to-happiness/)
+- [do all geniuses talk to themselves](https://lifestyle.allwomenstalk.com/people-who-talk-to-themselves-arent-crazy-theyre-geniuses/)
+- [types of friends in a group of 5](https://lifestyle.allwomenstalk.com/types-of-friends-we-all-have-or-have-had/)
+- [gut instincts you should never ignore in a relationship](https://lifestyle.allwomenstalk.com/gut-feelings-you-should-never-ignore/)
+- [8 Vital Things Every Teenager Needs to Know](https://parenting.allwomenstalk.com/8-vital-things-every-teenager-needs-to-know/)
+- [Love Tips: 8 Things You Wish You Knew when You Were a Teenager](https://love.allwomenstalk.com/love-tips-things-you-wish-you-knew-when-you-were-a-teenager/)
 
 ## Site Information
 

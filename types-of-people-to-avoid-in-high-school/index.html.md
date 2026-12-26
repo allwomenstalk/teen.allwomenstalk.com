@@ -1,12 +1,12 @@
 ---
-title: "9 Types of People to Avoid in High School ..."
-description: "The Seducer; The Queen Bee; The Careless One; The Show off; The Lazy One"
+title: "9 Types of People to Avoid in High School"
+description: "In high school, you'll make friendships that you'll remember forever, but while searching for your best friends, you should be aware that there are…"
 url: "https://teen.allwomenstalk.com/types-of-people-to-avoid-in-high-school/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2014-03-04"
 ---
 
-# 9 Types of People to Avoid in High School ...
+# 9 Types of People to Avoid in High School
 
 In high school, you'll make friendships that you'll remember forever, but while searching for your best friends, you should be aware that there are certain types of people to avoid in high school. Just like in the movies, some people in high school will be toxic to a nice girl's happiness. So keep an eye out for these types of people to avoid in high school if you want to make the most of your teenage years!
 
@@ -50,18 +50,18 @@ In high school, you'll come across a wide variety of individuals. While none of 
 
 ## Related Posts
 
-- [potato and onion storage](https://food.allwomenstalk.com/produce-items-you-shouldnt-keep-in-the-fridge/)
-- [worst text messages to receive](https://funny.allwomenstalk.com/worst-text-messages-you-never-want-to-receive/)
-- [7 things you should never wear on a plane](https://fashion.allwomenstalk.com/things-not-to-wear-on-a-plane/)
-- [never pay retail for college](https://money.allwomenstalk.com/things-you-should-never-pay-full-price-for-2/)
-- [inland taipan antidote](https://lifestyle.allwomenstalk.com/venomous-snakes-you-need-to-avoid/)
-- [things to avoid in an essay](https://teen.allwomenstalk.com/things-to-avoid-when-writing-an-essay/)
+- [the real reason your teenager is ignoring you the experts guide](https://parenting.allwomenstalk.com/things-your-teen-will-do-that-you-should-probably-ignore/)
 - [deadly creatures](https://travel.allwomenstalk.com/deadly-creatures-youre-going-to-want-to-avoid/)
-- [what things should friends never do?](https://teen.allwomenstalk.com/things-you-should-never-do-as-a-friend/)
-- [the real reason your teenager is ignoring you the ...](https://parenting.allwomenstalk.com/things-your-teen-will-do-that-you-should-probably-ignore/)
+- [inland taipan antidote](https://lifestyle.allwomenstalk.com/venomous-snakes-you-need-to-avoid/)
+- [never pay retail for college](https://money.allwomenstalk.com/things-you-should-never-pay-full-price-for-2/)
+- [potato and onion storage](https://food.allwomenstalk.com/produce-items-you-shouldnt-keep-in-the-fridge/)
+- [things to avoid in an essay](https://teen.allwomenstalk.com/things-to-avoid-when-writing-an-essay/)
 - [ruin a day](https://lifestyle.allwomenstalk.com/common-little-things-that-can-ruin-your-day/)
-- [Friendship 101: 7 Things to Avoid ...](https://allwomenstalk.com/friendship-101-7-things-to-avoid/)
-- [8 Types of People You Should Avoid ...](https://allwomenstalk.com/8-types-of-people-you-should-avoid/)
+- [worst text messages to receive](https://funny.allwomenstalk.com/worst-text-messages-you-never-want-to-receive/)
+- [what things should friends never do?](https://teen.allwomenstalk.com/things-you-should-never-do-as-a-friend/)
+- [7 things you should never wear on a plane](https://fashion.allwomenstalk.com/things-not-to-wear-on-a-plane/)
+- [Friendship 101: 7 Things to Avoid](https://allwomenstalk.com/friendship-101-7-things-to-avoid/)
+- [8 Types of People You Should Avoid](https://allwomenstalk.com/8-types-of-people-you-should-avoid/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Which Types of Friends do You Have? ..."
-description: "The Listener; The \"mom\"; The Party Girl; The Optimist; The Drama Queen"
+title: "Which Types of Friends do You Have?"
+description: "We all have friends who play a specific role in our lives. Best friends like these will last you a lifetime!"
 url: "https://teen.allwomenstalk.com/which-types-of-friends-do-you-have/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# Which Types of Friends do You Have? ...
+# Which Types of Friends do You Have?
 
 We all have friends who play a specific role in our lives. Best friends like these will last you a lifetime! Even though we may not need friendships to survive, we need friendships to thrive and grow. C.S. Lewis once said, “friendship is unnecessary, like philosophy, like art… It has no survival value; rather it is one of those things that give value to survival.” So, surround yourself with people that you love and care about! Here are some of the 'types' of friends we all have in our inner circles:
 
@@ -42,18 +42,18 @@ Do you have all of these friends? Which one are you?
 
 ## Related Posts
 
-- [It's Time to Stop Caring about What Other People T...](https://inspiration.allwomenstalk.com/reasons-why-you-shouldnt-care-what-others-think-about-you/)
-- [falling in love is a beautiful thing](https://love.allwomenstalk.com/beautiful-things-falling-in-love-teaches-us-about-ourselves/)
+- [7 Limiting Beliefs to Banish for Good](https://inspiration.allwomenstalk.com/limiting-beliefs-to-banish-for-good/)
 - [the best that money cant buy](https://inspiration.allwomenstalk.com/wonderful-things-that-money-cant-buy/)
-- [7 Things Being a Perfectionist Robs You of ...](https://inspiration.allwomenstalk.com/things-being-a-perfectionist-robs-you-of/)
-- [different kinds of intelligence](https://inspiration.allwomenstalk.com/kinds-of-intelligence-which-do-you-have/)
-- [Is It Normal to Feel like This in Your Twenties? ....](https://lifestyle.allwomenstalk.com/things-its-normal-to-feel-in-your-twenties/)
 - [loreal color riche le stylo eye bottomless java](https://lifestyle.allwomenstalk.com/social-media-irrational-fears-everyone-has-about-it/)
+- [different kinds of intelligence](https://inspiration.allwomenstalk.com/kinds-of-intelligence-which-do-you-have/)
 - [things that are yellow](https://lifestyle.allwomenstalk.com/things-that-will-make-you-yearn-for-yellow/)
-- [7 Limiting Beliefs to Banish for Good ...](https://inspiration.allwomenstalk.com/limiting-beliefs-to-banish-for-good/)
+- [falling in love is a beautiful thing](https://love.allwomenstalk.com/beautiful-things-falling-in-love-teaches-us-about-ourselves/)
 - [how to stop thinking the worst is going to happen](https://inspiration.allwomenstalk.com/ways-to-stop-thinking-the-worst-is-going-to-happen/)
-- [10 Signs That Your Friend Really is Your Best Frie...](https://allwomenstalk.com/10-signs-that-your-friend-really-is-your-best-friend/)
-- [10 Signs of a True Friend ...](https://allwomenstalk.com/10-signs-of-a-true-friend/)
+- [Is It Normal to Feel like This in Your Twenties?](https://lifestyle.allwomenstalk.com/things-its-normal-to-feel-in-your-twenties/)
+- [7 Things Being a Perfectionist Robs You of](https://inspiration.allwomenstalk.com/things-being-a-perfectionist-robs-you-of/)
+- [It's Time to Stop Caring about What Other People Think of You](https://inspiration.allwomenstalk.com/reasons-why-you-shouldnt-care-what-others-think-about-you/)
+- [10 Signs That Your Friend Really is Your Best Friend](https://allwomenstalk.com/10-signs-that-your-friend-really-is-your-best-friend/)
+- [10 Signs of a True Friend](https://allwomenstalk.com/10-signs-of-a-true-friend/)
 
 ## Site Information
 

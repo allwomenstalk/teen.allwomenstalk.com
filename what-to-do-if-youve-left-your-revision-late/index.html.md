@@ -1,12 +1,12 @@
 ---
-title: "Lifesaving Tips for Girls Who Have Started Their Revision Late ..."
-description: "Don’t Give up; Focus on the Possible; Prioritise"
+title: "Lifesaving Tips for Girls Who Have Started Their Revision Late"
+description: "Though they used to be reserved for the end of the school year only, it really does seem as though in the modern school system, an exam can be around the…"
 url: "https://teen.allwomenstalk.com/what-to-do-if-youve-left-your-revision-late/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# Lifesaving Tips for Girls Who Have Started Their Revision Late ...
+# Lifesaving Tips for Girls Who Have Started Their Revision Late
 
 Wondering **what to do if you've left your revision late**?Though they used to be reserved for the end of the school year only, it really does seem as though in the modern school system, an exam can be around the corner at any given moment! Of course, if you have been revising on a regular basis, then this should be no problem, but we all know that students have a tendency to leave everything until the last minute! When you haven’t done much work and there is an exam looming over your head, it can feel like the end of the world, but fear not! You will be fine if you follow these tips for **what to do if you’ve left your revision late**!
 
@@ -24,18 +24,18 @@ If you don’t have time to cover all of the subjects, be honest with yourself a
 
 ## Related Posts
 
-- [Stellar Ways to Win and Still Be a Goddess ...](https://inspiration.allwomenstalk.com/ways-to-win-and-still-be-a-goddess/)
-- [Girl's Guide on How to Turn Your Closet into One o...](https://fashion.allwomenstalk.com/girls-guide-on-how-to-turn-your-closet-into-one-of-your-best-sources-of-income/)
-- [How to Be Happy as Single Lady ...](https://love.allwomenstalk.com/how-to-be-happy-as-a-single-woman/)
-- [Strong Girl's Guide to Getting Anything You Want i...](https://inspiration.allwomenstalk.com/strong-girls-guide-on-getting-anything-you-want-in-life/)
-- [Uncomfortable Truths Every Female High School Stud...](https://teen.allwomenstalk.com/uncomfortable-truths-every-single-female-high-school-student-should-hear/)
-- [5 Things Real Feminists Know ...](https://lifestyle.allwomenstalk.com/things-real-feminists-know/)
-- [Personal Feminine Hygiene Tips Every Woman Should ...](https://health.allwomenstalk.com/personal-feminine-hygiene-tips-you-should-know/)
-- [Guide to Going Green with Your Period for Eco-Cons...](https://health.allwomenstalk.com/girls-guide-to-going-green-with-your-period-for-eco-conscious-girls/)
+- [5 Things Real Feminists Know](https://lifestyle.allwomenstalk.com/things-real-feminists-know/)
+- [How to Be Happy as Single Lady](https://love.allwomenstalk.com/how-to-be-happy-as-a-single-woman/)
+- [Stellar Ways to Win and Still Be a Goddess](https://inspiration.allwomenstalk.com/ways-to-win-and-still-be-a-goddess/)
 - [site:health.allwomenstalk.com](https://health.allwomenstalk.com/guide-to-your-first-mammogram/)
-- [53 Things Every Daughter ‍ Needs to Know ...](https://inspiration.allwomenstalk.com/things-every-daughter-needs-to-know/)
-- [Memorable Survival Tips for Girls Heading into the...](https://lifestyle.allwomenstalk.com/almost-time-to-graduate-heres-how-to-survive-in-the-real-world/)
-- [Practical Tips for Super Busy Girls to Balance Car...](https://love.allwomenstalk.com/heres-how-to-balance-your-career-and-love-life/)
+- [Guide to Going Green with Your Period for Eco-Conscious Girls](https://health.allwomenstalk.com/girls-guide-to-going-green-with-your-period-for-eco-conscious-girls/)
+- [Uncomfortable Truths Every Female High School Student Should Hear](https://teen.allwomenstalk.com/uncomfortable-truths-every-single-female-high-school-student-should-hear/)
+- [Strong Girl's Guide to Getting Anything You Want in Life](https://inspiration.allwomenstalk.com/strong-girls-guide-on-getting-anything-you-want-in-life/)
+- [Girl's Guide on How to Turn Your Closet into One of Your Best Sources of Income](https://fashion.allwomenstalk.com/girls-guide-on-how-to-turn-your-closet-into-one-of-your-best-sources-of-income/)
+- [Personal Feminine Hygiene Tips Every Woman Should Know](https://health.allwomenstalk.com/personal-feminine-hygiene-tips-you-should-know/)
+- [53 Things Every Daughter ‍ Needs to Know](https://inspiration.allwomenstalk.com/things-every-daughter-needs-to-know/)
+- [Memorable Survival Tips for Girls Heading into the Real World Post Graduation ‍‍‍‍](https://lifestyle.allwomenstalk.com/almost-time-to-graduate-heres-how-to-survive-in-the-real-world/)
+- [Practical Tips for Super Busy Girls to Balance Career and Love Life](https://love.allwomenstalk.com/heres-how-to-balance-your-career-and-love-life/)
 
 ## Site Information
 

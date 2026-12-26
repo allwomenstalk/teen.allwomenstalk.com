@@ -1,12 +1,12 @@
 ---
-title: "9 Things I Wish I Could Tell My 15-Year-Old Self ..."
-description: "This Too Shall Pass; It's Not Them, It's You; It's Not You, It's Him; Everybody Fails Sometimes; You Are Beautiful"
+title: "9 Things I Wish I Could Tell My 15-Year-Old Self"
+description: "I'll never deny that I had a pretty great childhood but puberty was sort of a bitch, and there are especially things I wish I could tell my 15-year-old…"
 url: "https://teen.allwomenstalk.com/things-i-wish-i-could-tell-my-15-year-old-self/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2022-11-22"
 ---
 
-# 9 Things I Wish I Could Tell My 15\-Year\-Old Self ...
+# 9 Things I Wish I Could Tell My 15\-Year\-Old Self
 
 I'll never deny that I had a pretty great childhood but puberty was sort of a bitch, and there are especially things I wish I could tell my 15-year-old self. That was a particular hard year because it felt like I hated everything: school; my parents; my friends; and myself. To me, 15 and 19 seemed like transition years; there's something about those sophomore years, don't you think? Your mileage may vary, but I think this is a hard year for everyone, so see if you agree with my version of the things I wish I could tell my 15-year-old self that might have made the year go by a little smoother.
 
@@ -68,18 +68,18 @@ I can safely say that I have few regrets in my life, not because I've never done
 
 ## Related Posts
 
-- [henry ford when everything seems](https://inspiration.allwomenstalk.com/things-to-remember-when-everything-seems-to-be-going-wrong/)
-- [paris color riche le stylo eye unforgettable lilac](https://movies.allwomenstalk.com/things-breaking-bad-has-taught-us/)
 - [people with glasses on](https://lifestyle.allwomenstalk.com/things-only-people-with-glasses-can-relate-to/)
-- [uncomfortable situation at school](https://teen.allwomenstalk.com/awkward-high-school-situations-that-happened-to-most-of-us/)
-- [life changing experiences](https://inspiration.allwomenstalk.com/life-changing-experiences-you-should-be-open-to-trying/)
 - [you don't have to be ashamed](https://lifestyle.allwomenstalk.com/things-you-should-not-be-ashamed-of/)
-- [toughest life lessons](https://inspiration.allwomenstalk.com/difficult-life-lessons-im-glad-to-have-learned/)
-- [sister wives merchandise](https://movies.allwomenstalk.com/thought-provoking-lessons-learned-from-sister-wives/)
-- [how to join the real world](https://lifestyle.allwomenstalk.com/important-things-that-you-only-learn-in-the-real-world/)
 - [kelly and jane mcgonigal](https://lifestyle.allwomenstalk.com/ted-talks-you-should-definitely-check-out/)
-- [8 Vital Things Every Teenager Needs to Know ...](https://parenting.allwomenstalk.com/8-vital-things-every-teenager-needs-to-know/)
-- [8 Things You Need to Know about Your Teen ...](https://parenting.allwomenstalk.com/things-you-need-to-know-about-your-teen/)
+- [how to join the real world](https://lifestyle.allwomenstalk.com/important-things-that-you-only-learn-in-the-real-world/)
+- [toughest life lessons](https://inspiration.allwomenstalk.com/difficult-life-lessons-im-glad-to-have-learned/)
+- [paris color riche le stylo eye unforgettable lilac](https://movies.allwomenstalk.com/things-breaking-bad-has-taught-us/)
+- [life changing experiences](https://inspiration.allwomenstalk.com/life-changing-experiences-you-should-be-open-to-trying/)
+- [henry ford when everything seems](https://inspiration.allwomenstalk.com/things-to-remember-when-everything-seems-to-be-going-wrong/)
+- [sister wives merchandise](https://movies.allwomenstalk.com/thought-provoking-lessons-learned-from-sister-wives/)
+- [uncomfortable situation at school](https://teen.allwomenstalk.com/awkward-high-school-situations-that-happened-to-most-of-us/)
+- [8 Vital Things Every Teenager Needs to Know](https://parenting.allwomenstalk.com/8-vital-things-every-teenager-needs-to-know/)
+- [8 Things You Need to Know about Your Teen](https://parenting.allwomenstalk.com/things-you-need-to-know-about-your-teen/)
 
 ## Site Information
 

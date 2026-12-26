@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons to Go to a Liberal Arts College ..."
-description: "Undergraduate Focus; Small Classes; Preparation for Grad School; Tuition Aid; Employers Value Liberal Arts"
+title: "7 Reasons to Go to a Liberal Arts College"
+description: "Have you ever considered going to a liberal arts college?"
 url: "https://teen.allwomenstalk.com/reasons-to-go-to-a-liberal-arts-college/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Reasons to Go to a Liberal Arts College ...
+# 7 Reasons to Go to a Liberal Arts College
 
 Have you ever considered going to a liberal arts college? There are actually many benefits of going to one, some of which you may already know (small class sizes) and some which may come as a surprise. Here are some of my reasons why future students, who are living in a world that is so blinded by the Ivy League mojo, should consider going to a liberal arts college.
 
@@ -42,18 +42,18 @@ These are some of the reasons why liberal arts colleges are so valued by student
 
 ## Related Posts
 
-- [take tours](https://travel.allwomenstalk.com/reasons-to-take-a-guided-tour/)
-- [living in the bay](https://travel.allwomenstalk.com/reasons-why-you-should-move-to-the-bay-area/)
-- [why 30s are the best years](https://lifestyle.allwomenstalk.com/great-reasons-to-look-forward-to-your-30s/)
-- [first class flights with beds price](https://travel.allwomenstalk.com/reasons-first-class-flights-cost-so-much/)
-- [grateful for everything](https://inspiration.allwomenstalk.com/reasons-to-be-grateful-for-everything-in-your-life/)
-- [violin player images](https://music.allwomenstalk.com/awesome-benefits-of-playing-the-violin/)
-- [get involved on campus](https://lifestyle.allwomenstalk.com/reasons-to-get-involved-on-campus/)
-- [famous women's colleges](https://teen.allwomenstalk.com/reasons-to-go-to-a-womens-college/)
-- [reasons to learn chinese](https://lifestyle.allwomenstalk.com/reasons-to-learn-mandarin-chinese/)
 - [i feel guilty spending money on myself](https://money.allwomenstalk.com/good-reasons-you-should-spend-money-on-yourself/)
-- [7 Reasons to Choose Community College ...](https://lifestyle.allwomenstalk.com/7-reasons-to-choose-community-college/)
-- [7 Reasons I Love College as an Adult ...](https://allwomenstalk.com/7-reasons-i-love-college-as-an-adult/)
+- [famous women's colleges](https://teen.allwomenstalk.com/reasons-to-go-to-a-womens-college/)
+- [get involved on campus](https://lifestyle.allwomenstalk.com/reasons-to-get-involved-on-campus/)
+- [living in the bay](https://travel.allwomenstalk.com/reasons-why-you-should-move-to-the-bay-area/)
+- [take tours](https://travel.allwomenstalk.com/reasons-to-take-a-guided-tour/)
+- [why 30s are the best years](https://lifestyle.allwomenstalk.com/great-reasons-to-look-forward-to-your-30s/)
+- [grateful for everything](https://inspiration.allwomenstalk.com/reasons-to-be-grateful-for-everything-in-your-life/)
+- [first class flights with beds price](https://travel.allwomenstalk.com/reasons-first-class-flights-cost-so-much/)
+- [violin player images](https://music.allwomenstalk.com/awesome-benefits-of-playing-the-violin/)
+- [reasons to learn chinese](https://lifestyle.allwomenstalk.com/reasons-to-learn-mandarin-chinese/)
+- [7 Reasons to Choose Community College](https://lifestyle.allwomenstalk.com/7-reasons-to-choose-community-college/)
+- [7 Reasons I Love College as an Adult](https://allwomenstalk.com/7-reasons-i-love-college-as-an-adult/)
 
 ## Site Information
 

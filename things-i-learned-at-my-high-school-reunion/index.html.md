@@ -1,12 +1,12 @@
 ---
-title: "Life-Saving Tips before You Hit up Your High School Reunion ..."
-description: "Stuff like Who's Popular and Who Isn't Doesn't Matter Anymore; People Are More Alike than They Are Different"
+title: "Life-Saving Tips before You Hit up Your High School Reunion"
+description: "My 10th high school reunion happened a little while ago. Time flies, doesn't it?"
 url: "https://teen.allwomenstalk.com/things-i-learned-at-my-high-school-reunion/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2020-12-15"
 ---
 
-# Life\-Saving Tips before You Hit up Your High School Reunion ...
+# Life\-Saving Tips before You Hit up Your High School Reunion
 
 My 10th high school reunion happened a little while ago. Time flies, doesn't it? I don't know about anyone else, but it certainly didn't feel like ten years had gone by since I walked across that stage. I wasn't even sure I was going to go because high school wasn't exactly the best time for me; I was a “brain” with frizzy hair and a lisp, so I may as well have had a “Kick Me” sign taped to my back. It wasn't all bad, but it wasn't what high school dramas show either. Anyway, it was fun to see who married whom, what their kids looked like, what kind of jobs they had etc. I learned a lot of interesting things, some of which were completely unexpected. While I can't predict the specifics of your class, here are some of the general things I learned at my high school reunion.
 
@@ -52,16 +52,16 @@ Hopefully, some of the things I've said here will also ring true for you. I know
 
 - [college jitters](https://teen.allwomenstalk.com/nervous-about-going-to-college-heres-how-to-confront-your-anxieties/)
 - [eurail student discounts](https://teen.allwomenstalk.com/best-discounts-and-freebies-you-get-with-your-student-id/)
-- [college essentials for girls](https://teen.allwomenstalk.com/essentials-for-successful-college-students/)
-- [professor dpz](https://teen.allwomenstalk.com/tips-to-get-to-know-your-college-professor/)
-- [leaving my friends](https://teen.allwomenstalk.com/how-to-survive-when-all-of-your-friends-are-away-at-college/)
-- [why are freshman hated](https://teen.allwomenstalk.com/everything-i-wish-i-knew-about-high-school-social-life-my-freshman-year/)
 - [how to balance love and studies](https://love.allwomenstalk.com/heres-how-to-balance-dating-and-studying-when-in-college/)
-- [study habits infographic](https://teen.allwomenstalk.com/infographics-that-will-get-your-through-the-next-four-years-of-college/)
+- [professor dpz](https://teen.allwomenstalk.com/tips-to-get-to-know-your-college-professor/)
 - [how to survive college alone](https://love.allwomenstalk.com/how-to-survive-school-away-from-your-bf/)
+- [college essentials for girls](https://teen.allwomenstalk.com/essentials-for-successful-college-students/)
 - [things to do the day before school](https://teen.allwomenstalk.com/ways-to-mentally-prepare-for-the-start-of-school/)
-- [10 General Tips for High School Girls ...](https://allwomenstalk.com/10-general-tips-for-high-school-girls/)
-- [9 Useful Tips for the College Student ...](https://allwomenstalk.com/9-useful-tips-for-the-college-student/)
+- [study habits infographic](https://teen.allwomenstalk.com/infographics-that-will-get-your-through-the-next-four-years-of-college/)
+- [why are freshman hated](https://teen.allwomenstalk.com/everything-i-wish-i-knew-about-high-school-social-life-my-freshman-year/)
+- [leaving my friends](https://teen.allwomenstalk.com/how-to-survive-when-all-of-your-friends-are-away-at-college/)
+- [10 General Tips for High School Girls](https://allwomenstalk.com/10-general-tips-for-high-school-girls/)
+- [9 Useful Tips for the College Student](https://allwomenstalk.com/9-useful-tips-for-the-college-student/)
 
 ## Site Information
 

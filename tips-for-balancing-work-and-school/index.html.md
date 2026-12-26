@@ -1,12 +1,12 @@
 ---
-title: "7 Tips for Balancing Work and School ..."
-description: "Remember: School Comes First; Talk to Your Manager; Talk to Your Teachers; Take a Free Period; Work Somewhere You Can Multitask"
+title: "7 Tips for Balancing Work and School"
+description: "Balancing work and school is a struggle many teens are familiar with."
 url: "https://teen.allwomenstalk.com/tips-for-balancing-work-and-school/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Tips for Balancing Work and School ...
+# 7 Tips for Balancing Work and School
 
 Balancing work and school is a struggle many teens are familiar with. You were ecstatic to get hired for your first job, but quickly learned balancing work and school was quite the uphill battle! If you want to be successful both at your job and in school, follow these simple tips!
 
@@ -42,18 +42,18 @@ Getting hired anywhere during high school is a great privilege, and you should t
 
 ## Related Posts
 
+- [morton high school teachers](https://teen.allwomenstalk.com/types-of-teachers-you-will-have-in-high-school-and-how-to-deal-with-them/)
+- [second semester high school](https://teen.allwomenstalk.com/things-only-second-semester-senior-can-understand/)
 - [fun things to do with besties](https://teen.allwomenstalk.com/things-to-do-with-your-best-friend-the-day-before-you-leave-for-college/)
 - [games for students in college](https://lifestyle.allwomenstalk.com/great-board-games-for-college-students/)
+- [i went to university](https://teen.allwomenstalk.com/reasons-why-im-glad-i-went-to-university/)
+- [how to move on from high school friends](https://teen.allwomenstalk.com/ways-to-avoid-drifting-away-from-your-friends-after-high-school/)
+- [staying focused in school](https://teen.allwomenstalk.com/tips-for-staying-focused-in-class/)
+- [what are you most excited for when thinking about attending college?](https://teen.allwomenstalk.com/reasons-to-be-excited-for-college/)
 - [advice for high school graduates](https://teen.allwomenstalk.com/pieces-of-advice-for-high-school-graduates/)
 - [reasons why not to go to college](https://inspiration.allwomenstalk.com/wrong-reasons-for-going-to-college-that-you-should-consider/)
-- [morton high school teachers](https://teen.allwomenstalk.com/types-of-teachers-you-will-have-in-high-school-and-how-to-deal-with-them/)
-- [what are you most excited for when thinking about ...](https://teen.allwomenstalk.com/reasons-to-be-excited-for-college/)
-- [staying focused in school](https://teen.allwomenstalk.com/tips-for-staying-focused-in-class/)
-- [second semester high school](https://teen.allwomenstalk.com/things-only-second-semester-senior-can-understand/)
-- [how to move on from high school friends](https://teen.allwomenstalk.com/ways-to-avoid-drifting-away-from-your-friends-after-high-school/)
-- [i went to university](https://teen.allwomenstalk.com/reasons-why-im-glad-i-went-to-university/)
-- [7 Tips Needed for Those Going Back to School ...](https://allwomenstalk.com/7-tips-needed-for-those-going-back-to-school/)
-- [7 Tips a Highschool Student Should Have ...](https://allwomenstalk.com/7-tips-a-highschool-student-should-have/)
+- [7 Tips Needed for Those Going Back to School](https://allwomenstalk.com/7-tips-needed-for-those-going-back-to-school/)
+- [7 Tips a Highschool Student Should Have](https://allwomenstalk.com/7-tips-a-highschool-student-should-have/)
 
 ## Site Information
 

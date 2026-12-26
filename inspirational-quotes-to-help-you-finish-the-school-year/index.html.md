@@ -1,12 +1,12 @@
 ---
-title: "7 Inspirational Quotes to Help You Finish the School Year ..."
-description: "Nelson Mandela; Louis Pasteur; Aristotle; Anthony J. D’Angelo; Benjamin Mays"
+title: "7 Inspirational Quotes to Help You Finish the School Year"
+description: "As the school year draws to a close, it can be so easy to lose sight of your goal, and in those times, you need inspirational quotes to help you finish…"
 url: "https://teen.allwomenstalk.com/inspirational-quotes-to-help-you-finish-the-school-year/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Inspirational Quotes to Help You Finish the School Year ...
+# 7 Inspirational Quotes to Help You Finish the School Year
 
 As the school year draws to a close, it can be so easy to lose sight of your goal, and in those times, you need inspirational quotes to help you finish the school year. You’re looking forward to summer, sunshine, and no homework, and school is not part of the equation. If you’re trying to make it through the school year, try to think of these quotes to help you finish the school year the next time you’re stuck in a rut. We all know that being in a rut while at school is no fun at all, but these quotes should absolutely help you! Remember, school is almost over, hang in there!
 
@@ -56,18 +56,18 @@ What quotes do you think of when you’re looking for inspiration in school? The
 
 ## Related Posts
 
-- [emerson quote](https://inspiration.allwomenstalk.com/quotes-from-ralph-waldo-emerson-that-will-change-the-way-you-think/)
-- [quotes from ellen degeneres](https://funny.allwomenstalk.com/hilarious-quotes-from-ellen-degeneres-about-life/)
 - [words for meditate](https://inspiration.allwomenstalk.com/single-inspirational-words-to-meditate-on/)
-- [famous thoreau quotes](https://inspiration.allwomenstalk.com/contemplative-quotes-from-henry-david-thoreau-that-are-thought-provoking/)
-- [happiness thought of the day](https://inspiration.allwomenstalk.com/quotes-about-happiness-that-will-drive-away-your-blues/)
-- [7 Inspirational People Who Will Change Your Outloo...](https://inspiration.allwomenstalk.com/inspirational-people-who-will-change-your-outlook/)
-- [everyone has flaws but](https://beauty.allwomenstalk.com/quotes-about-beauty-to-stick-to-your-mirror/)
+- [7 Inspirational People Who Will Change Your Outlook](https://inspiration.allwomenstalk.com/inspirational-people-who-will-change-your-outlook/)
 - [best quotes by confucius](https://inspiration.allwomenstalk.com/philosophical-quotes-from-confucius/)
-- [groucho marx quotes about life](https://funny.allwomenstalk.com/sharp-witted-quotes-from-groucho-marx/)
+- [famous thoreau quotes](https://inspiration.allwomenstalk.com/contemplative-quotes-from-henry-david-thoreau-that-are-thought-provoking/)
 - [insecure qoutes](https://teen.allwomenstalk.com/quotes-about-insecurity-for-teens/)
-- [9 Tips for an Extraordinary School Year ...](https://allwomenstalk.com/9-tips-for-an-extraordinary-school-year/)
-- [9 Ways to Have a Better School Year ...](https://lifestyle.allwomenstalk.com/ways-to-have-a-better-school-year/)
+- [happiness thought of the day](https://inspiration.allwomenstalk.com/quotes-about-happiness-that-will-drive-away-your-blues/)
+- [everyone has flaws but](https://beauty.allwomenstalk.com/quotes-about-beauty-to-stick-to-your-mirror/)
+- [quotes from ellen degeneres](https://funny.allwomenstalk.com/hilarious-quotes-from-ellen-degeneres-about-life/)
+- [groucho marx quotes about life](https://funny.allwomenstalk.com/sharp-witted-quotes-from-groucho-marx/)
+- [emerson quote](https://inspiration.allwomenstalk.com/quotes-from-ralph-waldo-emerson-that-will-change-the-way-you-think/)
+- [9 Tips for an Extraordinary School Year](https://allwomenstalk.com/9-tips-for-an-extraordinary-school-year/)
+- [9 Ways to Have a Better School Year](https://lifestyle.allwomenstalk.com/ways-to-have-a-better-school-year/)
 
 ## Site Information
 

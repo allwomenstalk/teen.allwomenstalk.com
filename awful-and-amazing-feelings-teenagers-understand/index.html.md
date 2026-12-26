@@ -1,12 +1,12 @@
 ---
-title: "7 Awful and Amazing Feelings Teenagers Understand ..."
-description: "Ignored Texts- Awful; Blissful Laziness-Amazing; Holding-your-breath Anticipation-Awful; Pure, Unadulterated Excitement- Amazing"
+title: "7 Awful and Amazing Feelings Teenagers Understand"
+description: "Teenage feelings are pretty unique."
 url: "https://teen.allwomenstalk.com/awful-and-amazing-feelings-teenagers-understand/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Awful and Amazing Feelings Teenagers Understand ...
+# 7 Awful and Amazing Feelings Teenagers Understand
 
 Teenage feelings are pretty unique. As much as we don’t like to admit it, teenagers are kind of their own sub-species, and we often have more similarities than we have differences. Teenage feelings are some of those things we all share. They range from awful from amazing, but you always know that at least you’re not alone!
 
@@ -42,18 +42,18 @@ The teenage years are pretty unique, but luckily teens can relate to one another
 
 ## Related Posts
 
-- [7 Important Things to Remember when You Feel Lost ...](https://inspiration.allwomenstalk.com/important-things-to-remember-when-you-feel-lost/)
-- [7 Things to Remember if You're an Introvert ...](https://lifestyle.allwomenstalk.com/things-to-remember-if-youre-an-introvert/)
-- [7 Definitions of Happiness That Will Make You Smil...](https://inspiration.allwomenstalk.com/definitions-of-happiness-that-will-make-you-smile/)
-- [7 Things Only People with Anxiety Understand ...](https://mindfulness.allwomenstalk.com/things-only-people-with-anxiety-understand/)
 - [highly sensitive person benefits](https://inspiration.allwomenstalk.com/benefits-of-being-a-sensitive-person/)
-- [7 Things That May Cause Teenage Depression ...](https://mindfulness.allwomenstalk.com/things-that-may-cause-teenage-depression/)
-- [7 Popular Myths about Therapy That Aren't Actually...](https://health.allwomenstalk.com/popular-myths-about-therapy-that-arent-actually-true/)
+- [7 Important Things to Remember when You Feel Lost](https://inspiration.allwomenstalk.com/important-things-to-remember-when-you-feel-lost/)
+- [paris color riche stylo smoky bottomless java](https://lifestyle.allwomenstalk.com/colors-and-what-they-say-about-you/)
+- [7 Things to Remember if You're an Introvert](https://lifestyle.allwomenstalk.com/things-to-remember-if-youre-an-introvert/)
+- [7 Popular Myths about Therapy That Aren't Actually True](https://health.allwomenstalk.com/popular-myths-about-therapy-that-arent-actually-true/)
+- [7 Definitions of Happiness That Will Make You Smile](https://inspiration.allwomenstalk.com/definitions-of-happiness-that-will-make-you-smile/)
 - [what is katherine johnson's iq](https://inspiration.allwomenstalk.com/valuable-lessons-life-teaches-us-along-the-way/)
 - [jimmy fallon downton abbey](https://movies.allwomenstalk.com/life-lessons-from-downton-abbey/)
-- [paris color riche stylo smoky bottomless java](https://lifestyle.allwomenstalk.com/colors-and-what-they-say-about-you/)
-- [7 Times I Feel I'm a Bad Parent ...](https://parenting.allwomenstalk.com/7-times-i-feel-im-a-bad-parent/)
-- [7 Books That Will Make You Cry ...](https://allwomenstalk.com/7-books-that-will-make-you-cry/)
+- [7 Things That May Cause Teenage Depression](https://mindfulness.allwomenstalk.com/things-that-may-cause-teenage-depression/)
+- [7 Things Only People with Anxiety Understand](https://mindfulness.allwomenstalk.com/things-only-people-with-anxiety-understand/)
+- [7 Times I Feel I'm a Bad Parent](https://parenting.allwomenstalk.com/7-times-i-feel-im-a-bad-parent/)
+- [7 Books That Will Make You Cry](https://allwomenstalk.com/7-books-that-will-make-you-cry/)
 
 ## Site Information
 

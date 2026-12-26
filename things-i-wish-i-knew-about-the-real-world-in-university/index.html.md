@@ -1,12 +1,12 @@
 ---
-title: "9 Things I Wish I Knew about the Real World in University ..."
-description: "You Need to Discipline Yourself; Use Your Independence Wisely; Take Care of Your Body; Protect Your Source of Income; Your Circle of Friends Will Decrease"
+title: "9 Things I Wish I Knew about the Real World in University"
+description: "There are several things I wish I knew about the real world while I was still in school."
 url: "https://teen.allwomenstalk.com/things-i-wish-i-knew-about-the-real-world-in-university/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2023-10-07"
 ---
 
-# 9 Things I Wish I Knew about the Real World in University ...
+# 9 Things I Wish I Knew about the Real World in University
 
 There are several things I wish I knew about the real world while I was still in school. In fact, while university is fantastic for teaching theory and even getting you real, hands on experience, there are life lessons that I wish someone had told us about! When you’re in school, it’s a lovely cushion for you to grow and flourish in. When you graduate, the workforce and life expect you to know the ins and outs of how life works. It takes time to learn, but I’m going to try to dispense some valuable information from my own experiences! So here are 9 things I wish I knew about the real world in university.
 
@@ -50,18 +50,18 @@ There are tons more lessons I’ve learned since leaving university, and learnin
 
 ## Related Posts
 
-- [teachers essay writing](https://teen.allwomenstalk.com/ways-to-write-an-essay-your-english-teacher-will-love-reading/)
-- [how to stand out in your college application](https://teen.allwomenstalk.com/ways-to-make-your-college-application-stand-out/)
-- [should i go away for college](https://teen.allwomenstalk.com/reasons-to-move-away-for-college/)
-- [things to look forward to in college](https://teen.allwomenstalk.com/thrilling-things-to-look-forward-to-in-college/)
+- [how to pledge a sorority](https://teen.allwomenstalk.com/things-i-wish-i-knew-when-i-was-pledging-a-sorority/)
 - [best way to organize school work](https://teen.allwomenstalk.com/ways-to-organize-college-work/)
 - [safety tips for teenage girl](https://teen.allwomenstalk.com/tips-for-staying-safe-in-high-school/)
-- [when was pi phi founded](https://teen.allwomenstalk.com/national-sororities-to-consider-rushing/)
+- [things to look forward to in college](https://teen.allwomenstalk.com/thrilling-things-to-look-forward-to-in-college/)
 - [how to ace this class](https://teen.allwomenstalk.com/ways-to-ace-a-difficult-class/)
+- [when was pi phi founded](https://teen.allwomenstalk.com/national-sororities-to-consider-rushing/)
+- [how to stand out in your college application](https://teen.allwomenstalk.com/ways-to-make-your-college-application-stand-out/)
+- [teachers essay writing](https://teen.allwomenstalk.com/ways-to-write-an-essay-your-english-teacher-will-love-reading/)
+- [should i go away for college](https://teen.allwomenstalk.com/reasons-to-move-away-for-college/)
 - [2nd semester in college](https://lifestyle.allwomenstalk.com/of-the-worst-things-about-being-a-2nd-semester-senior-in-college/)
-- [how to pledge a sorority](https://teen.allwomenstalk.com/things-i-wish-i-knew-when-i-was-pledging-a-sorority/)
-- [7 Things You Should Not Take for Granted ...](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
-- [8 Things I Would Change about the World ...](https://allwomenstalk.com/8-things-i-would-change-about-the-world/)
+- [7 Things You Should Not Take for Granted](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
+- [8 Things I Would Change about the World](https://allwomenstalk.com/8-things-i-would-change-about-the-world/)
 
 ## Site Information
 

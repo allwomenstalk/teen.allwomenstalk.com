@@ -1,12 +1,12 @@
 ---
-title: "Attention Teens: Never Skip Another Meal ..."
-description: "Stay Energized; Keep Growing; Improve Your Mood; Keep You Focused; Start Good Habits"
+title: "Attention Teens: Never Skip Another Meal"
+description: "There are countless reasons not to skip meals at any age, but especially as teenagers!"
 url: "https://teen.allwomenstalk.com/reasons-teens-shouldnt-skip-meals/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2014-10-04"
 ---
 
-# Attention Teens: Never Skip Another Meal ...
+# Attention Teens: Never Skip Another Meal
 
 There are countless reasons not to skip meals at any age, but especially as teenagers! Many teens are unfamiliar with the complicated world of dieting so, in order to lose weight, they skip meals. But there are so many reasons not to skip meals that it should be the last action to cross your mind when you want to reshape your figure!
 
@@ -42,18 +42,18 @@ Overall, skipping meals is bad news. For teens especially, eating all three meal
 
 ## Related Posts
 
-- [slim sandwich](https://food.allwomenstalk.com/easy-tweaks-to-slim-your-sandwich/)
-- [how to eat a good breakfast](https://food.allwomenstalk.com/ways-to-make-sure-you-eat-breakfast-every-morning/)
-- [foraging trend](https://food.allwomenstalk.com/tips-for-the-foraging-food-trend/)
-- [low calorie party food](https://food.allwomenstalk.com/low-calorie-party-snacks-for-the-holidays/)
-- [i've been sad trying to get a grip](https://diet.allwomenstalk.com/ways-to-get-a-grip-on-emotional-eating/)
-- [how to eat well in college](https://diet.allwomenstalk.com/ways-to-ensure-you-eat-well-at-college/)
-- [the seven rules of gut health](https://health.allwomenstalk.com/rules-for-promoting-gut-health/)
-- [500 calorie meals fast food](https://food.allwomenstalk.com/ways-to-make-lower-calorie-versions-of-fast-food-treats/)
 - [best pizza delivery in siesta key](https://food.allwomenstalk.com/make-ahead-meals-for-weight-loss/)
+- [how to eat well in college](https://diet.allwomenstalk.com/ways-to-ensure-you-eat-well-at-college/)
+- [foraging trend](https://food.allwomenstalk.com/tips-for-the-foraging-food-trend/)
+- [how to eat a good breakfast](https://food.allwomenstalk.com/ways-to-make-sure-you-eat-breakfast-every-morning/)
+- [the seven rules of gut health](https://health.allwomenstalk.com/rules-for-promoting-gut-health/)
+- [low calorie party food](https://food.allwomenstalk.com/low-calorie-party-snacks-for-the-holidays/)
+- [500 calorie meals fast food](https://food.allwomenstalk.com/ways-to-make-lower-calorie-versions-of-fast-food-treats/)
 - [too tired to cook](https://food.allwomenstalk.com/too-tired-to-cook-heres-how-to-eat-healthy-when-you-go-out/)
+- [i've been sad trying to get a grip](https://diet.allwomenstalk.com/ways-to-get-a-grip-on-emotional-eating/)
+- [slim sandwich](https://food.allwomenstalk.com/easy-tweaks-to-slim-your-sandwich/)
 - [Send Kids Back to School with a Healthy Diet](https://allwomenstalk.com/3-24/)
-- [7 Reasons You Must Eat Breakfast for Your Health ....](https://health.allwomenstalk.com/reasons-you-must-eat-breakfast-for-your-health/)
+- [7 Reasons You Must Eat Breakfast for Your Health](https://health.allwomenstalk.com/reasons-you-must-eat-breakfast-for-your-health/)
 
 ## Site Information
 

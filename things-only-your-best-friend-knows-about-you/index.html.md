@@ -1,12 +1,12 @@
 ---
-title: "7 Things Only Your Best Friend Knows about You ..."
-description: "Your Guilty Pleasure Tv Shows; That You Force Them to like Your Instagram Posts; How Much Time You Spend Composing Texts; The People You Secretly Hate"
+title: "7 Things Only Your Best Friend Knows about You"
+description: "There are so many things only your best friend knows. , your best friend knows it all."
 url: "https://teen.allwomenstalk.com/things-only-your-best-friend-knows-about-you/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things Only Your Best Friend Knows about You ...
+# 7 Things Only Your Best Friend Knows about You
 
 There are so many things only your best friend knows. Whether it be your guilty pleasures, hopes, and dreams, etc., your best friend knows it all. The beauty of having a friend like that is knowing that you're never alone. There's someone out there who embraces your weirdness because, let's be real, they're probably just as weird. Check out some of the things only your best friend knows!
 
@@ -42,18 +42,18 @@ Well, there you have it! These are just seven out many things only your best fri
 
 ## Related Posts
 
-- [7 Standards You Should Never Lower for a Happy Lif...](https://love.allwomenstalk.com/standards-you-should-never-lower-for-a-happy-life/)
-- [7 Everyday Things That Are Actually Contagious ...](https://lifestyle.allwomenstalk.com/everyday-things-that-are-actually-contagious/)
-- [7 Things That Will Cheer You up when You Don't Fee...](https://inspiration.allwomenstalk.com/things-that-will-cheer-you-up-when-you-dont-feel-loved/)
-- [7 Bitter Life Truths You Need to Hear ...](https://inspiration.allwomenstalk.com/bitter-life-truths-you-need-to-hear/)
+- [7 Things You'll Learn about Yourself when You Live by Yourself](https://lifestyle.allwomenstalk.com/things-youll-learn-about-yourself-when-you-live-by-yourself/)
+- [7 Bitter Life Truths You Need to Hear](https://inspiration.allwomenstalk.com/bitter-life-truths-you-need-to-hear/)
 - [why do i compare myself to his ex](https://inspiration.allwomenstalk.com/situations-when-you-may-be-tempted-to-compare-yourself-to-others/)
+- [7 Everyday Things That Are Actually Contagious](https://lifestyle.allwomenstalk.com/everyday-things-that-are-actually-contagious/)
+- [7 Standards You Should Never Lower for a Happy Life](https://love.allwomenstalk.com/standards-you-should-never-lower-for-a-happy-life/)
+- [9 Things You'll Learn about Life by the Time You're 19](https://teen.allwomenstalk.com/things-youll-learn-by-the-time-youre-19/)
+- [7 Extremely Useful Things You Can Learn from Therapists](https://inspiration.allwomenstalk.com/extremely-useful-things-you-can-learn-from-therapists/)
 - [things to learn as an adult](https://teen.allwomenstalk.com/surprising-things-you-learn-when-you-become-an-adult/)
-- [7 Things You'll Learn about Yourself when You Live...](https://lifestyle.allwomenstalk.com/things-youll-learn-about-yourself-when-you-live-by-yourself/)
+- [7 Things That Will Cheer You up when You Don't Feel Loved](https://inspiration.allwomenstalk.com/things-that-will-cheer-you-up-when-you-dont-feel-loved/)
 - [site:health.allwomenstalk.com](https://health.allwomenstalk.com/amazing-things-your-brain-does/)
-- [7 Extremely Useful Things You Can Learn from Thera...](https://inspiration.allwomenstalk.com/extremely-useful-things-you-can-learn-from-therapists/)
-- [9 Things You'll Learn about Life by the Time You'r...](https://teen.allwomenstalk.com/things-youll-learn-by-the-time-youre-19/)
-- [7 Relationship Tips for Your BFF'S ...](https://lifestyle.allwomenstalk.com/7-relationship-tips-for-your-bffs/)
-- [7 Ways to Be a Great Friend ...](https://allwomenstalk.com/7-ways-to-be-a-great-friend/)
+- [7 Relationship Tips for Your BFF'S](https://lifestyle.allwomenstalk.com/7-relationship-tips-for-your-bffs/)
+- [7 Ways to Be a Great Friend](https://allwomenstalk.com/7-ways-to-be-a-great-friend/)
 
 ## Site Information
 

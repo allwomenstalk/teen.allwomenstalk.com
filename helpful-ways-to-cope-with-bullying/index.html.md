@@ -1,12 +1,12 @@
 ---
-title: "7 Helpful Ways to Cope with Bullying ..."
-description: "Avoid the Bully; Don't Stay Silent; Laugh It off; Try to Ignore It; Take Self-defence Classes"
+title: "7 Helpful Ways to Cope with Bullying"
+description: "As someone who was badly bullied in school, I had to learn several ways to cope with bullying. It was never easy."
 url: "https://teen.allwomenstalk.com/helpful-ways-to-cope-with-bullying/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2014-03-26"
 ---
 
-# 7 Helpful Ways to Cope with Bullying ...
+# 7 Helpful Ways to Cope with Bullying
 
 As someone who was badly bullied in school, I had to learn several ways to cope with bullying. It was never easy. There were days when I would refuse to get out of bed because I couldn't face the torment. But I stayed as strong as I could and the following methods helped me get through. Here are 7 helpful ways to cope with bullying.
 
@@ -42,18 +42,18 @@ I'm not an expert. This advice is based on my experience. Every situation is dif
 
 ## Related Posts
 
-- [7 Ways to Say No Gracefully for Common Situations ...](https://inspiration.allwomenstalk.com/ways-to-say-no-gracefully-for-common-situations/)
-- [how to deal with narcissists](https://inspiration.allwomenstalk.com/ways-to-deal-with-narcissists-in-your-life/)
-- [11 US Organizations to Turn to if You're Suffering...](https://health.allwomenstalk.com/us-organizations-to-turn-to-if-youre-suffering-domestic-violence/)
+- [7 Useful Tips for Learning the Gentle Art of Saying No](https://inspiration.allwomenstalk.com/useful-tips-for-learning-the-gentle-art-of-saying-no/)
 - [little t road rage](https://travel.allwomenstalk.com/ways-to-control-your-road-rage/)
-- [7 Helpful Ways to Stop Caring about What Others Th...](https://inspiration.allwomenstalk.com/helpful-ways-to-stop-caring-about-what-others-think-of-you/)
-- [7 Ways to Get Your Voice Heard ...](https://inspiration.allwomenstalk.com/ways-to-get-your-voice-heard/)
+- [11 US Organizations to Turn to if You're Suffering Domestic Violence](https://health.allwomenstalk.com/us-organizations-to-turn-to-if-youre-suffering-domestic-violence/)
+- [7 Steps to Identifying a Negative Person](https://inspiration.allwomenstalk.com/steps-to-identifying-a-negative-person/)
+- [11 Interesting Ways to Identify a Negative Friendship](https://inspiration.allwomenstalk.com/interesting-ways-to-identify-a-negative-friendship/)
+- [how to deal with narcissists](https://inspiration.allwomenstalk.com/ways-to-deal-with-narcissists-in-your-life/)
+- [7 Ways to Get Your Voice Heard](https://inspiration.allwomenstalk.com/ways-to-get-your-voice-heard/)
 - [manage others](https://inspiration.allwomenstalk.com/ways-to-manage-others-and-get-the-very-best-from-them/)
-- [7 Steps to Identifying a Negative Person ...](https://inspiration.allwomenstalk.com/steps-to-identifying-a-negative-person/)
-- [7 Useful Tips for Learning the Gentle Art of Sayin...](https://inspiration.allwomenstalk.com/useful-tips-for-learning-the-gentle-art-of-saying-no/)
-- [11 Interesting Ways to Identify a Negative Friends...](https://inspiration.allwomenstalk.com/interesting-ways-to-identify-a-negative-friendship/)
-- [7 Warning Signs of School Bullying ...](https://parenting.allwomenstalk.com/7-warning-signs-of-school-bullying/)
-- [8 Ways to Help Your Child Deal with Bullies ...](https://parenting.allwomenstalk.com/ways-to-help-your-child-deal-with-bullies/)
+- [7 Helpful Ways to Stop Caring about What Others Think of You](https://inspiration.allwomenstalk.com/helpful-ways-to-stop-caring-about-what-others-think-of-you/)
+- [7 Ways to Say No Gracefully for Common Situations](https://inspiration.allwomenstalk.com/ways-to-say-no-gracefully-for-common-situations/)
+- [7 Warning Signs of School Bullying](https://parenting.allwomenstalk.com/7-warning-signs-of-school-bullying/)
+- [8 Ways to Help Your Child Deal with Bullies](https://parenting.allwomenstalk.com/ways-to-help-your-child-deal-with-bullies/)
 
 ## Site Information
 

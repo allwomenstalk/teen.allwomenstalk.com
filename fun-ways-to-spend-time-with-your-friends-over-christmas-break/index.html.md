@@ -1,12 +1,12 @@
 ---
-title: "7 Fun Ways to Spend Time with Your Friends over Christmas Break ..."
-description: "Ice-Skating; Holiday Movie Marathon; Take a Picture with Santa; Host a New Year’s Eve Party; Have a Snowman Contest"
+title: "7 Fun Ways to Spend Time with Your Friends over Christmas Break"
+description: "There are so many fun, unique ways to spend time with friends over your Christmas break that you may not have thought of just yet."
 url: "https://teen.allwomenstalk.com/fun-ways-to-spend-time-with-your-friends-over-christmas-break/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-12-17"
 ---
 
-# 7 Fun Ways to Spend Time with Your Friends over Christmas Break ...
+# 7 Fun Ways to Spend Time with Your Friends over Christmas Break
 
 There are so many fun, unique ways to spend time with friends over your Christmas break that you may not have thought of just yet. Whether you’re looking for fun activities outside, you want to have a relaxing night in, or you want to plan a party to hang out with your friends, there’s something on this list that you’ll love to do this Christmas break. If you’re looking for new ways to spend time with friends, this is the list for you!
 
@@ -42,18 +42,18 @@ What are your plans with your friends over Christmas break? Will you try any of 
 
 ## Related Posts
 
-- [house parties ideas](https://movies.allwomenstalk.com/unforgettable-house-party-ideas-for-oscar-night/)
-- [adult game cards](https://lifestyle.allwomenstalk.com/adult-only-card-and-board-games/)
-- [aunt niece date ideas](https://parenting.allwomenstalk.com/fun-activities-for-aunty-and-toddler/)
-- [things to do with mushrooms](https://food.allwomenstalk.com/new-and-exciting-things-to-do-with-mushrooms/)
-- [christmas fun game](https://lifestyle.allwomenstalk.com/fun-christmas-games-to-spice-up-your-party/)
-- [quick sketch](https://diy.allwomenstalk.com/drawing-websites-to-visit-when-youre-bored/)
-- [colmar new year eve](https://travel.allwomenstalk.com/new-years-eve-traditions-from-around-the-world/)
-- [fun teenage games](https://teen.allwomenstalk.com/fun-new-years-party-games-for-teens/)
 - [how to celebrate new years without alcohol](https://lifestyle.allwomenstalk.com/ways-to-celebrate-new-years-eve-without-drinking/)
+- [fun teenage games](https://teen.allwomenstalk.com/fun-new-years-party-games-for-teens/)
+- [colmar new year eve](https://travel.allwomenstalk.com/new-years-eve-traditions-from-around-the-world/)
+- [christmas fun game](https://lifestyle.allwomenstalk.com/fun-christmas-games-to-spice-up-your-party/)
+- [things to do with mushrooms](https://food.allwomenstalk.com/new-and-exciting-things-to-do-with-mushrooms/)
+- [aunt niece date ideas](https://parenting.allwomenstalk.com/fun-activities-for-aunty-and-toddler/)
+- [adult game cards](https://lifestyle.allwomenstalk.com/adult-only-card-and-board-games/)
+- [house parties ideas](https://movies.allwomenstalk.com/unforgettable-house-party-ideas-for-oscar-night/)
+- [quick sketch](https://diy.allwomenstalk.com/drawing-websites-to-visit-when-youre-bored/)
 - [best group game](https://lifestyle.allwomenstalk.com/house-party-games-for-a-wild-night-with-friends/)
-- [7 Fun Vacation Ideas ...](https://travel.allwomenstalk.com/fun-vacation-ideas/)
-- [7 Ideas to Keep Kids Occupied during Summer Break ...](https://parenting.allwomenstalk.com/7-ideas-to-keep-kids-occupied-during-summer-break/)
+- [7 Fun Vacation Ideas](https://travel.allwomenstalk.com/fun-vacation-ideas/)
+- [7 Ideas to Keep Kids Occupied during Summer Break](https://parenting.allwomenstalk.com/7-ideas-to-keep-kids-occupied-during-summer-break/)
 
 ## Site Information
 

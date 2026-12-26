@@ -1,12 +1,12 @@
 ---
-title: "Responses to the 'How's College' Question when You Hate College ..."
-description: "Parents; Family Friends; Best Friends; Other Friends"
+title: "Responses to the 'How's College' Question when You Hate College"
+description: "Want to know how to respond to the \"how's college\" question when you hate college ?"
 url: "https://teen.allwomenstalk.com/how-to-respond-to-the-hows-college-question-when-you-hate-college/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# Responses to the 'How's College' Question when You Hate College ...
+# Responses to the 'How's College' Question when You Hate College
 
 Want to know **how to respond to the "how's college" question when you hate college**? In an ideal world, the years that you spend in college, your first real years of independent freedom, are some of the best years of your life, but as many TV shows and movies will tell you, this isn’t always the case! Not everybody has a great experience at college, but that doesn’t stop family and friends asking them how it is going at every social even and visit home! Having to face that question over and over again when all you want to do is scream that you hate it can be tough, but here's **how to respond to the "how's college" question when you hate college**.
 
@@ -29,17 +29,17 @@ When you are home for a break and run into all of those more distant friends fro
 ## Related Posts
 
 - [preparing for university](https://teen.allwomenstalk.com/how-to-prepare-yourself-for-university/)
-- [things to consider when buying a laptop for colleg...](https://lifestyle.allwomenstalk.com/key-considerations-when-buying-a-student-laptop/)
-- [things to look for in college](https://teen.allwomenstalk.com/awesome-things-to-look-forward-to-in-college/)
-- [best way to pass exams](https://lifestyle.allwomenstalk.com/the-ultimate-guide-to-passing-exams/)
-- [steps in making time plan](https://lifestyle.allwomenstalk.com/a-three-step-plan-for-student-time-management/)
-- [bene dorm](https://lifestyle.allwomenstalk.com/benefits-of-living-in-a-dorm-at-college/)
-- [article about student life](https://lifestyle.allwomenstalk.com/powerful-tips-for-living-a-simple-student-life/)
 - [how to stay organized during the school year](https://teen.allwomenstalk.com/pro-tips-to-stay-organized-during-the-school-year/)
 - [poses for 5 friends](https://teen.allwomenstalk.com/how-to-make-college-the-best-years-of-your-life/)
+- [things to consider when buying a laptop for college](https://lifestyle.allwomenstalk.com/key-considerations-when-buying-a-student-laptop/)
+- [things to look for in college](https://teen.allwomenstalk.com/awesome-things-to-look-forward-to-in-college/)
+- [bene dorm](https://lifestyle.allwomenstalk.com/benefits-of-living-in-a-dorm-at-college/)
+- [steps in making time plan](https://lifestyle.allwomenstalk.com/a-three-step-plan-for-student-time-management/)
+- [article about student life](https://lifestyle.allwomenstalk.com/powerful-tips-for-living-a-simple-student-life/)
 - [timed essay](https://lifestyle.allwomenstalk.com/writing-college-essays-is-a-phenomenal-waste-of-your-time/)
-- [7 Reasons I Love College as an Adult ...](https://allwomenstalk.com/7-reasons-i-love-college-as-an-adult/)
-- [7 Reasons Some do Not Go to College ...](https://allwomenstalk.com/7-reasons-some-do-not-go-to-college/)
+- [best way to pass exams](https://lifestyle.allwomenstalk.com/the-ultimate-guide-to-passing-exams/)
+- [7 Reasons I Love College as an Adult](https://allwomenstalk.com/7-reasons-i-love-college-as-an-adult/)
+- [7 Reasons Some do Not Go to College](https://allwomenstalk.com/7-reasons-some-do-not-go-to-college/)
 
 ## Site Information
 

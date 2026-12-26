@@ -1,12 +1,12 @@
 ---
-title: "Revision Hacks to Get You through Exams ..."
-description: "Flash Cards; Re-Write Your Notes; Mnemonics; Mind Maps"
+title: "Revision Hacks to Get You through Exams"
+description: "Exams are a bitch and that means you need some revision hacks to help you out!"
 url: "https://teen.allwomenstalk.com/revision-hacks/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# Revision Hacks to Get You through Exams ...
+# Revision Hacks to Get You through Exams
 
 Exams are a bitch and that means you need some **revision hacks** to help you out! No matter what subjects you study and no matter how well you do in your class and coursework, if you can’t get through the exam, your final grades are going to suffer! Some people find exam prep super easy, whilst others tend to struggle, and I don’t think that this is fair, especially if you have been doing so well for the semester! Let me help you out and guide you towards better exam success. Here are some great **revision hacks** for how to get through your exams!
 
@@ -29,17 +29,17 @@ Try drawing out a bunch of different mind maps relating to your exam subjects. N
 ## Related Posts
 
 - [how to deal with college rejection](https://teen.allwomenstalk.com/essential-tips-for-how-to-deal-with-college-rejection/)
-- [preparing for university](https://teen.allwomenstalk.com/how-to-prepare-yourself-for-university/)
-- [things to consider when buying a laptop for colleg...](https://lifestyle.allwomenstalk.com/key-considerations-when-buying-a-student-laptop/)
-- [bene dorm](https://lifestyle.allwomenstalk.com/benefits-of-living-in-a-dorm-at-college/)
-- [how to stay organized during the school year](https://teen.allwomenstalk.com/pro-tips-to-stay-organized-during-the-school-year/)
-- [article about student life](https://lifestyle.allwomenstalk.com/powerful-tips-for-living-a-simple-student-life/)
-- [poses for 5 friends](https://teen.allwomenstalk.com/how-to-make-college-the-best-years-of-your-life/)
-- [things to look for in college](https://teen.allwomenstalk.com/awesome-things-to-look-forward-to-in-college/)
-- [steps in making time plan](https://lifestyle.allwomenstalk.com/a-three-step-plan-for-student-time-management/)
 - [how to respond to how's it going](https://teen.allwomenstalk.com/how-to-respond-to-the-hows-college-question-when-you-hate-college/)
-- [10 Top Tips on Getting Ready for Exams ...](https://allwomenstalk.com/10-top-tips-on-getting-ready-for-exams/)
-- [7 Tips for Passing All Your Classes This Semester ...](https://inspiration.allwomenstalk.com/tips-for-passing-all-your-classes-this-semester/)
+- [preparing for university](https://teen.allwomenstalk.com/how-to-prepare-yourself-for-university/)
+- [how to stay organized during the school year](https://teen.allwomenstalk.com/pro-tips-to-stay-organized-during-the-school-year/)
+- [poses for 5 friends](https://teen.allwomenstalk.com/how-to-make-college-the-best-years-of-your-life/)
+- [things to consider when buying a laptop for college](https://lifestyle.allwomenstalk.com/key-considerations-when-buying-a-student-laptop/)
+- [things to look for in college](https://teen.allwomenstalk.com/awesome-things-to-look-forward-to-in-college/)
+- [bene dorm](https://lifestyle.allwomenstalk.com/benefits-of-living-in-a-dorm-at-college/)
+- [steps in making time plan](https://lifestyle.allwomenstalk.com/a-three-step-plan-for-student-time-management/)
+- [article about student life](https://lifestyle.allwomenstalk.com/powerful-tips-for-living-a-simple-student-life/)
+- [10 Top Tips on Getting Ready for Exams](https://allwomenstalk.com/10-top-tips-on-getting-ready-for-exams/)
+- [7 Tips for Passing All Your Classes This Semester](https://inspiration.allwomenstalk.com/tips-for-passing-all-your-classes-this-semester/)
 
 ## Site Information
 

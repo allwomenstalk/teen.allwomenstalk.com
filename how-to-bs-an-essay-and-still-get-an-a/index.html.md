@@ -1,12 +1,12 @@
 ---
-title: "How to BS an Essay and Still Pass with an a on the Assignment ..."
-description: "Check Spark Notes; Read an Expert's Opinion; Treat It like You're Taking a Test; Don't Be Too Repetitive; Use the Correct Formatting and Grammar"
+title: "How to BS an Essay and Still Pass with an a on the Assignment"
+description: "If you're a full-time student and a part-time worker who's trying to balance a social life, then it's difficult to find the time to work on all of your…"
 url: "https://teen.allwomenstalk.com/how-to-bs-an-essay-and-still-get-an-a/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2022-07-30"
 ---
 
-# How to BS an Essay and Still Pass with an a on the Assignment ...
+# How to BS an Essay and Still Pass with an a on the Assignment
 
 If you're a full-time student and a part-time worker who's trying to balance a social life, then it's difficult to find the time to work on all of your assignments. Even though it's a horrible idea to wait until the last second to write an essay, sometimes it ends up happening. If you're stuck in a sticky situation where you have to get your work done in a jiffy, here are a few ways to BS an essay and still get an A:
 
@@ -42,18 +42,18 @@ You should always put in as much effort as you can on all of your assignments. O
 
 ## Related Posts
 
-- [travel tips for students](https://travel.allwomenstalk.com/you-have-to-see-these-top-travel-tips-for-college-students/)
-- [that'll be 8 dollars gif](https://lifestyle.allwomenstalk.com/bad-habits-thatll-make-college-life-miserable/)
+- [select the correct answer. identify the place shown in the picture. a. machu picchu b. copán c. teotihuacán d. la sagrada familia](https://apps.allwomenstalk.com/apps-thatll-make-college-a-total-breeze/)
 - [how to make the week go by fast](https://teen.allwomenstalk.com/how-to-make-the-school-week-go-by-faster/)
-- [why are college students broke](https://money.allwomenstalk.com/every-broke-college-student-needs-to-hear-this-news/)
-- [college peer pressure](https://teen.allwomenstalk.com/how-to-resist-peer-pressure-in-college/)
-- [select the correct answer. identify the place show...](https://apps.allwomenstalk.com/apps-thatll-make-college-a-total-breeze/)
 - [what to follow on twitter](https://apps.allwomenstalk.com/most-fun-and-useful-twitter-accounts-for-students-to-follow/)
 - [partying in college](https://lifestyle.allwomenstalk.com/alternatives-to-partying-in-college/)
+- [why are college students broke](https://money.allwomenstalk.com/every-broke-college-student-needs-to-hear-this-news/)
 - [stress short story](https://lifestyle.allwomenstalk.com/shorty-story-school-stress/)
 - [last minute tweaks](https://teen.allwomenstalk.com/last-minute-tweaks-to-make-to-your-college-application/)
-- [7 Secrets for Acing Your Next Exam ...](https://lifestyle.allwomenstalk.com/secrets-for-acing-your-next-exam/)
-- [7 Tips on Writing an Essay ...](https://lifestyle.allwomenstalk.com/tips-on-writing-an-essay/)
+- [that'll be 8 dollars gif](https://lifestyle.allwomenstalk.com/bad-habits-thatll-make-college-life-miserable/)
+- [travel tips for students](https://travel.allwomenstalk.com/you-have-to-see-these-top-travel-tips-for-college-students/)
+- [college peer pressure](https://teen.allwomenstalk.com/how-to-resist-peer-pressure-in-college/)
+- [7 Secrets for Acing Your Next Exam](https://lifestyle.allwomenstalk.com/secrets-for-acing-your-next-exam/)
+- [7 Tips on Writing an Essay](https://lifestyle.allwomenstalk.com/tips-on-writing-an-essay/)
 
 ## Site Information
 

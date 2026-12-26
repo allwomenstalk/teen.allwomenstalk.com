@@ -1,12 +1,12 @@
 ---
-title: "Consider These Things when Choosing Your Major ..."
-description: "How Will You Be Able to Use Your Degree?; How Long do You Want to Go to School?; What Are Your Motivations?; What Sort of Life do You Want?"
+title: "Consider These Things when Choosing Your Major"
+description: "There's a lot to think of when choosing a major. When I was in college, I thought I wanted to be a lawyer."
 url: "https://teen.allwomenstalk.com/things-to-think-of-when-choosing-a-major/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2023-02-27"
 ---
 
-# Consider These Things when Choosing Your Major ...
+# Consider These Things when Choosing Your Major
 
 There's a lot to think of when choosing a major. When I was in college, I thought I wanted to be a lawyer. I talked to my advisor. She said that we all think we're going to use our law degrees to change the world and better humanity, but the truth was that once we graduate and those student loans come due, we're going to take the first job we can find that pays the bills, and we will end up killing ourselves in an office 80 hours a week with no time for a life. Bettering humanity would have to wait. Yes, this is harsh, but that's the sort of thing you need to think of when choosing a major. If you're heading to college soon, these are some **things to consider when choosing your major**. .
 
@@ -42,18 +42,18 @@ Hopefully I've managed to make choosing a major a little less daunting. Overall,
 
 ## Related Posts
 
-- [7 Things That All College Students do to Avoid ...](https://teen.allwomenstalk.com/things-that-all-college-students-do-to-avoid/)
-- [9 Things to do before You Graduate College ...](https://teen.allwomenstalk.com/things-to-do-before-you-graduate-college/)
-- [College Essentials You Absolutely Need to Pack Fir...](https://teen.allwomenstalk.com/college-essentials-you-shouldnt-forget-to-pack/)
-- [7 Tips for Choosing Your College Major ...](https://teen.allwomenstalk.com/tips-for-choosing-your-college-major/)
-- [Things You Need to do before Heading off to Colleg...](https://teen.allwomenstalk.com/things-to-do-before-heading-off-to-college/)
-- [7 Very Helpful Tips on How to Accomplish a School ...](https://teen.allwomenstalk.com/very-helpful-tips-on-how-to-accomplish-a-school-goal/)
-- [7 Famous Speeches Delivered on College Campuses .....](https://inspiration.allwomenstalk.com/famous-speeches-delivered-on-college-campuses/)
-- [7 Ways to Get Your College Work Done ...](https://teen.allwomenstalk.com/ways-to-get-your-college-work-done/)
-- [9 Tips for Transfer Students ...](https://teen.allwomenstalk.com/tips-for-transfer-students/)
-- [7 Awesome Reasons to Take Notes on Your Tablet in ...](https://teen.allwomenstalk.com/awesome-reasons-to-take-notes-on-your-tablet-in-class/)
-- [10 Ways to Choose a College ...](https://allwomenstalk.com/10-ways-to-choose-a-college/)
-- [7 Things to Consider before Picking a College …](https://allwomenstalk.com/things-to-consider-before-picking-a-college/)
+- [7 Things That All College Students do to Avoid](https://teen.allwomenstalk.com/things-that-all-college-students-do-to-avoid/)
+- [College Essentials You Absolutely Need to Pack First](https://teen.allwomenstalk.com/college-essentials-you-shouldnt-forget-to-pack/)
+- [9 Tips for Transfer Students](https://teen.allwomenstalk.com/tips-for-transfer-students/)
+- [Things You Need to do before Heading off to College](https://teen.allwomenstalk.com/things-to-do-before-heading-off-to-college/)
+- [7 Tips for Choosing Your College Major](https://teen.allwomenstalk.com/tips-for-choosing-your-college-major/)
+- [7 Ways to Get Your College Work Done](https://teen.allwomenstalk.com/ways-to-get-your-college-work-done/)
+- [7 Very Helpful Tips on How to Accomplish a School Goal](https://teen.allwomenstalk.com/very-helpful-tips-on-how-to-accomplish-a-school-goal/)
+- [9 Things to do before You Graduate College](https://teen.allwomenstalk.com/things-to-do-before-you-graduate-college/)
+- [7 Famous Speeches Delivered on College Campuses](https://inspiration.allwomenstalk.com/famous-speeches-delivered-on-college-campuses/)
+- [7 Awesome Reasons to Take Notes on Your Tablet in Class](https://teen.allwomenstalk.com/awesome-reasons-to-take-notes-on-your-tablet-in-class/)
+- [10 Ways to Choose a College](https://allwomenstalk.com/10-ways-to-choose-a-college/)
+- [7 Things to Consider before Picking a College](https://allwomenstalk.com/things-to-consider-before-picking-a-college/)
 
 ## Site Information
 

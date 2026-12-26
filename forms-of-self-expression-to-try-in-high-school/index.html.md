@@ -1,9 +1,9 @@
 ---
 title: "7 Creative Forms of Self-Expression to Try in High School"
-description: "Fashion; Visual Art; Music; Sculpting; Poetry"
+description: "One of the best things about being young is getting the chance to experiment with different forms of self-expression."
 url: "https://teen.allwomenstalk.com/forms-of-self-expression-to-try-in-high-school/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2026-06-06"
 ---
 
 # 7 Creative Forms of Self\-Expression to Try in High School
@@ -56,17 +56,17 @@ Self-expression is a huge part of living in this world. If we couldn’t use spe
 ## Related Posts
 
 - [as a student what decision do you regret the most](https://teen.allwomenstalk.com/high-school-regrets-to-avoid/)
-- [common problems in school](https://parenting.allwomenstalk.com/common-school-problems-that-you-can-immediately-address/)
 - [how to further your education](https://inspiration.allwomenstalk.com/inexpensive-ways-to-continue-your-education-outside-of-school/)
-- [why is going to college so scary](https://teen.allwomenstalk.com/reasons-why-entering-college-is-scary/)
+- [what do senior dues cover](https://teen.allwomenstalk.com/things-you-need-to-save-up-for-your-senior-year-of-high-school/)
 - [what do you get after graduating college](https://inspiration.allwomenstalk.com/big-decisions-to-make-after-graduating-college/)
 - [cool high school](https://teen.allwomenstalk.com/reasons-why-you-should-be-yourself-at-school/)
-- [what do senior dues cover](https://teen.allwomenstalk.com/things-you-need-to-save-up-for-your-senior-year-of-high-school/)
-- [on campus jobs examples](https://teen.allwomenstalk.com/best-on-campus-jobs-for-college-students/)
 - [goals for after high school](https://teen.allwomenstalk.com/important-goals-for-your-senior-yea/)
+- [common problems in school](https://parenting.allwomenstalk.com/common-school-problems-that-you-can-immediately-address/)
+- [why is going to college so scary](https://teen.allwomenstalk.com/reasons-why-entering-college-is-scary/)
 - [how can i be more independent](https://teen.allwomenstalk.com/tips-for-becoming-a-more-independent-teenager/)
-- [7 Ways to Show Your Creativity ...](https://allwomenstalk.com/7-ways-to-show-your-creativity/)
-- [7 Ways to Get Better Grades ...](https://allwomenstalk.com/7-ways-to-get-better-grades/)
+- [on campus jobs examples](https://teen.allwomenstalk.com/best-on-campus-jobs-for-college-students/)
+- [7 Ways to Show Your Creativity](https://allwomenstalk.com/7-ways-to-show-your-creativity/)
+- [7 Ways to Get Better Grades](https://allwomenstalk.com/7-ways-to-get-better-grades/)
 
 ## Site Information
 

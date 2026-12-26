@@ -1,12 +1,12 @@
 ---
-title: "7 Common Health Problems in Teens to Be Aware of ..."
-description: "Eating Disorders; Early Pregnancy; Depression; STDs; Drinking"
+title: "7 Common Health Problems in Teens to Be Aware of"
+description: "Whether you’re a teen, the parent of a teen, or the sibling of a teen, there are some health problems in teens you might want to be aware of."
 url: "https://teen.allwomenstalk.com/common-health-problems-in-teens-to-be-aware-of/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2014-01-05"
 ---
 
-# 7 Common Health Problems in Teens to Be Aware of ...
+# 7 Common Health Problems in Teens to Be Aware of
 
 Whether you’re a teen, the parent of a teen, or the sibling of a teen, there are some health problems in teens you might want to be aware of. Many times, we just assume being young means we’re guaranteed automatic health, but that isn’t the case. Teens come with just as many health risks and health issues as younger children, or people in their 20s, 30s, 40s, etc. If you’re a teen, it’s also critical to take care of your health now to prevent health risks and issues later in life as a result from not caring for yourself properly. Be sure you stay aware of these health problems in teens so you know what to spot if you, or a teen you know, start seeing signs.
 
@@ -42,18 +42,18 @@ If you’re a teen, or a parent of a teen, be sure you’re always aware that th
 
 ## Related Posts
 
-- [7 Bodily Signs of Malnutrition to Be Aware of ...](https://health.allwomenstalk.com/bodily-signs-of-malnutrition-to-be-aware-of/)
-- [7 Common Overuse Injuries That Athletes Get ...](https://fitness.allwomenstalk.com/common-overuse-injuries-that-athletes-get/)
-- [7 Misconceptions about Self-Harm That You Should K...](https://health.allwomenstalk.com/misconceptions-about-self-harm-that-you-should-know-of/)
-- [9 Worst Health Schemes Not to Fall for This Year ....](https://health.allwomenstalk.com/worst-health-schemes-not-to-fall-for-this-year/)
+- [7 Ways Cancer Affects More than the Patient](https://health.allwomenstalk.com/ways-cancer-affects-more-than-the-patient/)
+- [7 Facts about Fibromyalgia That You Should Know](https://health.allwomenstalk.com/facts-about-fibromyalgia-that-you-should-know/)
 - [chronic silent migraine symptoms](https://health.allwomenstalk.com/things-to-know-about-silent-migraines/)
-- [7 Facts about Fibromyalgia That You Should Know .....](https://health.allwomenstalk.com/facts-about-fibromyalgia-that-you-should-know/)
-- [7 Ways Cancer Affects More than the Patient ...](https://health.allwomenstalk.com/ways-cancer-affects-more-than-the-patient/)
-- [7 Things to Look for when Choosing Supplements ...](https://health.allwomenstalk.com/things-to-look-for-when-choosing-supplements/)
-- [9 Common Health Issues Many Women Face Today ...](https://vityle.com/common-health-issues-many-women-face-today/)
-- [7 Scary Women's Health Issues You Should Be Aware ...](https://health.allwomenstalk.com/scary-womens-health-issues-you-must-be-aware-of/)
-- [7 Tips to Encourage Healthy Living in Your Kids .....](https://health.allwomenstalk.com/7-tips-to-encourage-healthy-living-in-your-kids/)
-- [7 Shortcuts to Better Health ...](https://health.allwomenstalk.com/7-shortcuts-to-better-health/)
+- [7 Scary Women's Health Issues You Should Be Aware of](https://health.allwomenstalk.com/scary-womens-health-issues-you-must-be-aware-of/)
+- [7 Bodily Signs of Malnutrition to Be Aware of](https://health.allwomenstalk.com/bodily-signs-of-malnutrition-to-be-aware-of/)
+- [9 Common Health Issues Many Women Face Today](https://vityle.com/common-health-issues-many-women-face-today/)
+- [7 Things to Look for when Choosing Supplements](https://health.allwomenstalk.com/things-to-look-for-when-choosing-supplements/)
+- [7 Common Overuse Injuries That Athletes Get](https://fitness.allwomenstalk.com/common-overuse-injuries-that-athletes-get/)
+- [9 Worst Health Schemes Not to Fall for This Year](https://health.allwomenstalk.com/worst-health-schemes-not-to-fall-for-this-year/)
+- [7 Misconceptions about Self-Harm That You Should Know of](https://health.allwomenstalk.com/misconceptions-about-self-harm-that-you-should-know-of/)
+- [7 Tips to Encourage Healthy Living in Your Kids](https://health.allwomenstalk.com/7-tips-to-encourage-healthy-living-in-your-kids/)
+- [7 Shortcuts to Better Health](https://health.allwomenstalk.com/7-shortcuts-to-better-health/)
 
 ## Site Information
 

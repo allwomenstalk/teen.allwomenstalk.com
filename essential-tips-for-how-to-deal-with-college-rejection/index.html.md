@@ -1,12 +1,12 @@
 ---
-title: "Essential Tips for How to Deal with College Rejection ..."
-description: "Give Yourself Time; Embrace Other Schools; Gap Year and Reapply; Consider Transferring; Challenge the Rejection"
+title: "Essential Tips for How to Deal with College Rejection"
+description: "It’s not easy thinking that it will happen to you but that’s exactly why you need to be armed with tips for how to deal with college rejection ."
 url: "https://teen.allwomenstalk.com/essential-tips-for-how-to-deal-with-college-rejection/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-04-24"
 ---
 
-# Essential Tips for How to Deal with College Rejection ...
+# Essential Tips for How to Deal with College Rejection
 
 It’s not easy thinking that it will happen to you but that’s exactly why you need to be armed with tips for **how to deal with college rejection**. When you are going through the process of applying to a selection of colleges, you need to be a really positive frame of mind, and because of this, you don’t tend to do much thinking about what will happen if the worst case scenario occurs and you don’t get accepted by your favourite, or even worse than that, by any of your choices at all. It is only natural that you will have your heart set on perhaps one or two colleges, but sadly, enthusiasm and desire aren’t the only factors that are taken in to consideration when places are offered, so even though you might not want to entertain the thought, there is a slim possibility that you won’t get in. In times like this, it is important to be equipped with lots of coping mechanisms. Here are some essential tips for **how to deal with college rejection**.
 
@@ -32,18 +32,18 @@ If you feel like you really were the perfect fit and had all of the required tes
 
 ## Related Posts
 
-- [things to look for in college](https://teen.allwomenstalk.com/awesome-things-to-look-forward-to-in-college/)
-- [bene dorm](https://lifestyle.allwomenstalk.com/benefits-of-living-in-a-dorm-at-college/)
-- [things to consider when buying a laptop for colleg...](https://lifestyle.allwomenstalk.com/key-considerations-when-buying-a-student-laptop/)
-- [timed essay](https://lifestyle.allwomenstalk.com/writing-college-essays-is-a-phenomenal-waste-of-your-time/)
-- [article about student life](https://lifestyle.allwomenstalk.com/powerful-tips-for-living-a-simple-student-life/)
-- [steps in making time plan](https://lifestyle.allwomenstalk.com/a-three-step-plan-for-student-time-management/)
-- [preparing for university](https://teen.allwomenstalk.com/how-to-prepare-yourself-for-university/)
 - [how to respond to how's it going](https://teen.allwomenstalk.com/how-to-respond-to-the-hows-college-question-when-you-hate-college/)
+- [preparing for university](https://teen.allwomenstalk.com/how-to-prepare-yourself-for-university/)
 - [how to stay organized during the school year](https://teen.allwomenstalk.com/pro-tips-to-stay-organized-during-the-school-year/)
 - [poses for 5 friends](https://teen.allwomenstalk.com/how-to-make-college-the-best-years-of-your-life/)
-- [10 General Tips for High School Girls ...](https://allwomenstalk.com/10-general-tips-for-high-school-girls/)
-- [9 Helpful Tips on How to Get over Your Shyness ...](https://lifestyle.allwomenstalk.com/helpful-tips-on-how-to-get-over-your-shyness/)
+- [things to consider when buying a laptop for college](https://lifestyle.allwomenstalk.com/key-considerations-when-buying-a-student-laptop/)
+- [things to look for in college](https://teen.allwomenstalk.com/awesome-things-to-look-forward-to-in-college/)
+- [bene dorm](https://lifestyle.allwomenstalk.com/benefits-of-living-in-a-dorm-at-college/)
+- [steps in making time plan](https://lifestyle.allwomenstalk.com/a-three-step-plan-for-student-time-management/)
+- [article about student life](https://lifestyle.allwomenstalk.com/powerful-tips-for-living-a-simple-student-life/)
+- [timed essay](https://lifestyle.allwomenstalk.com/writing-college-essays-is-a-phenomenal-waste-of-your-time/)
+- [10 General Tips for High School Girls](https://allwomenstalk.com/10-general-tips-for-high-school-girls/)
+- [9 Helpful Tips on How to Get over Your Shyness](https://lifestyle.allwomenstalk.com/helpful-tips-on-how-to-get-over-your-shyness/)
 
 ## Site Information
 

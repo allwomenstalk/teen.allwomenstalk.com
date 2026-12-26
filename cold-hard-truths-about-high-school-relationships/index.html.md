@@ -1,12 +1,12 @@
 ---
-title: "7 Cold Hard Truths about High School Relationships ..."
-description: "You Have Very Little Privacy; Extending the Relationship into College Usually Doesn't Work; You Don't Know WTF You're Doing"
+title: "7 Cold Hard Truths about High School Relationships"
+description: "High school is rough, especially when it comes to relationships. That's why you shouldn't get too upset whenever you suffer from a breakup."
 url: "https://teen.allwomenstalk.com/cold-hard-truths-about-high-school-relationships/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2024-03-28"
 ---
 
-# 7 Cold Hard Truths about High School Relationships ...
+# 7 Cold Hard Truths about High School Relationships
 
 High school is rough, especially when it comes to relationships. That's why you shouldn't get too upset whenever you suffer from a breakup. According to _Gurl,_ here are some cold hard truths about high school relationships:
 
@@ -54,18 +54,18 @@ Are you in a high school relationship?
 
 ## Related Posts
 
-- [kissing rules](https://love.allwomenstalk.com/kissing-rules-you-should-always-abide-by/)
-- [how to watch netflix with someone long distance](https://love.allwomenstalk.com/watch-netflix-with-your-long-distance-lover/)
-- [what questions to ask a man you want to marry](https://love.allwomenstalk.com/these-questions-will-tell-you-if-hes-the-man-you-should-marry/)
-- [relationship question quiz](https://love.allwomenstalk.com/relationship-trivia-questions-to-quiz-your-partner-with/)
-- [things healthy couples do](https://love.allwomenstalk.com/what-healthy-couples-do-each-and-every-morning/)
 - [laughter in a relationship](https://love.allwomenstalk.com/why-the-couple-who-laughs-together-stays-together/)
-- [nightskiesnetwork](https://love.allwomenstalk.com/websites-that-will-help-keep-your-ldr-alive-and-kicking/)
-- [bad girlfriend quotes](https://love.allwomenstalk.com/these-things-dont-make-you-a-bad-girlfriend/)
-- [odds of falling in love](https://love.allwomenstalk.com/things-thatll-boost-your-chances-of-falling-in-love/)
 - [boyfriend girlfriend goals](https://love.allwomenstalk.com/relationship-goals-for-girls-in-college/)
-- [7 Outdated Relationship Rules ...](https://love.allwomenstalk.com/7-outdated-relationship-rules/)
-- [7 Dos & Don'ts in a Relationship ...](https://love.allwomenstalk.com/dos-donts-in-a-relationship/)
+- [bad girlfriend quotes](https://love.allwomenstalk.com/these-things-dont-make-you-a-bad-girlfriend/)
+- [relationship question quiz](https://love.allwomenstalk.com/relationship-trivia-questions-to-quiz-your-partner-with/)
+- [what questions to ask a man you want to marry](https://love.allwomenstalk.com/these-questions-will-tell-you-if-hes-the-man-you-should-marry/)
+- [kissing rules](https://love.allwomenstalk.com/kissing-rules-you-should-always-abide-by/)
+- [nightskiesnetwork](https://love.allwomenstalk.com/websites-that-will-help-keep-your-ldr-alive-and-kicking/)
+- [how to watch netflix with someone long distance](https://love.allwomenstalk.com/watch-netflix-with-your-long-distance-lover/)
+- [things healthy couples do](https://love.allwomenstalk.com/what-healthy-couples-do-each-and-every-morning/)
+- [odds of falling in love](https://love.allwomenstalk.com/things-thatll-boost-your-chances-of-falling-in-love/)
+- [7 Outdated Relationship Rules](https://love.allwomenstalk.com/7-outdated-relationship-rules/)
+- [7 Dos & Don'ts in a Relationship](https://love.allwomenstalk.com/dos-donts-in-a-relationship/)
 
 ## Site Information
 

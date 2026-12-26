@@ -1,12 +1,12 @@
 ---
-title: "9 Important Lessons High School Taught Me ..."
-description: "Rumors Are Unavoidable; Plan Ahead; Relationships Matter; Procrastination is a Real Danger; Integrity"
+title: "9 Important Lessons High School Taught Me"
+description: "It isn't difficult for me to think up dozens of lessons high school taught me. But I don't mean grammar rules and presidents' names."
 url: "https://teen.allwomenstalk.com/important-lessons-high-school-taught-me/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2014-03-16"
 ---
 
-# 9 Important Lessons High School Taught Me ...
+# 9 Important Lessons High School Taught Me
 
 It isn't difficult for me to think up dozens of lessons high school taught me. But I don't mean grammar rules and presidents' names. High school has overall been a pretty great experience for me, which is why I've learned so many valuable life lessons. But some of the lessons high school taught me also came out of stressful and horrible experiences. Whether you find high school an all time high or all time low, keep in mind that everything you go through now is one big learning experience.
 
@@ -52,16 +52,16 @@ Among the many important lessons your teachers will teach you during lecture tim
 
 - [9 things in the world](https://teen.allwomenstalk.com/things-i-wish-i-knew-about-the-real-world-in-university/)
 - [how to pledge a sorority](https://teen.allwomenstalk.com/things-i-wish-i-knew-when-i-was-pledging-a-sorority/)
-- [things to look forward to in college](https://teen.allwomenstalk.com/thrilling-things-to-look-forward-to-in-college/)
-- [should i go away for college](https://teen.allwomenstalk.com/reasons-to-move-away-for-college/)
-- [how to stand out in your college application](https://teen.allwomenstalk.com/ways-to-make-your-college-application-stand-out/)
 - [best way to organize school work](https://teen.allwomenstalk.com/ways-to-organize-college-work/)
+- [safety tips for teenage girl](https://teen.allwomenstalk.com/tips-for-staying-safe-in-high-school/)
+- [things to look forward to in college](https://teen.allwomenstalk.com/thrilling-things-to-look-forward-to-in-college/)
 - [how to ace this class](https://teen.allwomenstalk.com/ways-to-ace-a-difficult-class/)
 - [when was pi phi founded](https://teen.allwomenstalk.com/national-sororities-to-consider-rushing/)
-- [safety tips for teenage girl](https://teen.allwomenstalk.com/tips-for-staying-safe-in-high-school/)
+- [how to stand out in your college application](https://teen.allwomenstalk.com/ways-to-make-your-college-application-stand-out/)
 - [teachers essay writing](https://teen.allwomenstalk.com/ways-to-write-an-essay-your-english-teacher-will-love-reading/)
-- [8 Life Lessons They Should Teach in School ...](https://lifestyle.allwomenstalk.com/life-lessons-they-should-teach-in-school/)
-- [7 Things Being a Parent Has Taught Me ...](https://allwomenstalk.com/7-things-being-a-parent-has-taught-me/)
+- [should i go away for college](https://teen.allwomenstalk.com/reasons-to-move-away-for-college/)
+- [8 Life Lessons They Should Teach in School](https://lifestyle.allwomenstalk.com/life-lessons-they-should-teach-in-school/)
+- [7 Things Being a Parent Has Taught Me](https://allwomenstalk.com/7-things-being-a-parent-has-taught-me/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Dealing with Your Food Allergies at College ..."
-description: "Talk to the Dining Staff before Entering College; Buy a Mini Fridge and Microwave (if Possible)"
+title: "Dealing with Your Food Allergies at College"
+description: "I have suffered from gluten and dairy intolerance since the age of 13, so I know a few tips to deal with food allergies during your college years."
 url: "https://teen.allwomenstalk.com/tips-to-deal-with-food-allergies-at-college/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2024-04-13"
 ---
 
-# Dealing with Your Food Allergies at College ...
+# Dealing with Your Food Allergies at College
 
 I have suffered from gluten and dairy intolerance since the age of 13, so I know a few tips to deal with food allergies during your college years. I recently entered college with such food allergies, and although it has been difficult along the way, I have managed to gain a lot of experience on how to accommodate food allergies when you’re in college. Eating in college has to be quick when your schedule is packed with classes, and food allergies usually don’t help matters. That’s why I’m going to offer my tips to deal with food allergies at college to help others get enough allergy-friendly food in a timely matter.
 
@@ -42,18 +42,18 @@ I’m not a dietician, but I have had plenty of experience in dealing with my fo
 
 ## Related Posts
 
-- [questions to ask medical students](https://teen.allwomenstalk.com/questions-to-ask-yourself-before-deciding-to-study-medicine/)
-- [college acceptance bed party](https://teen.allwomenstalk.com/fun-ways-to-celebrate-your-college-acceptance/)
-- [major personality](https://teen.allwomenstalk.com/personality-traits-to-pay-close-attention-to-before-deciding-on-a-major/)
-- [why are ivy leagues so expensive](https://teen.allwomenstalk.com/benefits-of-an-ivy-league-education/)
-- [problems in high school](https://teen.allwomenstalk.com/horrible-high-school-problems-you-wont-worry-about-in-college/)
-- [best scholarship search websites](https://money.allwomenstalk.com/best-websites-to-look-for-scholarships/)
 - [kinds of students](https://funny.allwomenstalk.com/types-of-students-youll-meet-in-lectures/)
-- [what should i do masters in](https://lifestyle.allwomenstalk.com/points-to-consider-if-you-want-to-do-a-masters-degree/)
+- [problems in high school](https://teen.allwomenstalk.com/horrible-high-school-problems-you-wont-worry-about-in-college/)
+- [why are ivy leagues so expensive](https://teen.allwomenstalk.com/benefits-of-an-ivy-league-education/)
+- [college acceptance bed party](https://teen.allwomenstalk.com/fun-ways-to-celebrate-your-college-acceptance/)
 - [senior year of high school quotes](https://teen.allwomenstalk.com/quotes-to-keep-in-mind-during-senior-year/)
+- [questions to ask medical students](https://teen.allwomenstalk.com/questions-to-ask-yourself-before-deciding-to-study-medicine/)
 - [how to spice up your look](https://teen.allwomenstalk.com/drastic-ways-to-change-your-appearance-before-you-graduate-high-school/)
-- [10 Pros and Cons for Going Gluten Free ...](https://health.allwomenstalk.com/pros-and-cons-for-going-gluten-free/)
-- [9 Signs You May Be Gluten Intolerant ...](https://health.allwomenstalk.com/signs-you-may-be-gluten-intolerant/)
+- [major personality](https://teen.allwomenstalk.com/personality-traits-to-pay-close-attention-to-before-deciding-on-a-major/)
+- [what should i do masters in](https://lifestyle.allwomenstalk.com/points-to-consider-if-you-want-to-do-a-masters-degree/)
+- [best scholarship search websites](https://money.allwomenstalk.com/best-websites-to-look-for-scholarships/)
+- [10 Pros and Cons for Going Gluten Free](https://health.allwomenstalk.com/pros-and-cons-for-going-gluten-free/)
+- [9 Signs You May Be Gluten Intolerant](https://health.allwomenstalk.com/signs-you-may-be-gluten-intolerant/)
 
 ## Site Information
 

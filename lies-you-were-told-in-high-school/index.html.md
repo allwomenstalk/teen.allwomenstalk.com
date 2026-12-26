@@ -1,12 +1,12 @@
 ---
-title: "7 Lies You Were Told in High School ..."
-description: "These Will Be the Best Four Years of Your Life; Writing in Cursive is a Necessary Skill; Phones Will Be Confiscated; You Will Use This Knowledge One Day"
+title: "7 Lies You Were Told in High School"
+description: "Around the time junior or senior year rolls around, you begin to fully realize all of the lies you were told in high school."
 url: "https://teen.allwomenstalk.com/lies-you-were-told-in-high-school/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2024-03-01"
 ---
 
-# 7 Lies You Were Told in High School ...
+# 7 Lies You Were Told in High School
 
 Around the time junior or senior year rolls around, you begin to fully realize all of the lies you were told in high school. I am not talking about any factual lies based on the educational curriculum, although I am sure there were some of those too, but rather I'm talking about the lies about your life during and after high school. While we all know the school administration and faculty only say what is best for us, it doesn’t mean that what they say is accurate. So let’s uncover the lies you were told in high school and clear things up.
 
@@ -50,10 +50,10 @@ Some things that you are told repeatedly in high school are just not true, and I
 - [monti say yes to the dress](https://wedding.allwomenstalk.com/helpful-things-you-can-learn-from-watching-say-yes-to-the-dress/)
 - [no impact project](https://books.allwomenstalk.com/lessons-you-can-learn-from-the-no-impact-man/)
 - [one thing that money can't buy](https://money.allwomenstalk.com/things-money-cant-buy/)
-- [mindy kaling height in feet](https://inspiration.allwomenstalk.com/life-lessons-from-mindy-kaling/)
 - [things that are a mystery](https://lifestyle.allwomenstalk.com/seemingly-simple-things-that-are-still-a-mystery/)
-- [10 Diet Myths ...](https://allwomenstalk.com/10-diet-myths/)
-- [9 Lies People Tell and Why ...](https://allwomenstalk.com/9-lies-people-tell-and-why/)
+- [mindy kaling height in feet](https://inspiration.allwomenstalk.com/life-lessons-from-mindy-kaling/)
+- [10 Diet Myths](https://allwomenstalk.com/10-diet-myths/)
+- [9 Lies People Tell and Why](https://allwomenstalk.com/9-lies-people-tell-and-why/)
 
 ## Site Information
 

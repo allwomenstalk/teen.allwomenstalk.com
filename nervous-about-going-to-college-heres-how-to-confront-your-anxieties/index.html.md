@@ -1,12 +1,12 @@
 ---
-title: "Epic Tipsfor Those Who Suffer from College Anxiety ..."
-description: "Realize Everyone's in the Same Situation; Take Comfort in Knowing It's Only Temporary; Take a Tour of the Campus Beforehand; Speak with Your Roommate"
+title: "Epic Tipsfor Those Who Suffer from College Anxiety"
+description: "The first day of college might be right around the corner."
 url: "https://teen.allwomenstalk.com/nervous-about-going-to-college-heres-how-to-confront-your-anxieties/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# Epic Tipsfor Those Who Suffer from College Anxiety ...
+# Epic Tipsfor Those Who Suffer from College Anxiety
 
 The first day of college might be right around the corner. And while you’re excited to exert your independence and leave your parents behind, you may have a few pre-college jitters. If you're attending school in a different state or city, you might be on the verge of a panic attack as you imagine yourself in the world alone. Fortunately, nervousness and anxiety doesn’t have to get the best of you. Here's a look at seven ways to confront pre-college anxieties.
 
@@ -44,18 +44,18 @@ What are other tips to help you confront your anxieties about going to college?
 
 ## Related Posts
 
-- [how to survive college alone](https://love.allwomenstalk.com/how-to-survive-school-away-from-your-bf/)
-- [leaving my friends](https://teen.allwomenstalk.com/how-to-survive-when-all-of-your-friends-are-away-at-college/)
-- [study habits infographic](https://teen.allwomenstalk.com/infographics-that-will-get-your-through-the-next-four-years-of-college/)
-- [life hacks for college students](https://lifestyle.allwomenstalk.com/lifesaving-life-hacks-for-college-students/)
-- [how to balance love and studies](https://love.allwomenstalk.com/heres-how-to-balance-dating-and-studying-when-in-college/)
-- [things to do the day before school](https://teen.allwomenstalk.com/ways-to-mentally-prepare-for-the-start-of-school/)
-- [why are freshman hated](https://teen.allwomenstalk.com/everything-i-wish-i-knew-about-high-school-social-life-my-freshman-year/)
-- [college essentials for girls](https://teen.allwomenstalk.com/essentials-for-successful-college-students/)
 - [eurail student discounts](https://teen.allwomenstalk.com/best-discounts-and-freebies-you-get-with-your-student-id/)
+- [how to balance love and studies](https://love.allwomenstalk.com/heres-how-to-balance-dating-and-studying-when-in-college/)
 - [professor dpz](https://teen.allwomenstalk.com/tips-to-get-to-know-your-college-professor/)
-- [7 Tips on Finding Motivation to Go to College ...](https://allwomenstalk.com/7-tips-on-finding-motivation-to-go-to-college/)
-- [9 Simple Ways to Find Quiet Time at College ...](https://teen.allwomenstalk.com/simple-ways-to-find-quiet-time-at-college/)
+- [how to survive college alone](https://love.allwomenstalk.com/how-to-survive-school-away-from-your-bf/)
+- [college essentials for girls](https://teen.allwomenstalk.com/essentials-for-successful-college-students/)
+- [things to do the day before school](https://teen.allwomenstalk.com/ways-to-mentally-prepare-for-the-start-of-school/)
+- [study habits infographic](https://teen.allwomenstalk.com/infographics-that-will-get-your-through-the-next-four-years-of-college/)
+- [why are freshman hated](https://teen.allwomenstalk.com/everything-i-wish-i-knew-about-high-school-social-life-my-freshman-year/)
+- [leaving my friends](https://teen.allwomenstalk.com/how-to-survive-when-all-of-your-friends-are-away-at-college/)
+- [life hacks for college students](https://lifestyle.allwomenstalk.com/lifesaving-life-hacks-for-college-students/)
+- [7 Tips on Finding Motivation to Go to College](https://allwomenstalk.com/7-tips-on-finding-motivation-to-go-to-college/)
+- [9 Simple Ways to Find Quiet Time at College](https://teen.allwomenstalk.com/simple-ways-to-find-quiet-time-at-college/)
 
 ## Site Information
 

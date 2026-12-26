@@ -1,12 +1,12 @@
 ---
-title: "7 Things Every Busy Student Understands ..."
-description: "You've Mastered the Art of Multi-tasking; Coffee is Bae; You Miss Sleeping in on the Weekends; Your \"vacations\" Are Never Really Vacations"
+title: "7 Things Every Busy Student Understands"
+description: "College isn't like the movies. You aren't able to party 24/7."
 url: "https://teen.allwomenstalk.com/things-every-busy-student-understands/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2020-12-16"
 ---
 
-# 7 Things Every Busy Student Understands ...
+# 7 Things Every Busy Student Understands
 
 College isn't like the movies. You aren't able to party 24/7. You have way too many responsibilities to take care of to worry about socializing. [Seventeen](https://goo.gl/rTev0h) knows how you feel. That's why they've compiled this list that every busy college student (and high school student) can relate to:
 
@@ -42,18 +42,18 @@ Which one of these things can you relate to the most?
 
 ## Related Posts
 
-- [Here's the Only Guide You Need to Picking Your Col...](https://teen.allwomenstalk.com/heres-the-only-guide-you-need-to-picking-your-college-major/)
+- [Here's the Only Guide You Need to Picking Your College Major](https://teen.allwomenstalk.com/heres-the-only-guide-you-need-to-picking-your-college-major/)
+- [How You Differ from the Typical College Student](https://teen.allwomenstalk.com/how-you-differ-from-the-typical-college-student/)
+- [How to Juggle Work and School without Going Insane](https://lifestyle.allwomenstalk.com/how-to-juggle-work-and-school-without-going-insane/)
+- [Apps That Will Make You More Productive at College](https://apps.allwomenstalk.com/apps-that-will-make-you-more-productive-at-college/)
 - [what college did lip go to](https://lifestyle.allwomenstalk.com/what-every-college-girl-does-to-procrastinate/)
-- [17 Productive Ways to Procrastinate during Finals ...](https://teen.allwomenstalk.com/productive-ways-to-procrastinate-during-finals-week/)
-- [Infographics to Help Struggling Students Ace an Im...](https://teen.allwomenstalk.com/infographics-for-students-who-need-to-ace-a-paper/)
-- [7 Things to do during Winter Break to Prepare for ...](https://teen.allwomenstalk.com/things-to-do-during-winter-break-to-prepare-for-second-semester/)
+- [7 Things to do during Winter Break to Prepare for Second Semester](https://teen.allwomenstalk.com/things-to-do-during-winter-break-to-prepare-for-second-semester/)
 - [What Should Your College Major and Career Be?](https://money.allwomenstalk.com/what-should-your-college-major-and-career-be/)
-- [Apps That Will Make You More Productive at College...](https://apps.allwomenstalk.com/apps-that-will-make-you-more-productive-at-college/)
-- [How You Differ from the Typical College Student .....](https://teen.allwomenstalk.com/how-you-differ-from-the-typical-college-student/)
-- [How College Prepares You for the Real World in Uni...](https://teen.allwomenstalk.com/how-college-prepares-you-for-the-real-world-in-unimaginable-ways/)
-- [How to Juggle Work and School without Going Insane...](https://lifestyle.allwomenstalk.com/how-to-juggle-work-and-school-without-going-insane/)
-- [8 Tips for College Students ...](https://allwomenstalk.com/8-tips-for-college-students/)
-- [9 Useful Tips for the College Student ...](https://allwomenstalk.com/9-useful-tips-for-the-college-student/)
+- [How College Prepares You for the Real World in Unimaginable Ways](https://teen.allwomenstalk.com/how-college-prepares-you-for-the-real-world-in-unimaginable-ways/)
+- [Infographics to Help Struggling Students Ace an Important Paper](https://teen.allwomenstalk.com/infographics-for-students-who-need-to-ace-a-paper/)
+- [17 Productive Ways to Procrastinate during Finals Week](https://teen.allwomenstalk.com/productive-ways-to-procrastinate-during-finals-week/)
+- [8 Tips for College Students](https://allwomenstalk.com/8-tips-for-college-students/)
+- [9 Useful Tips for the College Student](https://allwomenstalk.com/9-useful-tips-for-the-college-student/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Things You Need to do before Heading off to College ..."
-description: "Learn How to Cook; Learn How to do Laundry; Properly Part with Friends; Spend Time with Family; Get to Know Your Roommate"
+title: "Things You Need to do before Heading off to College"
+description: "The summer before heading off to college is your time to prepare for a radical change in your life."
 url: "https://teen.allwomenstalk.com/things-to-do-before-heading-off-to-college/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2020-12-15"
 ---
 
-# Things You Need to do before Heading off to College ...
+# Things You Need to do before Heading off to College
 
 The summer before heading off to college is your time to prepare for a radical change in your life. After all, this summer break is going to be different and at the end of it, you will be off to college on your own! You might not even be consciously aware that everything is about to change, but time is ticking and there are a few things you must do before heading off to college.
 
@@ -42,18 +42,18 @@ Getting into college might seem like you are already there, but there are quite 
 
 ## Related Posts
 
-- [7 Very Helpful Tips on How to Accomplish a School ...](https://teen.allwomenstalk.com/very-helpful-tips-on-how-to-accomplish-a-school-goal/)
-- [7 Tips to Solve High School Issues ...](https://teen.allwomenstalk.com/tips-to-solve-high-school-issues/)
-- [7 Things to Consider when Picking a University Deg...](https://teen.allwomenstalk.com/things-to-consider-when-picking-a-university-degree/)
-- [7 Tips for Choosing Your College Major ...](https://teen.allwomenstalk.com/tips-for-choosing-your-college-major/)
-- [7 Ways to Deal with College Burnout ...](https://teen.allwomenstalk.com/ways-to-deal-with-college-burnout/)
-- [9 Study Tips That Will Help You Pass Every Exam .....](https://teen.allwomenstalk.com/study-tips-that-will-help-you-pass-every-exam/)
-- [7 Ways to Get Your College Work Done ...](https://teen.allwomenstalk.com/ways-to-get-your-college-work-done/)
-- [7 Awesome Reasons to Take Notes on Your Tablet in ...](https://teen.allwomenstalk.com/awesome-reasons-to-take-notes-on-your-tablet-in-class/)
-- [9 Things to do before You Graduate College ...](https://teen.allwomenstalk.com/things-to-do-before-you-graduate-college/)
-- [7 Famous Speeches Delivered on College Campuses .....](https://inspiration.allwomenstalk.com/famous-speeches-delivered-on-college-campuses/)
-- [7 Ways to Prep for College ...](https://lifestyle.allwomenstalk.com/7-ways-to-prep-for-college/)
-- [10 Healthy Habits to Start in College ...](https://lifestyle.allwomenstalk.com/healthy-habits-to-start-in-college/)
+- [7 Tips for Choosing Your College Major](https://teen.allwomenstalk.com/tips-for-choosing-your-college-major/)
+- [7 Ways to Get Your College Work Done](https://teen.allwomenstalk.com/ways-to-get-your-college-work-done/)
+- [7 Very Helpful Tips on How to Accomplish a School Goal](https://teen.allwomenstalk.com/very-helpful-tips-on-how-to-accomplish-a-school-goal/)
+- [9 Things to do before You Graduate College](https://teen.allwomenstalk.com/things-to-do-before-you-graduate-college/)
+- [7 Famous Speeches Delivered on College Campuses](https://inspiration.allwomenstalk.com/famous-speeches-delivered-on-college-campuses/)
+- [7 Awesome Reasons to Take Notes on Your Tablet in Class](https://teen.allwomenstalk.com/awesome-reasons-to-take-notes-on-your-tablet-in-class/)
+- [7 Things to Consider when Picking a University Degree](https://teen.allwomenstalk.com/things-to-consider-when-picking-a-university-degree/)
+- [9 Study Tips That Will Help You Pass Every Exam](https://teen.allwomenstalk.com/study-tips-that-will-help-you-pass-every-exam/)
+- [7 Ways to Deal with College Burnout](https://teen.allwomenstalk.com/ways-to-deal-with-college-burnout/)
+- [7 Tips to Solve High School Issues](https://teen.allwomenstalk.com/tips-to-solve-high-school-issues/)
+- [7 Ways to Prep for College](https://lifestyle.allwomenstalk.com/7-ways-to-prep-for-college/)
+- [10 Healthy Habits to Start in College](https://lifestyle.allwomenstalk.com/healthy-habits-to-start-in-college/)
 
 ## Site Information
 

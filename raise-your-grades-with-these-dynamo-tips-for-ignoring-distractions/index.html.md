@@ -1,12 +1,12 @@
 ---
-title: "Raise Your Grades with These Dynamo Tips for Ignoring Distractions ..."
-description: "Practice; Do Yoga; Make a Schedule; Take Breaks; Turn off Your Phone"
+title: "Raise Your Grades with These Dynamo Tips for Ignoring Distractions"
+description: "It's no secret: we all struggle to keep up our grades in our society that's full of distractions."
 url: "https://teen.allwomenstalk.com/raise-your-grades-with-these-dynamo-tips-for-ignoring-distractions/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# Raise Your Grades with These Dynamo Tips for Ignoring Distractions ...
+# Raise Your Grades with These Dynamo Tips for Ignoring Distractions
 
 It's no secret: we all struggle to keep up our grades in our society that's full of distractions. If you're anything like me, doing homework goes something like this: I'll read the question, Snapchat someone, scroll through Instagram, take a Buzzfeed quiz, reread the question because now I've forgotten, text my friend my quiz results, make a snack, watch Netflix, and finally do my homework at midnight. It's not such a great system, is it? That's why I've come up with these tips for ignoring distractions that are sure to get your grades up!
 
@@ -42,18 +42,18 @@ Often, our grades are less impressive than they could be if we did a better job 
 
 ## Related Posts
 
-- [Can't Concentrate? These Will Help ...](https://health.allwomenstalk.com/cant-concentrate-better-try-these-natural-ways-to-boost-your-focus/)
-- [How to Calm down and De-stress after a Horrible Da...](https://health.allwomenstalk.com/how-to-calm-down-and-de-stress-after-a-horrible-day/)
-- [Cheer Yourself up with These 7 Rut Ruiners ...](https://inspiration.allwomenstalk.com/cheer-yourself-up-with-these-rut-ruiners/)
-- [How to Calm Your Nerves in Social Situations ...](https://lifestyle.allwomenstalk.com/how-to-calm-your-nerves-in-social-situations/)
-- [How to Control Your Emotions ️️during That Time of...](https://health.allwomenstalk.com/how-to-control-your-emotions-during-that-time-of-the-month/)
-- [How to Keep Your Cool when Things Are Not Going as...](https://inspiration.allwomenstalk.com/how-to-keep-your-cool-when-things-are-not-going-as-planned/)
-- [Challenge Yourself to Avoid These Negative Thought...](https://inspiration.allwomenstalk.com/challenge-yourself-to-avoid-these-negative-thoughts-for-hours/)
-- [What to do when You're Sad, but Don't Know Why ...](https://inspiration.allwomenstalk.com/what-to-do-when-youre-sad-but-dont-know-why/)
-- [What to do when You're Burnt out from a Long Day o...](https://health.allwomenstalk.com/what-to-do-when-youre-burnt-out-from-a-long-day-of-classes/)
+- [Can't Concentrate? These Will Help](https://health.allwomenstalk.com/cant-concentrate-better-try-these-natural-ways-to-boost-your-focus/)
+- [How to Calm down and De-stress after a Horrible Day](https://health.allwomenstalk.com/how-to-calm-down-and-de-stress-after-a-horrible-day/)
+- [How to Calm Your Nerves in Social Situations](https://lifestyle.allwomenstalk.com/how-to-calm-your-nerves-in-social-situations/)
+- [How to Control Your Emotions ️️during That Time of the Month](https://health.allwomenstalk.com/how-to-control-your-emotions-during-that-time-of-the-month/)
+- [How to Keep Your Cool when Things Are Not Going as Planned](https://inspiration.allwomenstalk.com/how-to-keep-your-cool-when-things-are-not-going-as-planned/)
+- [What to do when You're Burnt out from a Long Day of Classes](https://health.allwomenstalk.com/what-to-do-when-youre-burnt-out-from-a-long-day-of-classes/)
 - [agoraphobia tips](https://health.allwomenstalk.com/tips-for-coping-with-agoraphobia/)
-- [Smart Habits to Get Straight 'a' Grades ...](https://teen.allwomenstalk.com/smart-ways-to-get-a-grades/)
-- [Try Some Speedy Tips for Quick Memorization ...](https://inspiration.allwomenstalk.com/tips-on-how-to-memorize-things-quickly/)
+- [Challenge Yourself to Avoid These Negative Thoughts for 24 Hours](https://inspiration.allwomenstalk.com/challenge-yourself-to-avoid-these-negative-thoughts-for-hours/)
+- [Cheer Yourself up with These 7 Rut Ruiners](https://inspiration.allwomenstalk.com/cheer-yourself-up-with-these-rut-ruiners/)
+- [What to do when You're Sad, but Don't Know Why](https://inspiration.allwomenstalk.com/what-to-do-when-youre-sad-but-dont-know-why/)
+- [Smart Habits to Get Straight 'a' Grades](https://teen.allwomenstalk.com/smart-ways-to-get-a-grades/)
+- [Try Some Speedy Tips for Quick Memorization](https://inspiration.allwomenstalk.com/tips-on-how-to-memorize-things-quickly/)
 
 ## Site Information
 

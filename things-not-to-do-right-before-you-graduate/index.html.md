@@ -1,12 +1,12 @@
 ---
-title: "7 Things Not to do Right before You Graduate ..."
-description: "Partying Excessively; Missing Classes; Turning in Late Assignments; Getting into a Brand New Relationship; Changing Majors"
+title: "7 Things Not to do Right before You Graduate"
+description: "There are seven things you should be conscious of not doing before you graduate."
 url: "https://teen.allwomenstalk.com/things-not-to-do-right-before-you-graduate/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things Not to do Right before You Graduate ...
+# 7 Things Not to do Right before You Graduate
 
 There are seven things you should be conscious of not doing before you graduate. Getting involved in anything that could be detrimental to your studies and performance in school is never a smart idea. Ignore that anxious feeling of "senioritis" and end these final two semesters with flying colors. So, if you're a student attending your last year in college, then you may want to read this important list of things you should try to avoid right before you graduate.
 
@@ -42,18 +42,18 @@ If this is your last year and you're a soon-to-be college graduate, I applaud yo
 
 ## Related Posts
 
-- [7 Times when You Should Avoid Alcohol ...](https://health.allwomenstalk.com/times-when-you-should-avoid-alcohol/)
-- [7 Grammar Mistakes You Should Never Make Again ...](https://lifestyle.allwomenstalk.com/grammar-mistakes-you-should-never-make-again/)
-- [7 Bad Money Moves to Avoid on a First Date ...](https://money.allwomenstalk.com/bad-money-moves-to-avoid-on-a-first-date/)
-- [7 Things Your Boyfriend Should Never Make You do f...](https://love.allwomenstalk.com/things-your-boyfriend-should-never-make-you-do-for-him/)
-- [25 Things to Dump before You Turn 30 ...](https://lifestyle.allwomenstalk.com/things-to-dump-before-you-turn-30/)
-- [7 Unhealthy People You Need to Delete from Your Li...](https://inspiration.allwomenstalk.com/unhealthy-people-you-need-to-delete-from-your-life/)
+- [7 Bad Money Moves to Avoid on a First Date](https://money.allwomenstalk.com/bad-money-moves-to-avoid-on-a-first-date/)
+- [7 Grammar Mistakes You Should Never Make Again](https://lifestyle.allwomenstalk.com/grammar-mistakes-you-should-never-make-again/)
 - [a bad driving habit you should avoid is:](https://travel.allwomenstalk.com/bad-driving-habits-you-should-avoid/)
-- [7 Pieces of Dating Advice to Ignore Totally ...](https://love.allwomenstalk.com/pieces-of-dating-advice-to-ignore-totally/)
-- [Avoid These Questions at All Costs during Your Job...](https://money.allwomenstalk.com/questions-to-avoid-during-a-job-interview/)
-- [7 Things Grateful People Don't do ...](https://inspiration.allwomenstalk.com/things-grateful-people-dont-do/)
-- [8 Things NOT to do While Driving ...](https://allwomenstalk.com/8-things-not-to-do-while-driving/)
-- [9 Things That Can Harm Your Career ...](https://allwomenstalk.com/9-things-that-can-harm-your-career/)
+- [25 Things to Dump before You Turn 30](https://lifestyle.allwomenstalk.com/things-to-dump-before-you-turn-30/)
+- [7 Things Your Boyfriend Should Never Make You do for Him](https://love.allwomenstalk.com/things-your-boyfriend-should-never-make-you-do-for-him/)
+- [7 Times when You Should Avoid Alcohol](https://health.allwomenstalk.com/times-when-you-should-avoid-alcohol/)
+- [Avoid These Questions at All Costs during Your Job Interview](https://money.allwomenstalk.com/questions-to-avoid-during-a-job-interview/)
+- [7 Unhealthy People You Need to Delete from Your Life](https://inspiration.allwomenstalk.com/unhealthy-people-you-need-to-delete-from-your-life/)
+- [7 Things Grateful People Don't do](https://inspiration.allwomenstalk.com/things-grateful-people-dont-do/)
+- [7 Pieces of Dating Advice to Ignore Totally](https://love.allwomenstalk.com/pieces-of-dating-advice-to-ignore-totally/)
+- [8 Things NOT to do While Driving](https://allwomenstalk.com/8-things-not-to-do-while-driving/)
+- [9 Things That Can Harm Your Career](https://allwomenstalk.com/9-things-that-can-harm-your-career/)
 
 ## Site Information
 

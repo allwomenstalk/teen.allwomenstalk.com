@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Study for an Exam when You Have a Week to Go ..."
-description: "Condense Notes; Make Mind Maps; Make Flash Cards; Lecture Yourself; Check out New Ideas"
+title: "7 Ways to Study for an Exam when You Have a Week to Go"
+description: "We've all been there, desperately trying to find ways to study for an exam when we only have a week until the big day."
 url: "https://teen.allwomenstalk.com/ways-to-study-for-an-exam-when-you-have-a-week-to-go/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Study for an Exam when You Have a Week to Go ...
+# 7 Ways to Study for an Exam when You Have a Week to Go
 
 We've all been there, desperately trying to find ways to study for an exam when we only have a week until the big day. Most of the time, I approach exams with the best of intentions. I give myself plenty of time to study, but ultimately I am left feeling as though I haven't done enough. When that one week point sneaks up on me, I am trying to find ways to study for an exam that will guarantee me good grades. I can't say I succeed all the time, but I do have last minute revision tips that can help.
 
@@ -42,18 +42,18 @@ I sort of feel a bit of a thrill when I don't have long to go before an exam. It
 
 ## Related Posts
 
-- [7 Things You'll Actually Spend Time Doing in Colle...](https://funny.allwomenstalk.com/things-youll-actually-spend-time-doing-in-college/)
-- [9 Ways to Stay Organized Throughout the School Yea...](https://teen.allwomenstalk.com/ways-to-stay-organized-throughout-the-school-year/)
-- [7 Things to do when You're in College ...](https://teen.allwomenstalk.com/things-to-do-when-youre-in-college/)
-- [7 Easy Ways to Travel when in College ...](https://travel.allwomenstalk.com/easy-ways-to-travel-when-in-college/)
-- [7 Extracurricular Activities to Try While in Colle...](https://lifestyle.allwomenstalk.com/extracurricular-activities-to-try-while-in-college/)
+- [7 Extracurricular Activities to Try While in College](https://lifestyle.allwomenstalk.com/extracurricular-activities-to-try-while-in-college/)
+- [7 Easy Ways to Travel when in College](https://travel.allwomenstalk.com/easy-ways-to-travel-when-in-college/)
+- [9 Ways to Stay Organized Throughout the School Year](https://teen.allwomenstalk.com/ways-to-stay-organized-throughout-the-school-year/)
+- [7 Things You'll Actually Spend Time Doing in College](https://funny.allwomenstalk.com/things-youll-actually-spend-time-doing-in-college/)
+- [7 Things to do when You're in College](https://teen.allwomenstalk.com/things-to-do-when-youre-in-college/)
+- [7 Amazing Tech Schools to Consider](https://teen.allwomenstalk.com/amazing-tech-schools-to-consider/)
+- [7 Factors to Consider before Accepting a College Offer](https://teen.allwomenstalk.com/factors-to-consider-before-accepting-a-college-offer/)
+- [7 Learning Tools as Alternatives to Textbooks](https://teen.allwomenstalk.com/learning-tools-as-alternatives-to-textbooks/)
 - [what kind of job can i get on campus](https://money.allwomenstalk.com/great-college-campus-jobs-to-have/)
 - [lessons learned in college](https://teen.allwomenstalk.com/must-know-lessons-learned-in-college/)
-- [7 Amazing Tech Schools to Consider ...](https://teen.allwomenstalk.com/amazing-tech-schools-to-consider/)
-- [7 Factors to Consider before Accepting a College O...](https://teen.allwomenstalk.com/factors-to-consider-before-accepting-a-college-offer/)
-- [7 Learning Tools as Alternatives to Textbooks ...](https://teen.allwomenstalk.com/learning-tools-as-alternatives-to-textbooks/)
-- [15 Tips for Passing Exams Successfully ...](https://allwomenstalk.com/15-tips-for-passing-exams-successfully/)
-- [7 Supplies That Make Studying Easier ...](https://allwomenstalk.com/7-supplies-that-make-studying-easier/)
+- [15 Tips for Passing Exams Successfully](https://allwomenstalk.com/15-tips-for-passing-exams-successfully/)
+- [7 Supplies That Make Studying Easier](https://allwomenstalk.com/7-supplies-that-make-studying-easier/)
 
 ## Site Information
 

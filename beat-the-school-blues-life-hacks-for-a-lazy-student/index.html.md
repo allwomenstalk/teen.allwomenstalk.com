@@ -1,12 +1,12 @@
 ---
-title: "Beat the School Blues - Tips for a Lazy Student ..."
-description: "Take Notes Using Different Colored Pens; Do the Easy Assignments First; Listen to Recorded Lectures at Twice the Speed"
+title: "Beat the School Blues - Tips for a Lazy Student"
+description: "Being a student can sometimes be challenging, especially when you have a lot of work to do and when you’re not in the right mood to do it. No sweat!"
 url: "https://teen.allwomenstalk.com/beat-the-school-blues-life-hacks-for-a-lazy-student/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2022-07-29"
 ---
 
-# Beat the School Blues \- Tips for a Lazy Student ...
+# Beat the School Blues \- Tips for a Lazy Student
 
 Being a student can sometimes be challenging, especially when you have a lot of work to do and when you’re not in the right mood to do it. No sweat! There are a few tricks you can use to make your life easier. These simple things will help you focus better on your tasks, they will help you relax a bit and they will help you break through your mental blocks. Getting good grades will not be such a hard thing to do if you read these next lines. Here are a few life hacks for every lazy student that will help you beat the school blues:
 
@@ -47,18 +47,18 @@ Sources:
 
 ## Related Posts
 
-- [7 Free Classes You Can Take Online Today!](https://lifestyle.allwomenstalk.com/free-classes-you-can-take-online-today/)
-- [7 Things to do during Your Study Break That Can Ac...](https://teen.allwomenstalk.com/things-to-do-during-your-study-break-that-can-actually-help-you-get-a-better-grade/)
-- [Failure Isn't an Option - Study Hacks That'll Get ...](https://teen.allwomenstalk.com/failure-isnt-an-option-study-hacks-thatll-get-you-an-a-guaranteed/)
-- [The Amazing Things You'll Learn from a Study Year ...](https://lifestyle.allwomenstalk.com/the-amazing-things-youll-learn-from-a-study-year-abroad/)
-- [How to Stay Motivated as the School Year Draws to ...](https://teen.allwomenstalk.com/how-to-stay-motivated-as-the-school-year-draws-to-a-close/)
+- [7 Things to do during Your Study Break That Can Actually Help You Get a Better Grade](https://teen.allwomenstalk.com/things-to-do-during-your-study-break-that-can-actually-help-you-get-a-better-grade/)
+- [Failure Isn't an Option - Study Hacks That'll Get You an a, Guaranteed](https://teen.allwomenstalk.com/failure-isnt-an-option-study-hacks-thatll-get-you-an-a-guaranteed/)
+- [How to Stay Motivated as the School Year Draws to a Close](https://teen.allwomenstalk.com/how-to-stay-motivated-as-the-school-year-draws-to-a-close/)
+- [The Amazing Things You'll Learn from a Study Year Abroad](https://lifestyle.allwomenstalk.com/the-amazing-things-youll-learn-from-a-study-year-abroad/)
 - [ramen pick up lines](https://food.allwomenstalk.com/on-a-college-kids-budget-tasty-things-you-should-add-to-your-ramen-noodles/)
-- [The Most Important Things Every Girl Going to Coll...](https://teen.allwomenstalk.com/hs-grads-heres-what-college-has-in-store-for-you/)
-- [7 Secrets to Acing College for Students Who Want t...](https://teen.allwomenstalk.com/the-secrets-behind-getting-good-grades-in-college/)
-- [Save a Fortune on College with These 7 Tips ...](https://money.allwomenstalk.com/save-a-fortune-on-college-with-these-tips/)
-- [Students, Here's How to Stay Fashionable during a ...](https://fashion.allwomenstalk.com/students-heres-how-to-stay-fashionable-during-a-stressful-finals-week/)
-- [9 Useful Tips for the College Student ...](https://allwomenstalk.com/9-useful-tips-for-the-college-student/)
-- [7 Helpful Hints for Combining Work and Study ...](https://lifestyle.allwomenstalk.com/helpful-hints-for-combing-work-and-study/)
+- [Students, Here's How to Stay Fashionable during a Stressful Finals Week](https://fashion.allwomenstalk.com/students-heres-how-to-stay-fashionable-during-a-stressful-finals-week/)
+- [Save a Fortune on College with These 7 Tips](https://money.allwomenstalk.com/save-a-fortune-on-college-with-these-tips/)
+- [7 Free Classes You Can Take Online Today!](https://lifestyle.allwomenstalk.com/free-classes-you-can-take-online-today/)
+- [The Most Important Things Every Girl Going to College for Their First Term Should Know](https://teen.allwomenstalk.com/hs-grads-heres-what-college-has-in-store-for-you/)
+- [7 Secrets to Acing College for Students Who Want to do Their Absolute Best](https://teen.allwomenstalk.com/the-secrets-behind-getting-good-grades-in-college/)
+- [9 Useful Tips for the College Student](https://allwomenstalk.com/9-useful-tips-for-the-college-student/)
+- [7 Helpful Hints for Combining Work and Study](https://lifestyle.allwomenstalk.com/helpful-hints-for-combing-work-and-study/)
 
 ## Site Information
 

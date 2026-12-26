@@ -1,12 +1,12 @@
 ---
-title: "How to Make the School Week Go by Faster ..."
-description: "Find Something to Look Forward to; Actually Pay Attention in Class; Stop Looking at the Clock; Make Friends in Class; Write Essays on Topics You like"
+title: "How to Make the School Week Go by Faster"
+description: "Time flies during summer vacation, but the school week can feel like it's dragging on and on."
 url: "https://teen.allwomenstalk.com/how-to-make-the-school-week-go-by-faster/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2022-10-06"
 ---
 
-# How to Make the School Week Go by Faster ...
+# How to Make the School Week Go by Faster
 
 Time flies during summer vacation, but the school week can feel like it's dragging on and on. Since the boredom could make a kid go crazy, you need to find ways to entertain yourself. That way, your life won't feel like a waste. If you've been counting down the days until your next vacation, here are a few ways to make the school week feel like it's going by faster:
 
@@ -56,18 +56,18 @@ You can't drop out of school, but you can do little things that will make it muc
 
 ## Related Posts
 
-- [college peer pressure](https://teen.allwomenstalk.com/how-to-resist-peer-pressure-in-college/)
-- [stress short story](https://lifestyle.allwomenstalk.com/shorty-story-school-stress/)
-- [things found outside the classroom](https://lifestyle.allwomenstalk.com/things-youll-learn-in-college-that-wont-be-taught-in-class/)
-- [why are college students broke](https://money.allwomenstalk.com/every-broke-college-student-needs-to-hear-this-news/)
-- [partying in college](https://lifestyle.allwomenstalk.com/alternatives-to-partying-in-college/)
 - [what to follow on twitter](https://apps.allwomenstalk.com/most-fun-and-useful-twitter-accounts-for-students-to-follow/)
+- [partying in college](https://lifestyle.allwomenstalk.com/alternatives-to-partying-in-college/)
+- [why are college students broke](https://money.allwomenstalk.com/every-broke-college-student-needs-to-hear-this-news/)
+- [stress short story](https://lifestyle.allwomenstalk.com/shorty-story-school-stress/)
+- [last minute tweaks](https://teen.allwomenstalk.com/last-minute-tweaks-to-make-to-your-college-application/)
 - [that'll be 8 dollars gif](https://lifestyle.allwomenstalk.com/bad-habits-thatll-make-college-life-miserable/)
 - [travel tips for students](https://travel.allwomenstalk.com/you-have-to-see-these-top-travel-tips-for-college-students/)
-- [last minute tweaks](https://teen.allwomenstalk.com/last-minute-tweaks-to-make-to-your-college-application/)
+- [college peer pressure](https://teen.allwomenstalk.com/how-to-resist-peer-pressure-in-college/)
+- [things found outside the classroom](https://lifestyle.allwomenstalk.com/things-youll-learn-in-college-that-wont-be-taught-in-class/)
 - [homemade snacks for college students](https://food.allwomenstalk.com/how-to-turn-college-food-into-actual-edible-food/)
-- [6 Ways to Get Kids Excited about Going Back to Sch...](https://lifestyle.allwomenstalk.com/ways-to-get-kids-excited-about-going-back-to-school/)
-- [7 Tips on Handling School Day Mornings ...](https://allwomenstalk.com/7-tips-on-handling-school-day-mornings/)
+- [6 Ways to Get Kids Excited about Going Back to School](https://lifestyle.allwomenstalk.com/ways-to-get-kids-excited-about-going-back-to-school/)
+- [7 Tips on Handling School Day Mornings](https://allwomenstalk.com/7-tips-on-handling-school-day-mornings/)
 
 ## Site Information
 

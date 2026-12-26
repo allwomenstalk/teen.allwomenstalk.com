@@ -1,12 +1,12 @@
 ---
-title: "9 Tips to Help Teens Stop Obsessing about Weight ..."
-description: "Your Body is Changing; Calories Are a Good Thing; Your Menstrual Cycle Affects Your Weight; A Simple, Clean Diet is Best; One Size Doesn’t Fit All"
+title: "9 Tips to Help Teens Stop Obsessing about Weight"
+description: "To stop obsessing over your weight, you need to know a few things in order to do so effectively."
 url: "https://teen.allwomenstalk.com/tips-for-teens-to-stop-obsessing-about-your-weight/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2024-08-02"
 ---
 
-# 9 Tips to Help Teens Stop Obsessing about Weight ...
+# 9 Tips to Help Teens Stop Obsessing about Weight
 
 To stop obsessing over your weight, you need to know a few things in order to do so effectively. I understand how much your weight can affect your self esteem, making this hard to do. In high school, no one would have ever thought I was self conscious about my weight. In fact, my entire high school life, I can’t remember one person ever criticizing me on it, but I sure did. I always felt self conscious about my weight, and understand that many teens out there feel just like I did. I’d like to share with you some things you can do to stop obsessing over your weight that worked well for me. It took me way too long to learn these, but if I could talk to my teenage self, here’s what I’d tell her.
 
@@ -50,18 +50,18 @@ However old you are, these rules can apply to you, yet especially if you’re a 
 
 ## Related Posts
 
-- [does cardio increase metabolism](https://fitness.allwomenstalk.com/ways-to-crank-up-your-cardio-and-lose-weight/)
-- [what burns calories fastest](https://fitness.allwomenstalk.com/ways-to-burn-the-most-calories-in-15-minutes/)
-- [slim aisle trend](https://weightloss.allwomenstalk.com/wedding-weight-loss-tips-to-send-you-down-the-aisle-slim/)
-- [do oats make u gain weight](https://diet.allwomenstalk.com/ways-oatmeal-helps-you-lose-weight-on-a-diet/)
-- [some people naturally skinny](https://weightloss.allwomenstalk.com/secrets-of-naturally-thin-people-that-you-can-learn-from/)
-- [eat only vegetables to lose weight](https://food.allwomenstalk.com/simple-and-healthy-foods-to-help-you-lose-weight-while-dieting/)
 - [super diet tea](https://diet.allwomenstalk.com/natural-dieting-teas-to-try-to-drop-a-few-pounds/)
+- [what burns calories fastest](https://fitness.allwomenstalk.com/ways-to-burn-the-most-calories-in-15-minutes/)
 - [naked weight loss before and after](https://weightloss.allwomenstalk.com/ways-to-lose-weight-and-feel-good-naked/)
-- [how to lose weight in a week without exercise](https://weightloss.allwomenstalk.com/ways-to-lose-weight-in-a-week-without-exercising/)
+- [eat only vegetables to lose weight](https://food.allwomenstalk.com/simple-and-healthy-foods-to-help-you-lose-weight-while-dieting/)
+- [do oats make u gain weight](https://diet.allwomenstalk.com/ways-oatmeal-helps-you-lose-weight-on-a-diet/)
 - [clean diet to lose weight](https://diet.allwomenstalk.com/simple-ways-to-clean-up-your-diet-and-drop-the-weight/)
-- [20 Tips for Losing Weight ...](https://weightloss.allwomenstalk.com/tips-for-losing-weight-3/)
-- [17 Tips on How to Lose Weight Fast for Teenage Gir...](https://weightloss.allwomenstalk.com/tips-on-how-to-lose-weight-fast-for-teenage-girls/)
+- [does cardio increase metabolism](https://fitness.allwomenstalk.com/ways-to-crank-up-your-cardio-and-lose-weight/)
+- [some people naturally skinny](https://weightloss.allwomenstalk.com/secrets-of-naturally-thin-people-that-you-can-learn-from/)
+- [slim aisle trend](https://weightloss.allwomenstalk.com/wedding-weight-loss-tips-to-send-you-down-the-aisle-slim/)
+- [how to lose weight in a week without exercise](https://weightloss.allwomenstalk.com/ways-to-lose-weight-in-a-week-without-exercising/)
+- [20 Tips for Losing Weight](https://weightloss.allwomenstalk.com/tips-for-losing-weight-3/)
+- [17 Tips on How to Lose Weight Fast for Teenage Girls](https://weightloss.allwomenstalk.com/tips-on-how-to-lose-weight-fast-for-teenage-girls/)
 
 ## Site Information
 

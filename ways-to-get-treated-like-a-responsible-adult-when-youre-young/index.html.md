@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Be Treated like a Responsible Adult when You're Young ..."
-description: "Give Respect to Get Respect; Take Responsibility for Your Actions; Do Well in School; Get a Job; Don't Let Them down"
+title: "7 Ways to Be Treated like a Responsible Adult when You're Young"
+description: "When you're still in high school or even in college, adults won't always take you seriously."
 url: "https://teen.allwomenstalk.com/ways-to-get-treated-like-a-responsible-adult-when-youre-young/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-08-17"
 ---
 
-# 7 Ways to Be Treated like a Responsible Adult when You're Young ...
+# 7 Ways to Be Treated like a Responsible Adult when You're Young
 
 When you're still in high school or even in college, adults won't always take you seriously. Yes, you're only a few years away from legally being considered an adult, but your parents won't always remember that. They've raised you since you were little, so they're used to looking at you like a child. In order to get them to change that attitude, you'll have to do a few things.
 
@@ -42,18 +42,18 @@ No matter how young you are, you can convince others to treat you like an adult 
 
 ## Related Posts
 
+- [teaching children about charity](https://money.allwomenstalk.com/ways-to-teach-your-kids-about-charitable-donations/)
+- [todler milestones](https://parenting.allwomenstalk.com/exciting-toddler-milestones-to-look-forward-to/)
+- [how to run peaceful with our family](https://inspiration.allwomenstalk.com/simple-ideas-to-keep-your-family-peaceful/)
+- [winnie the pooh toddler](https://movies.allwomenstalk.com/reasons-why-your-child-should-watch-winnie-the-pooh/)
+- [splitting up with a child](https://parenting.allwomenstalk.com/ways-to-make-a-break-up-easier-for-your-children/)
 - [how do kids see the world](https://parenting.allwomenstalk.com/ways-your-child-sees-the-world-that-will-make-you-think/)
 - [how to make kids laugh](https://parenting.allwomenstalk.com/hilarious-things-to-make-your-kids-laugh/)
-- [how to convince your parents to let you wear makeu...](https://teen.allwomenstalk.com/prove-your-parents-wrong-how-to-convince-them-to-give-you-more-responsibility/)
-- [what is something that you appreciate about your p...](https://parenting.allwomenstalk.com/ways-to-appreciate-our-parents-more-while-they-are-still-here/)
 - [nanny business cards](https://parenting.allwomenstalk.com/help-yourself-to-these-lifesaving-hacks-for-when-you-are-babysitting/)
-- [splitting up with a child](https://parenting.allwomenstalk.com/ways-to-make-a-break-up-easier-for-your-children/)
-- [how to run peaceful with our family](https://inspiration.allwomenstalk.com/simple-ideas-to-keep-your-family-peaceful/)
-- [teaching children about charity](https://money.allwomenstalk.com/ways-to-teach-your-kids-about-charitable-donations/)
-- [winnie the pooh toddler](https://movies.allwomenstalk.com/reasons-why-your-child-should-watch-winnie-the-pooh/)
-- [todler milestones](https://parenting.allwomenstalk.com/exciting-toddler-milestones-to-look-forward-to/)
-- [7 Ways to Teach Kids Responsibility ...](https://parenting.allwomenstalk.com/7-ways-to-teach-kids-responsibility/)
-- [7 Ways to Encourage Your Kids to Be Independent .....](https://parenting.allwomenstalk.com/7-ways-to-encourage-your-kids-to-be-independent/)
+- [how to convince your parents to let you wear makeup](https://teen.allwomenstalk.com/prove-your-parents-wrong-how-to-convince-them-to-give-you-more-responsibility/)
+- [what is something that you appreciate about your parents](https://parenting.allwomenstalk.com/ways-to-appreciate-our-parents-more-while-they-are-still-here/)
+- [7 Ways to Teach Kids Responsibility](https://parenting.allwomenstalk.com/7-ways-to-teach-kids-responsibility/)
+- [7 Ways to Encourage Your Kids to Be Independent](https://parenting.allwomenstalk.com/7-ways-to-encourage-your-kids-to-be-independent/)
 
 ## Site Information
 

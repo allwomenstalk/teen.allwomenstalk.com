@@ -1,12 +1,12 @@
 ---
-title: "7 Awesome Things to Look Forward to in College ..."
-description: "Living in a Dorm; Your Class Schedule is Easier than in High School; The Opportunities for a Full Social Life Are Greater; Get Involved in Greek Life"
+title: "7 Awesome Things to Look Forward to in College"
+description: "So you’re off to college or university. Congratulations!"
 url: "https://teen.allwomenstalk.com/awesome-things-to-look-forward-to-in-college/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Awesome Things to Look Forward to in College ...
+# 7 Awesome Things to Look Forward to in College
 
 So you’re off to college or university. Congratulations! This is the start of a great journey and an exciting time of major change in your life. It can be scary at first, but it is still thrilling. There are some truly great adventures and awesome **things to look forward to in college**.
 
@@ -41,18 +41,18 @@ What are you looking forward to the most in college?
 
 ## Related Posts
 
-- [timed essay](https://lifestyle.allwomenstalk.com/writing-college-essays-is-a-phenomenal-waste-of-your-time/)
-- [article about student life](https://lifestyle.allwomenstalk.com/powerful-tips-for-living-a-simple-student-life/)
-- [best way to pass exams](https://lifestyle.allwomenstalk.com/the-ultimate-guide-to-passing-exams/)
-- [pros and cons studying abroad](https://lifestyle.allwomenstalk.com/pros-and-cons-of-getting-your-degree-abroad/)
-- [steps in making time plan](https://lifestyle.allwomenstalk.com/a-three-step-plan-for-student-time-management/)
 - [bene dorm](https://lifestyle.allwomenstalk.com/benefits-of-living-in-a-dorm-at-college/)
+- [steps in making time plan](https://lifestyle.allwomenstalk.com/a-three-step-plan-for-student-time-management/)
+- [article about student life](https://lifestyle.allwomenstalk.com/powerful-tips-for-living-a-simple-student-life/)
+- [timed essay](https://lifestyle.allwomenstalk.com/writing-college-essays-is-a-phenomenal-waste-of-your-time/)
+- [best way to pass exams](https://lifestyle.allwomenstalk.com/the-ultimate-guide-to-passing-exams/)
+- [disadvantages of working and studying at the same time](https://money.allwomenstalk.com/the-pros-and-cons-of-working-while-studying/)
+- [pros and cons studying abroad](https://lifestyle.allwomenstalk.com/pros-and-cons-of-getting-your-degree-abroad/)
 - [how to be that girl in college](https://lifestyle.allwomenstalk.com/how-to-be-the-girl-who-gets-it-all-done-in-college/)
-- [how to deal with getting a bad grade](https://lifestyle.allwomenstalk.com/how-to-deal-with-your-first-bad-grade-in-college/)
-- [disadvantages of working and studying at the same ...](https://money.allwomenstalk.com/the-pros-and-cons-of-working-while-studying/)
 - [why did roberto nevilis create homework](https://lifestyle.allwomenstalk.com/the-history-of-homework/)
-- [7 Electives to Take in College ...](https://allwomenstalk.com/7-electives-to-take-in-college/)
-- [8 Cool Things to do Instead of Going to a College ...](https://lifestyle.allwomenstalk.com/cool-things-to-do-instead-of-going-to-a-college-party/)
+- [how to deal with getting a bad grade](https://lifestyle.allwomenstalk.com/how-to-deal-with-your-first-bad-grade-in-college/)
+- [7 Electives to Take in College](https://allwomenstalk.com/7-electives-to-take-in-college/)
+- [8 Cool Things to do Instead of Going to a College Party](https://lifestyle.allwomenstalk.com/cool-things-to-do-instead-of-going-to-a-college-party/)
 
 ## Site Information
 

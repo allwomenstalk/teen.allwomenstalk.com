@@ -1,12 +1,12 @@
 ---
-title: "Get Some Help with Narrowing down Your College List ..."
-description: "Start with a Large Group of Colleges; Make a Shorter List; Make Sure That the List is Balanced; Write down the Pros and Cons of Each School"
+title: "Get Some Help with Narrowing down Your College List"
+description: "Narrowing down your college list. isn't always easy."
 url: "https://teen.allwomenstalk.com/helpful-tips-for-narrowing-down-your-college-list/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2022-07-28"
 ---
 
-# Get Some Help with Narrowing down Your College List ...
+# Get Some Help with Narrowing down Your College List
 
 Narrowing down your college list. isn't always easy. Most student counselors recommend students to apply to approximately five to eight colleges, because more than that usually doesn’t make sense. If you live in the US you should know that The Education Trust has developed a wonderful and very helpful tool called College Results Online to help students compose a list of colleges to apply to and it also provides a lot of authoritative data in an user-friendly presentation. Visit this site if you want to find out more about the colleges you are interested in. And here are some more helpful tips for narrowing down your college list:
 
@@ -49,17 +49,17 @@ If you’ve been searching for colleges for a while and a lot of schools sound v
 ## Related Posts
 
 - [secret ivy league schools](https://teen.allwomenstalk.com/well-kept-secrets-of-the-ivy-league/)
-- [why do freshman have to live on campus](https://teen.allwomenstalk.com/reasons-to-live-on-campus-freshman-year-of-college/)
-- [7 Natural Ways to Deal with College Stress ...](https://teen.allwomenstalk.com/natural-ways-to-deal-with-college-stress/)
-- [7 Helpful Tips for Getting into Grad School ...](https://lifestyle.allwomenstalk.com/helpful-tips-for-getting-into-grad-school/)
+- [7 Helpful Tips for Getting into Grad School](https://lifestyle.allwomenstalk.com/helpful-tips-for-getting-into-grad-school/)
+- [7 Natural Ways to Deal with College Stress](https://teen.allwomenstalk.com/natural-ways-to-deal-with-college-stress/)
 - ["appreciate your time"](https://lifestyle.allwomenstalk.com/reasons-why-you-should-appreciate-your-time-at-university/)
-- [Thought-provoking Points to Consider if You're Thi...](https://lifestyle.allwomenstalk.com/points-to-consider-if-youre-thinking-of-dropping-out-of-college/)
-- [Are You Prepared to Get Your Master's Degree? ...](https://lifestyle.allwomenstalk.com/things-to-know-about-taking-a-masters-degree/)
-- [Have You Thought about Pursuing the Hottest Colleg...](https://teen.allwomenstalk.com/hot-college-majors-that-you-should-consider/)
-- [Keep Calm and Grade on: Dealing with Exam Nerves s...](https://teen.allwomenstalk.com/tips-for-dealing-with-exam-nerves-so-you-can-succeed/)
-- [7 Things You Wish You Knew about Money in College ...](https://money.allwomenstalk.com/things-you-wish-you-knew-about-money-in-college/)
-- [10 Ways to Choose a College ...](https://allwomenstalk.com/10-ways-to-choose-a-college/)
-- [8 Ways to Prep for College ...](https://allwomenstalk.com/8-ways-to-prep-for-college/)
+- [Are You Prepared to Get Your Master's Degree?](https://lifestyle.allwomenstalk.com/things-to-know-about-taking-a-masters-degree/)
+- [Have You Thought about Pursuing the Hottest College Majors?](https://teen.allwomenstalk.com/hot-college-majors-that-you-should-consider/)
+- [why do freshman have to live on campus](https://teen.allwomenstalk.com/reasons-to-live-on-campus-freshman-year-of-college/)
+- [7 Things You Wish You Knew about Money in College](https://money.allwomenstalk.com/things-you-wish-you-knew-about-money-in-college/)
+- [Thought-provoking Points to Consider if You're Thinking of Dropping out of College](https://lifestyle.allwomenstalk.com/points-to-consider-if-youre-thinking-of-dropping-out-of-college/)
+- [Keep Calm and Grade on: Dealing with Exam Nerves so You Can Succeed](https://teen.allwomenstalk.com/tips-for-dealing-with-exam-nerves-so-you-can-succeed/)
+- [10 Ways to Choose a College](https://allwomenstalk.com/10-ways-to-choose-a-college/)
+- [8 Ways to Prep for College](https://allwomenstalk.com/8-ways-to-prep-for-college/)
 
 ## Site Information
 

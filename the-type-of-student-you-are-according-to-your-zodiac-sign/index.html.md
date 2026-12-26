@@ -1,12 +1,12 @@
 ---
-title: "The Type of Student You Are According to Your Zodiac Sign ..."
-description: "Aries; Taurus; Gemini; Cancer; Leo"
+title: "The Type of Student You Are According to Your Zodiac Sign"
+description: "Isn’t it weird, considering that there are only so many classes you can take at school, that people can turn out to be such different students?"
 url: "https://teen.allwomenstalk.com/the-type-of-student-you-are-according-to-your-zodiac-sign/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-09-11"
 ---
 
-# The Type of Student You Are According to Your Zodiac Sign ...
+# The Type of Student You Are According to Your Zodiac Sign
 
 Isn’t it weird, considering that there are only so many classes you can take at school, that people can turn out to be such different students? Some people love school, some people hate it, some people try super hard, some people just coast along with any effort at all. No matter what kind of experience you have over the course of your education, the one thing that we can all agree on is that when you are in the middle of it, school can either be the best time of your life or the worst! Here is **what type of student you are according to your zodiac sign**.
 
@@ -60,18 +60,18 @@ You just see school as one step on the road to a better future, and you treat it
 
 ## Related Posts
 
-- [best celebrity perfumes](https://perfumes.allwomenstalk.com/the-best-celebrity-perfume-for-your-zodiac-sign/)
-- [faith hill zodiac sign](https://inspiration.allwomenstalk.com/the-most-common-lie-your-zodiac-sign-tells/)
-- [simple gold eyeshadow looks](https://makeup.allwomenstalk.com/the-best-eyeshadow-look-for-your-zodiac-sign/)
-- [most missed zodiac sign](https://love.allwomenstalk.com/what-your-ex-misses-about-you-according-to-your-zodiac-sign/)
-- [15 Things Only People Who Seriously Identify with ...](https://lifestyle.allwomenstalk.com/things-only-people-who-seriously-identify-with-their-zodiac-signs-understand/)
-- [zodiac signs with deep voice](https://inspiration.allwomenstalk.com/how-you-sabotage-your-own-life-according-to-your-zodiac-sign/)
-- [what is the most confident zodiac sign](https://inspiration.allwomenstalk.com/how-to-be-more-confident-according-to-your-zodiac-sign/)
-- [what should scorpio be for halloween](https://lifestyle.allwomenstalk.com/which-halloween-costume-you-should-wear-according-to-your-zodiac-sign/)
 - [capricorn starbucks drink](https://food.allwomenstalk.com/the-starbucks-drink-you-are-according-to-your-zodiac-sign/)
+- [15 Things Only People Who Seriously Identify with Their Zodiac Signs Understand](https://lifestyle.allwomenstalk.com/things-only-people-who-seriously-identify-with-their-zodiac-signs-understand/)
+- [simple gold eyeshadow looks](https://makeup.allwomenstalk.com/the-best-eyeshadow-look-for-your-zodiac-sign/)
 - [weight zodiac sign](https://weightloss.allwomenstalk.com/the-best-weight-loss-tips-for-your-zodiac-sign/)
-- [Your Flirting Style According to Your Zodiac Sign ...](https://love.allwomenstalk.com/your-flirting-style-according-to-your-zodiac-sign/)
-- [Your Biggest Career Strength According to Your Zod...](https://money.allwomenstalk.com/your-biggest-career-strength-according-to-your-zodiac-sign/)
+- [what is the most confident zodiac sign](https://inspiration.allwomenstalk.com/how-to-be-more-confident-according-to-your-zodiac-sign/)
+- [most missed zodiac sign](https://love.allwomenstalk.com/what-your-ex-misses-about-you-according-to-your-zodiac-sign/)
+- [faith hill zodiac sign](https://inspiration.allwomenstalk.com/the-most-common-lie-your-zodiac-sign-tells/)
+- [best celebrity perfumes](https://perfumes.allwomenstalk.com/the-best-celebrity-perfume-for-your-zodiac-sign/)
+- [what should scorpio be for halloween](https://lifestyle.allwomenstalk.com/which-halloween-costume-you-should-wear-according-to-your-zodiac-sign/)
+- [zodiac signs with deep voice](https://inspiration.allwomenstalk.com/how-you-sabotage-your-own-life-according-to-your-zodiac-sign/)
+- [Your Flirting Style According to Your Zodiac Sign](https://love.allwomenstalk.com/your-flirting-style-according-to-your-zodiac-sign/)
+- [Your Biggest Career Strength According to Your Zodiac Sign](https://money.allwomenstalk.com/your-biggest-career-strength-according-to-your-zodiac-sign/)
 
 ## Site Information
 

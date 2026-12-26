@@ -1,12 +1,12 @@
 ---
-title: "7 Helpful Tips for Public Speaking and Class Presentations ..."
-description: "Know Your Stuff; Practice Makes Perfect; Address Your Audience; Speak Slowly; Create Confidence"
+title: "7 Helpful Tips for Public Speaking and Class Presentations"
+description: "When your teacher assigns a class presentation or your boss asks you to speak for the company, you should use the following tips for public speaking."
 url: "https://teen.allwomenstalk.com/helpful-tips-for-public-speaking-and-class-presentations/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Helpful Tips for Public Speaking and Class Presentations ...
+# 7 Helpful Tips for Public Speaking and Class Presentations
 
 When your teacher assigns a class presentation or your boss asks you to speak for the company, you should use the following tips for public speaking. Most people are terrified of giving a speech in front of a crowd. If you’re worried about stumbling over your words or making a fool of yourself, use these tips for public speaking:
 
@@ -42,18 +42,18 @@ Public speaking is nerve-wracking. What do you do to calm down before getting up
 
 ## Related Posts
 
-- [what is improper formatting](https://lifestyle.allwomenstalk.com/rules-of-email-etiquette/)
-- [7 Tips on How to Get the Engagement Ring You Want ...](https://wedding.allwomenstalk.com/tips-on-how-to-get-the-engagement-ring-you-want/)
-- [7 Tips on How to Make the Most of Pinterest ...](https://lifestyle.allwomenstalk.com/tips-on-how-to-make-the-most-of-pinterest/)
-- [7 Steps to an Effective Handshake ...](https://lifestyle.allwomenstalk.com/important-steps-to-have-an-effective-handshake/)
-- [7 Tips on How to Make Your Dream Board ...](https://diy.allwomenstalk.com/tips-on-how-to-make-your-dream-board/)
-- [7 Tips for Improving Your Running Time in No Time ...](https://running.allwomenstalk.com/tips-for-improving-your-running-time-in-no-time/)
 - [how to choose a sewing machine](https://diy.allwomenstalk.com/tips-to-help-you-choose-a-sewing-machine/)
+- [what is improper formatting](https://lifestyle.allwomenstalk.com/rules-of-email-etiquette/)
+- [7 Tips for Improving Your Running Time in No Time](https://running.allwomenstalk.com/tips-for-improving-your-running-time-in-no-time/)
 - [how to be approachable](https://love.allwomenstalk.com/extremely-helpful-tips-on-how-to-be-approachable/)
+- [7 Steps to an Effective Handshake](https://lifestyle.allwomenstalk.com/important-steps-to-have-an-effective-handshake/)
 - [oscars party ideas](https://movies.allwomenstalk.com/tips-to-throwing-a-great-oscars-party/)
-- [9 Super Cool Tips to Take Away from the Juice Gene...](https://health.allwomenstalk.com/super-cool-tips-to-take-away-from-the-juice-generation/)
-- [7 Tips on Public Speaking ...](https://allwomenstalk.com/7-tips-on-public-speaking/)
-- [8 Useful Tips for Public Speaking ...](https://allwomenstalk.com/8-useful-tips-for-public-speaking/)
+- [7 Tips on How to Make Your Dream Board](https://diy.allwomenstalk.com/tips-on-how-to-make-your-dream-board/)
+- [7 Tips on How to Make the Most of Pinterest](https://lifestyle.allwomenstalk.com/tips-on-how-to-make-the-most-of-pinterest/)
+- [9 Super Cool Tips to Take Away from the Juice Generation](https://health.allwomenstalk.com/super-cool-tips-to-take-away-from-the-juice-generation/)
+- [7 Tips on How to Get the Engagement Ring You Want](https://wedding.allwomenstalk.com/tips-on-how-to-get-the-engagement-ring-you-want/)
+- [7 Tips on Public Speaking](https://allwomenstalk.com/7-tips-on-public-speaking/)
+- [8 Useful Tips for Public Speaking](https://allwomenstalk.com/8-useful-tips-for-public-speaking/)
 
 ## Site Information
 

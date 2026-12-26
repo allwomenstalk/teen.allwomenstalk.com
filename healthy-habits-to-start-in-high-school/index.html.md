@@ -1,12 +1,12 @@
 ---
-title: "9 Healthy Habits to Start in High School ..."
-description: "Eating Breakfast; Exercising; Saving Money; Eating Healthy; Cleaning Your Room"
+title: "9 Healthy Habits to Start in High School"
+description: "Among all the homework, socializing, and learning you’re doing, it’s important keep in mind a few healthy habits to start in high school."
 url: "https://teen.allwomenstalk.com/healthy-habits-to-start-in-high-school/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2014-03-07"
 ---
 
-# 9 Healthy Habits to Start in High School ...
+# 9 Healthy Habits to Start in High School
 
 Among all the homework, socializing, and learning you’re doing, it’s important keep in mind a few healthy habits to start in high school. The longer you do something, the longer it sticks, so if you want to live a healthy lifestyle you should start now. You’ll need to make a few sacrifices here and there, but when you follow these healthy habits to start in high school you’ll feel and look better. Not just now, but for the rest of your life!
 
@@ -50,18 +50,18 @@ Your teenage years are a crucial part of your life, and the way you act now heav
 
 ## Related Posts
 
-- [things to look forward to in college](https://teen.allwomenstalk.com/thrilling-things-to-look-forward-to-in-college/)
-- [safety tips for teenage girl](https://teen.allwomenstalk.com/tips-for-staying-safe-in-high-school/)
 - [pros and cons of a community college](https://teen.allwomenstalk.com/pros-and-cons-of-community-college/)
-- [how to pledge a sorority](https://teen.allwomenstalk.com/things-i-wish-i-knew-when-i-was-pledging-a-sorority/)
-- [when was pi phi founded](https://teen.allwomenstalk.com/national-sororities-to-consider-rushing/)
-- [best way to organize school work](https://teen.allwomenstalk.com/ways-to-organize-college-work/)
 - [what has my school taught me essay](https://teen.allwomenstalk.com/important-lessons-high-school-taught-me/)
 - [9 things in the world](https://teen.allwomenstalk.com/things-i-wish-i-knew-about-the-real-world-in-university/)
-- [how to stand out in your college application](https://teen.allwomenstalk.com/ways-to-make-your-college-application-stand-out/)
+- [how to pledge a sorority](https://teen.allwomenstalk.com/things-i-wish-i-knew-when-i-was-pledging-a-sorority/)
+- [best way to organize school work](https://teen.allwomenstalk.com/ways-to-organize-college-work/)
+- [safety tips for teenage girl](https://teen.allwomenstalk.com/tips-for-staying-safe-in-high-school/)
+- [things to look forward to in college](https://teen.allwomenstalk.com/thrilling-things-to-look-forward-to-in-college/)
 - [how to ace this class](https://teen.allwomenstalk.com/ways-to-ace-a-difficult-class/)
-- [10 Healthy Habits to Start in College ...](https://lifestyle.allwomenstalk.com/healthy-habits-to-start-in-college/)
-- [10 General Tips for High School Girls ...](https://allwomenstalk.com/10-general-tips-for-high-school-girls/)
+- [when was pi phi founded](https://teen.allwomenstalk.com/national-sororities-to-consider-rushing/)
+- [how to stand out in your college application](https://teen.allwomenstalk.com/ways-to-make-your-college-application-stand-out/)
+- [10 Healthy Habits to Start in College](https://lifestyle.allwomenstalk.com/healthy-habits-to-start-in-college/)
+- [10 General Tips for High School Girls](https://allwomenstalk.com/10-general-tips-for-high-school-girls/)
 
 ## Site Information
 

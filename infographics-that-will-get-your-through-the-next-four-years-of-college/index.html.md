@@ -1,12 +1,12 @@
 ---
-title: "Survive Your Next 4 Years in College like a Rockstar with These Infographics ..."
-description: "Dorm Room Hacks; Top Tricks for College; Study Tips to Guarantee Success; College Textbook Advice; It's Finals Time"
+title: "Survive Your Next 4 Years in College like a Rockstar with These Infographics"
+description: "College is a whole new world and if you're about to embark on this adventure, it's nice to have all the help you can get."
 url: "https://teen.allwomenstalk.com/infographics-that-will-get-your-through-the-next-four-years-of-college/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2018-10-30"
 ---
 
-# Survive Your Next 4 Years in College like a Rockstar with These Infographics ...
+# Survive Your Next 4 Years in College like a Rockstar with These Infographics
 
 College is a whole new world and if you're about to embark on this adventure, it's nice to have all the help you can get. From navigating financial aid to eating healthy to getting your homework done, there are a lot of challenges you will face while living on campus. Having these handy infographics at your fingertips can help you overcome any hurdle that comes your way. Here's to a college experience you will never forget because it's so awesome!
 
@@ -184,18 +184,18 @@ What do you love most about being in college? Which of these infographics is goi
 
 ## Related Posts
 
-- [life hacks for college students](https://lifestyle.allwomenstalk.com/lifesaving-life-hacks-for-college-students/)
-- [what to follow on twitter](https://apps.allwomenstalk.com/most-fun-and-useful-twitter-accounts-for-students-to-follow/)
+- [why are freshman hated](https://teen.allwomenstalk.com/everything-i-wish-i-knew-about-high-school-social-life-my-freshman-year/)
 - [leaving my friends](https://teen.allwomenstalk.com/how-to-survive-when-all-of-your-friends-are-away-at-college/)
+- [life hacks for college students](https://lifestyle.allwomenstalk.com/lifesaving-life-hacks-for-college-students/)
 - [college surveys for money](https://money.allwomenstalk.com/online-surveys-thatll-help-struggling-college-students-make-money/)
 - [dating mistakes to avoid](https://love.allwomenstalk.com/dating-mistakes-to-avoid-making-in-college/)
-- [why are freshman hated](https://teen.allwomenstalk.com/everything-i-wish-i-knew-about-high-school-social-life-my-freshman-year/)
-- [how to make the week go by fast](https://teen.allwomenstalk.com/how-to-make-the-school-week-go-by-faster/)
-- [select the correct answer. identify the place show...](https://apps.allwomenstalk.com/apps-thatll-make-college-a-total-breeze/)
 - [get schooled online free](https://lifestyle.allwomenstalk.com/ways-to-get-schooled-online/)
 - [bs essay](https://teen.allwomenstalk.com/how-to-bs-an-essay-and-still-get-an-a/)
-- [7 Easy Ways to Make Money in College without Worki...](https://money.allwomenstalk.com/easy-ways-to-make-money-in-college-without-working-your-life-away/)
-- [Things You Need to do before Heading off to Colleg...](https://teen.allwomenstalk.com/things-to-do-before-heading-off-to-college/)
+- [select the correct answer. identify the place shown in the picture. a. machu picchu b. copán c. teotihuacán d. la sagrada familia](https://apps.allwomenstalk.com/apps-thatll-make-college-a-total-breeze/)
+- [how to make the week go by fast](https://teen.allwomenstalk.com/how-to-make-the-school-week-go-by-faster/)
+- [what to follow on twitter](https://apps.allwomenstalk.com/most-fun-and-useful-twitter-accounts-for-students-to-follow/)
+- [7 Easy Ways to Make Money in College without Working Your Life Away](https://money.allwomenstalk.com/easy-ways-to-make-money-in-college-without-working-your-life-away/)
+- [Things You Need to do before Heading off to College](https://teen.allwomenstalk.com/things-to-do-before-heading-off-to-college/)
 
 ## Site Information
 

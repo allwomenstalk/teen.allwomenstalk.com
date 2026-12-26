@@ -1,12 +1,12 @@
 ---
-title: "7 Reliable Majors to Pursue when You're Unsure of What You Want to do after College ..."
-description: "Communications; Business Administration; Marketing Research; Psychology; Computer Science"
+title: "7 Reliable Majors to Pursue when You're Unsure of What You Want to do after College"
+description: "For many students, college is just around the corner, so it’s time to decide on some reliable majors to pursue once you attend your University."
 url: "https://teen.allwomenstalk.com/reliable-majors-to-pursue-when-youre-unsure-of-what-you-want-to-do-after-college/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# 7 Reliable Majors to Pursue when You're Unsure of What You Want to do after College ...
+# 7 Reliable Majors to Pursue when You're Unsure of What You Want to do after College
 
 For many students, college is just around the corner, so it’s time to decide on some reliable majors to pursue once you attend your University. If you’re unsure of what you want to do after college, it can be pretty difficult to select a major. But some reliable majors to pursue can help nudge you in the direction you want to go, provide you with an incredible college experience, and offer high chances of landing a job after graduation.
 
@@ -57,17 +57,17 @@ College is all about trying new things, so if you apply to any one of these majo
 ## Related Posts
 
 - [college companies](https://teen.allwomenstalk.com/great-companies-started-by-college-students/)
-- [balancing school and work](https://teen.allwomenstalk.com/tips-for-balancing-work-and-school/)
+- [change my reputation](https://teen.allwomenstalk.com/ways-to-shake-up-your-reputation-in-high-school/)
+- [kirkcaldy college](https://teen.allwomenstalk.com/crazy-college-traditions-that-will-make-you-go-hmmm/)
 - [questions to ask during sorority recruitment](https://teen.allwomenstalk.com/commonly-asked-questions-during-sorority-recruitment/)
+- [what to do as a senior in high school](https://teen.allwomenstalk.com/useful-tips-for-when-you-are-a-senior-in-high-school/)
+- [balancing school and work](https://teen.allwomenstalk.com/tips-for-balancing-work-and-school/)
 - [morton high school teachers](https://teen.allwomenstalk.com/types-of-teachers-you-will-have-in-high-school-and-how-to-deal-with-them/)
 - [second semester high school](https://teen.allwomenstalk.com/things-only-second-semester-senior-can-understand/)
 - [fun things to do with besties](https://teen.allwomenstalk.com/things-to-do-with-your-best-friend-the-day-before-you-leave-for-college/)
-- [change my reputation](https://teen.allwomenstalk.com/ways-to-shake-up-your-reputation-in-high-school/)
 - [games for students in college](https://lifestyle.allwomenstalk.com/great-board-games-for-college-students/)
-- [kirkcaldy college](https://teen.allwomenstalk.com/crazy-college-traditions-that-will-make-you-go-hmmm/)
-- [what to do as a senior in high school](https://teen.allwomenstalk.com/useful-tips-for-when-you-are-a-senior-in-high-school/)
-- [7 Things to do after Your High School Graduation ....](https://allwomenstalk.com/7-things-to-do-after-graduation/)
-- [8 Reasons to Go to College ...](https://allwomenstalk.com/8-reasons-to-go-to-college/)
+- [7 Things to do after Your High School Graduation](https://allwomenstalk.com/7-things-to-do-after-graduation/)
+- [8 Reasons to Go to College](https://allwomenstalk.com/8-reasons-to-go-to-college/)
 
 ## Site Information
 

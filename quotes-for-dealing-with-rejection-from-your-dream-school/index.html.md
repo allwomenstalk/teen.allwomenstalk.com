@@ -1,12 +1,12 @@
 ---
-title: "7 Quotes for Dealing with Rejection from Your Dream School ..."
-description: "Isaac Asimov; Liam Neeson; Bo Bennett; Mark Twain; James Lee Burke"
+title: "7 Quotes for Dealing with Rejection from Your Dream School"
+description: "No one said that dealing with rejection from your dream school would be easy."
 url: "https://teen.allwomenstalk.com/quotes-for-dealing-with-rejection-from-your-dream-school/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Quotes for Dealing with Rejection from Your Dream School ...
+# 7 Quotes for Dealing with Rejection from Your Dream School
 
 No one said that dealing with rejection from your dream school would be easy. It means swallowing a lot of difficult emotions, facing your fears, and, in a way, accepting defeat. But remember that when you're dealing with rejection from your dream school, all hope is not lost! So reflect on these quotes when you're struggling to handle the awful feelings that come with rejection letters.
 
@@ -56,18 +56,18 @@ I am currently in the throes of college application season, so I know how stress
 
 ## Related Posts
 
-- [quote about enduring](https://inspiration.allwomenstalk.com/enduring-quotes-from-great-literature/)
+- [bill gates quote](https://inspiration.allwomenstalk.com/inspiring-bill-gates-quotes-that-will-teach-you-valuable-life-lessons/)
+- [the right opinion](https://inspiration.allwomenstalk.com/quotes-about-not-letting-others-opinions-bother-you/)
 - [christmas together quotes](https://love.allwomenstalk.com/quotes-about-christmas-love-and-cheer/)
 - [unmarried woman quotes funny](https://funny.allwomenstalk.com/funny-quotes-for-all-the-single-ladies/)
-- [the right opinion](https://inspiration.allwomenstalk.com/quotes-about-not-letting-others-opinions-bother-you/)
-- [value life quotes](https://inspiration.allwomenstalk.com/quotes-to-convince-you-your-life-is-valuable/)
-- [bill gates quote](https://inspiration.allwomenstalk.com/inspiring-bill-gates-quotes-that-will-teach-you-valuable-life-lessons/)
 - [louis ck paris](https://inspiration.allwomenstalk.com/surprisingly-inspirational-louis-ck-quotes/)
-- [warren buffett famous quotes](https://inspiration.allwomenstalk.com/quotes-from-warren-buffett-that-will-teach-you-how-to-be-successful/)
-- [you look good even on your worst days](https://beauty.allwomenstalk.com/ways-to-feel-beautiful-even-on-your-worst-day/)
+- [quote about enduring](https://inspiration.allwomenstalk.com/enduring-quotes-from-great-literature/)
 - [motivational quotes on finishing strong](https://inspiration.allwomenstalk.com/inspiring-quotes-thatll-get-you-to-the-finish-line/)
-- [8 Tips for College Students ...](https://allwomenstalk.com/8-tips-for-college-students/)
-- [7 Tips on Finding Motivation to Go to College ...](https://allwomenstalk.com/7-tips-on-finding-motivation-to-go-to-college/)
+- [you look good even on your worst days](https://beauty.allwomenstalk.com/ways-to-feel-beautiful-even-on-your-worst-day/)
+- [warren buffett famous quotes](https://inspiration.allwomenstalk.com/quotes-from-warren-buffett-that-will-teach-you-how-to-be-successful/)
+- [value life quotes](https://inspiration.allwomenstalk.com/quotes-to-convince-you-your-life-is-valuable/)
+- [8 Tips for College Students](https://allwomenstalk.com/8-tips-for-college-students/)
+- [7 Tips on Finding Motivation to Go to College](https://allwomenstalk.com/7-tips-on-finding-motivation-to-go-to-college/)
 
 ## Site Information
 

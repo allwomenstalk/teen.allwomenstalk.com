@@ -1,12 +1,12 @@
 ---
-title: "7 Health Tips for Teens to Follow This Year ..."
-description: "Avoid Refined Sugar; Eat Fish; Avoid Fast Food; Be Active; Don’t Go on a Diet"
+title: "7 Health Tips for Teens to Follow This Year"
+description: "Certain health tips for teens can make all the difference in your mood, weight, immune system and more."
 url: "https://teen.allwomenstalk.com/health-tips-for-teens-to-follow-this-year/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2022-01-31"
 ---
 
-# 7 Health Tips for Teens to Follow This Year ...
+# 7 Health Tips for Teens to Follow This Year
 
 Certain health tips for teens can make all the difference in your mood, weight, immune system and more. As a teen, I had no idea how to take care of myself, regardless that my parents were fantastic role models. Unfortunately, I grew up in the South where our diet wasn’t only unhealthy, but also the positive mentality about fitness and exercise was lacking back in my day. If we had a cold or flu, we popped a pill and went on with life. Later, in my adult years, I learned the best ways to take care of myself, and these are some things I wish I’d known in my teens, or paid more attention to. Consider these health tips for teens and hopefully you’ll be just a bit healthier this year if you put them into practice!
 
@@ -42,18 +42,18 @@ I had a fantastic teenage life, and so many wonderful memories, but if I could g
 
 ## Related Posts
 
-- [rainbow color food items](https://food.allwomenstalk.com/ways-to-eat-a-rainbow/)
-- [excuses for skipping](https://health.allwomenstalk.com/excuses-for-skipping-breakfast-and-how-to-overcome-that/)
-- [how does your family affect your diet?](https://diet.allwomenstalk.com/ways-your-family-affects-your-dieting-habits/)
-- [is olive oil bad for ibs](https://food.allwomenstalk.com/cooking-tips-for-minimizing-ibs-symptoms/)
-- [heal relationship with food](https://diet.allwomenstalk.com/ways-to-heal-your-broken-relationship-with-food/)
-- [best way to get your greens](https://food.allwomenstalk.com/ways-to-get-more-greens-in-your-diet/)
-- [how to control your drinking on a night out](https://lifestyle.allwomenstalk.com/ways-to-control-your-alcohol-intake-and-still-have-great-nights-out/)
 - [ways to eat fiber](https://food.allwomenstalk.com/easy-ways-to-eat-fiber-every-single-day/)
-- [what to do when overeat](https://weightloss.allwomenstalk.com/things-to-do-after-you-overeat/)
+- [rainbow color food items](https://food.allwomenstalk.com/ways-to-eat-a-rainbow/)
+- [how to control your drinking on a night out](https://lifestyle.allwomenstalk.com/ways-to-control-your-alcohol-intake-and-still-have-great-nights-out/)
+- [heal relationship with food](https://diet.allwomenstalk.com/ways-to-heal-your-broken-relationship-with-food/)
+- [how does your family affect your diet?](https://diet.allwomenstalk.com/ways-your-family-affects-your-dieting-habits/)
+- [excuses for skipping](https://health.allwomenstalk.com/excuses-for-skipping-breakfast-and-how-to-overcome-that/)
 - [italian songs about food](https://food.allwomenstalk.com/ways-to-make-italian-food-healthier/)
-- [7 Healthy Habits to Teach Your Children ...](https://parenting.allwomenstalk.com/7-healthy-habits-to-teach-your-children/)
-- [7 Tips to Encourage Healthy Living in Your Kids .....](https://health.allwomenstalk.com/7-tips-to-encourage-healthy-living-in-your-kids/)
+- [best way to get your greens](https://food.allwomenstalk.com/ways-to-get-more-greens-in-your-diet/)
+- [is olive oil bad for ibs](https://food.allwomenstalk.com/cooking-tips-for-minimizing-ibs-symptoms/)
+- [what to do when overeat](https://weightloss.allwomenstalk.com/things-to-do-after-you-overeat/)
+- [7 Healthy Habits to Teach Your Children](https://parenting.allwomenstalk.com/7-healthy-habits-to-teach-your-children/)
+- [7 Tips to Encourage Healthy Living in Your Kids](https://health.allwomenstalk.com/7-tips-to-encourage-healthy-living-in-your-kids/)
 
 ## Site Information
 

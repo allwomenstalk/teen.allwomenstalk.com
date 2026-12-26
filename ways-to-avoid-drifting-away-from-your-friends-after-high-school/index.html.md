@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Avoid Drifting Away from Your Friends after High School ..."
-description: "Make the Commitment; Have a Goodbye Party; Update Your Social Media; Make Time for Each Other; Respect Your Space"
+title: "7 Ways to Avoid Drifting Away from Your Friends after High School"
+description: "Right now you may think you'll never need to know any ways to avoid drifting away from your friends after high school, college, or even a move."
 url: "https://teen.allwomenstalk.com/ways-to-avoid-drifting-away-from-your-friends-after-high-school/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2014-05-27"
 ---
 
-# 7 Ways to Avoid Drifting Away from Your Friends after High School ...
+# 7 Ways to Avoid Drifting Away from Your Friends after High School
 
 Right now you may think you'll never need to know any ways to avoid drifting away from your friends after high school, college, or even a move. However, it's tragically easy for friendships to fade, even though we now have more ways to stay in touch than we've ever enjoyed before. Time moves on and life happens. There aren't enough hours in a day for college, jobs, and forging new friendships, so it becomes easier and easier to write fewer letters, make fewer phone calls, and send fewer texts. For those of you starting new adventures over the summer, cherish your friendships, and make use of the best ways to avoid drifting away from your friends after a new transition.
 
@@ -42,18 +42,18 @@ I'm getting in touch with many of my high school friends, and over a decade late
 
 ## Related Posts
 
-- [what do senior dues cover](https://teen.allwomenstalk.com/things-you-need-to-save-up-for-your-senior-year-of-high-school/)
-- [how to prepare for university mentally](https://teen.allwomenstalk.com/things-to-mentally-prepare-yourself-for-before-you-start-college/)
-- [what are you most excited for when thinking about ...](https://teen.allwomenstalk.com/reasons-to-be-excited-for-college/)
-- [how to have a good senior year](https://teen.allwomenstalk.com/ways-to-make-senior-year-the-best-year/)
-- [how to further your education](https://inspiration.allwomenstalk.com/inexpensive-ways-to-continue-your-education-outside-of-school/)
-- [as a student what decision do you regret the most](https://teen.allwomenstalk.com/high-school-regrets-to-avoid/)
-- [what is self expression?](https://teen.allwomenstalk.com/forms-of-self-expression-to-try-in-high-school/)
 - [staying focused in school](https://teen.allwomenstalk.com/tips-for-staying-focused-in-class/)
+- [what are you most excited for when thinking about attending college?](https://teen.allwomenstalk.com/reasons-to-be-excited-for-college/)
 - [advice for high school graduates](https://teen.allwomenstalk.com/pieces-of-advice-for-high-school-graduates/)
 - [reasons why not to go to college](https://inspiration.allwomenstalk.com/wrong-reasons-for-going-to-college-that-you-should-consider/)
-- [7 Ways to Be a Great Friend ...](https://allwomenstalk.com/7-ways-to-be-a-great-friend/)
-- [7 Ways to Stay Close across the Miles ...](https://allwomenstalk.com/7-ways-to-stay-close-across-the-miles/)
+- [how to prepare for university mentally](https://teen.allwomenstalk.com/things-to-mentally-prepare-yourself-for-before-you-start-college/)
+- [how to have a good senior year](https://teen.allwomenstalk.com/ways-to-make-senior-year-the-best-year/)
+- [what is self expression?](https://teen.allwomenstalk.com/forms-of-self-expression-to-try-in-high-school/)
+- [as a student what decision do you regret the most](https://teen.allwomenstalk.com/high-school-regrets-to-avoid/)
+- [how to further your education](https://inspiration.allwomenstalk.com/inexpensive-ways-to-continue-your-education-outside-of-school/)
+- [what do senior dues cover](https://teen.allwomenstalk.com/things-you-need-to-save-up-for-your-senior-year-of-high-school/)
+- [7 Ways to Be a Great Friend](https://allwomenstalk.com/7-ways-to-be-a-great-friend/)
+- [7 Ways to Stay Close across the Miles](https://allwomenstalk.com/7-ways-to-stay-close-across-the-miles/)
 
 ## Site Information
 

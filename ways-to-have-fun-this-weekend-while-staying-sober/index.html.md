@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Have Fun This Weekend While Staying Sober ..."
-description: "Girls Night in; Dine in Theaters; Go Bowling; Have a Game Night; Cross Something off Your Bucket List"
+title: "7 Ways to Have Fun This Weekend While Staying Sober"
+description: "Believe it or not, there are so many ways to have fun this weekend without having to go out and drink all night!"
 url: "https://teen.allwomenstalk.com/ways-to-have-fun-this-weekend-while-staying-sober/"
 category: "teen"
-last_updated: "2026-12-20"
+last_updated: "2014-04-17"
 ---
 
-# 7 Ways to Have Fun This Weekend While Staying Sober ...
+# 7 Ways to Have Fun This Weekend While Staying Sober
 
 Believe it or not, there are so many ways to have fun this weekend without having to go out and drink all night! Take a look at this list and then invite a bunch of your friends to join you. You'll be surprised at how much you'll have! After all, nothing beats being surrounded by great company, right? Check out some of the cool ways to have fun this weekend while staying sober!
 
@@ -42,18 +42,18 @@ Well, there you have it! Who knew there were so many cool ways to have fun witho
 
 ## Related Posts
 
-- [what to do at the weekend](https://lifestyle.allwomenstalk.com/useful-activities-for-a-weekend-at-home/)
-- [minor things in thailand](https://travel.allwomenstalk.com/amazing-little-things-to-try-in-thailand/)
-- [fun website when bored](https://funny.allwomenstalk.com/fun-interactive-websites-for-when-youre-bored/)
-- [grocery line](https://lifestyle.allwomenstalk.com/things-to-do-while-waiting-in-the-supermarket-checkout-line/)
 - [unisex birthday party themes](https://parenting.allwomenstalk.com/first-birthday-party-themes-for-your-little-cutie/)
-- [how to welcome someone from another country](https://travel.allwomenstalk.com/great-ways-to-make-new-friends-in-a-new-country/)
+- [minor things in thailand](https://travel.allwomenstalk.com/amazing-little-things-to-try-in-thailand/)
 - [fundraisers that make alot of money](https://money.allwomenstalk.com/fundraiser-ideas-to-raise-money-quickly/)
-- [which charity should i fundraise for](https://money.allwomenstalk.com/charity-fundraisers-you-should-try/)
 - [types of couple dancing](https://fitness.allwomenstalk.com/types-of-partner-dancing-to-try-out/)
+- [which charity should i fundraise for](https://money.allwomenstalk.com/charity-fundraisers-you-should-try/)
+- [how to welcome someone from another country](https://travel.allwomenstalk.com/great-ways-to-make-new-friends-in-a-new-country/)
 - [oceans promise](https://lifestyle.allwomenstalk.com/ways-to-celebrate-world-oceans-day-june-6th/)
-- [7 Ways to Have Fun during a Power Outage ...](https://allwomenstalk.com/7-ways-to-have-fun-during-a-power-outage/)
-- [7 Ways to Enjoy Life More ...](https://allwomenstalk.com/7-ways-to-enjoy-life-more/)
+- [what to do at the weekend](https://lifestyle.allwomenstalk.com/useful-activities-for-a-weekend-at-home/)
+- [grocery line](https://lifestyle.allwomenstalk.com/things-to-do-while-waiting-in-the-supermarket-checkout-line/)
+- [fun website when bored](https://funny.allwomenstalk.com/fun-interactive-websites-for-when-youre-bored/)
+- [7 Ways to Have Fun during a Power Outage](https://allwomenstalk.com/7-ways-to-have-fun-during-a-power-outage/)
+- [7 Ways to Enjoy Life More](https://allwomenstalk.com/7-ways-to-enjoy-life-more/)
 
 ## Site Information
 
