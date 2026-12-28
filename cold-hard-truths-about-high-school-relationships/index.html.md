@@ -3,7 +3,7 @@ title: "7 Cold Hard Truths about High School Relationships"
 description: "High school is rough, especially when it comes to relationships. That's why you shouldn't get too upset whenever you suffer from a breakup."
 url: "https://teen.allwomenstalk.com/cold-hard-truths-about-high-school-relationships/"
 category: "teen"
-last_updated: "2024-03-28"
+last_updated: "2026-12-28"
 ---
 
 # 7 Cold Hard Truths about High School Relationships
@@ -12,7 +12,8 @@ High school is rough, especially when it comes to relationships. That's why you 
 
 ## 1. You Have Very Little Privacy
 
-[https://media.giphy.com/media/bEuu9Eccybjmo/giphy.gif](https://media.giphy.com/media/bEuu9Eccybjmo/giphy.gif)
+![You Have Very Little Privacy](https://media.giphy.com/media/bEuu9Eccybjmo/giphy.gif)
+
 You're still living with your parents, which means you'll need their permission to ask your boyfriend over. Even if they don't mind having him around, they'll probably want you two to keep the door open when you're in your room together. That means it'll be almost impossible for you to get in any make-out time.
 
 ## 2. Extending the Relationship into College Usually Doesn't Work
@@ -23,8 +24,9 @@ There are always exceptions, but a lot of high school relationships end once hig
 
 ## 3. You Don't Know WTF You're Doing
 
-[https://media.giphy.com/media/h68S3CF4jiBxe/giphy.gif](https://media.giphy.com/media/h68S3CF4jiBxe/giphy.gif)
-You're young, which means you're still learning about [how to kiss](https://allwomenstalk.com/8-tips-on-how-to-kiss/) and how to act on dates. Don't freak out too much, because when you're more experienced, dating won't feel as stressful.
+![You Don't Know WTF You're Doing](https://media.giphy.com/media/h68S3CF4jiBxe/giphy.gif)
+
+You're young, which means you're still learning about how to kiss and how to act on dates. Don't freak out too much, because when you're more experienced, dating won't feel as stressful.
 
 ## 4. You Compare Yourself to Others, a Lot
 
